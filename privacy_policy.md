@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** February 15, 2026
-**Last Updated:** November 22, 2026
+**Last Updated:** December 2, 2026
 
 ## 1. Data Controller Information
 
@@ -116,7 +116,7 @@ This section covers visits to our Website beatloop.eu, including the short links
 
 **Your right to object (Art. 21 GDPR).** You can object to this reach measurement at any time. The simplest way is to switch on **"Global Privacy Control"** or **"Do Not Track"** in your browser: when your browser sends one of these signals, our Website does not start the measurement at all and our short links do not count your click. Common content blockers also prevent it. You can also object by writing to privacy@on-beat.de; because the measurement does not recognise individual visitors, the browser setting is what makes your objection effective on your device.
 
-**Your account on the Website.** You can create or sign in to your BeatLoop account on the Website, with email and password or with Google or Apple. It is the same account as in the App (see Sections 4.1 and 4.3). If you tick the newsletter box when signing up, we record your consent with a timestamp (see Section 6.6). If you open the web app from the Website while signed in, we hand over a one-time sign-in token so that you do not need to sign in again.
+**Your account on the Website.** You can create or sign in to your BeatLoop account on the Website, with email and password or with Google or Apple. It is the same account as in the App (see Sections 4.1 and 4.3). If you tick the newsletter box when signing up, we send you a confirmation email, and you are subscribed only after you confirm (see Section 6.6). If you open the web app from the Website while signed in, we hand over a one-time sign-in token so that you do not need to sign in again.
 
 **Buying Premium on the Website.** Subscriptions sold on the Website use a checkout page operated by RevenueCat (RevenueCat Web Billing); the payment itself is processed by Stripe. We pass on your BeatLoop account identifier, the plan you selected, to prefill the form, your email address, and the campaign label of the link you came through (see above; "website" without one), which RevenueCat stores with the purchase so that we can see which of our links lead to subscriptions. If you buy with an affiliate code, the code is passed on so that the purchase can be credited to the affiliate (Insert Affiliate, see Section 10.1). Legal basis: performance of the contract (Art. 6(1)(b) GDPR); for crediting affiliates, our legitimate interest in paying commissions correctly, and for the campaign label, our legitimate interest in knowing which of our links lead to subscriptions (Art. 6(1)(f) GDPR).
 
@@ -129,6 +129,14 @@ This section covers visits to our Website beatloop.eu, including the short links
 **Demo video (YouTube).** Our homepage shows a demo video from YouTube. **It is loaded only when you press play**; until then no connection to YouTube is made and our own preview image is shown. When you press play, the video is loaded from YouTube in privacy-enhanced mode (youtube-nocookie.com). YouTube then receives your IP address and browser information and may store information in your browser. See Section 10.1.
 
 **Cookies on the Website.** Our Website only uses cookies that are strictly necessary: when you sign in, session cookies keep you signed in (§ 25(2) No. 2 TDDDG). We do not use advertising, social media or analytics cookies, which is why the Website shows no cookie banner. The demo video only loads YouTube, and with it YouTube's own storage, after you press play.
+
+### 4.6 Gifting a Course
+
+You can buy a course as a gift, for example Casino Basics, in the App or in our web app (app.beatloop.eu). Payment works like other purchases (Apple, Google, or on the web RevenueCat Web Billing with Stripe, see Section 10.1). We store the gift codes with your account, together with the course, the purchase date and whether and when each code was redeemed, so that you can find them under **Account → My gifts**. After payment we email you the codes and a printable gift card (PDF) at your account address (via Resend, see Section 10.1).
+
+If you send a gift by email to another address, we use that address only to send this one email. We do not store it; we keep only a one-way hash of it, so that we can limit how many emails can be sent and prevent misuse. When someone redeems a code, the course is added to their own account.
+
+Legal basis: performance of the contract (Art. 6(1)(b) GDPR); for the sending limit, our legitimate interest in preventing misuse of our email sending (Art. 6(1)(f) GDPR).
 
 ## 5. Third-Party Music Service Integrations
 
@@ -235,7 +243,19 @@ When you sign out, your device is unsubscribed from all topics automatically.
 
 ### 6.6 Email Communications
 
-Transactional emails (password reset, account confirmation, purchase receipts) are sent on the basis of contract performance. **Newsletter and marketing emails are sent only with your separate, explicit consent**, recorded with a timestamp, and every such email contains an unsubscribe link.
+Transactional emails (password reset, account confirmation, purchase receipts, and gift codes, see Section 4.6) are sent on the basis of contract performance. **Newsletter and marketing emails are sent only with your separate, explicit consent** (Art. 6(1)(a) GDPR together with § 7(2) UWG), and every such email contains an unsubscribe link.
+
+**Newsletter with double opt-in.** Our newsletter brings salsa tips, news about new courses, and offers. You can ask for it with the optional, unticked box when you sign up in the App or on our Website, in the App under **Account → Newsletter**, or when the App offers it to you. Asking only *requests* the newsletter: we then send you a confirmation email, and you are subscribed only after you click the button in it (double opt-in). We record when you asked, when we sent the confirmation email, when you confirmed, and the language of your newsletter. A request that is not confirmed lapses after 30 days.
+
+**Free mini course.** We offer our free "Advanced Cuban Salsa Mini Course" together with the newsletter. The newsletter is **not** a condition: you can unlock the course without signing up, and you keep it if you unsubscribe later.
+
+**Sender, language and replies.** The confirmation email and our newsletter and marketing emails are sent through Resend (see Section 10.1) from our own sending address at news.on-beat.de, separately from the emails for your account. They are in your language (German, English or Spanish); if we do not know your language, in English (the confirmation email then also contains a German version). Replies go to support@on-beat.de. We record which email campaign we sent to you, so that you never receive the same one twice.
+
+**Unsubscribing.** You can unsubscribe at any time, as easily as you subscribed: with the link at the bottom of every newsletter (one click), in the App under **Account → Newsletter**, or by email to privacy@on-beat.de. After that we send you no further newsletter or marketing emails. We keep the record of your earlier consent and the time you unsubscribed as proof (GDPR Article 7(1)).
+
+### 6.7 Automated Instagram Messages
+
+If you comment a keyword under one of our posts on Instagram, our system sends you a direct message with the links you asked for. What we store for this, why, for how long, and how to have it deleted is explained in the section "Instagram Messaging Automation (Comment-to-DM)" at the end of this policy as published at [beatloop.eu/legal/privacy](https://beatloop.eu/legal/privacy), and in our [data deletion instructions](https://beatloop.eu/legal/data-deletion).
 
 ## 7. How We Use Your Information
 
@@ -258,6 +278,7 @@ Transactional emails (password reset, account confirmation, purchase receipts) a
 - Premium subscription management
 - Response to support inquiries
 - Important policy or service changes (where legally required)
+- Newsletter and marketing emails, only with your consent (Section 6.6)
 
 ### 7.4 Analytics and Business Operations
 - Measuring which Website pages and marketing campaigns lead to downloads and purchases, without cookies (Section 4.5)
@@ -412,7 +433,8 @@ The following services may process your data outside the EU:
 
 **Resend (Email Communications):**
 - Data location: United States
-- Purpose: Transactional email delivery, including confirmations of cancellation requests submitted on our Website and event tickets with their QR codes
+- Purpose: Transactional email delivery, including confirmations of cancellation requests submitted on our Website, event tickets with their QR codes, and gift codes with the gift card (Section 4.6); through a separate account and our sending address at news.on-beat.de, the newsletter confirmation email and newsletter and marketing emails (Section 6.6)
+- Data processed: your email address, the content of the email, and whether it was delivered
 - Safeguards: Standard Contractual Clauses and GDPR compliance measures
 
 **Sentry (Crash and Error Reporting):**
@@ -635,6 +657,6 @@ This Privacy Policy is published in English, German and Spanish. **The English v
 
 ---
 
-**This Privacy Policy was last updated on November 22, 2026, and becomes effective immediately upon posting.**
+**This Privacy Policy was last updated on December 2, 2026, and becomes effective immediately upon posting.**
 
 For the most current version of our Privacy Policy, please check this document regularly or contact us at privacy@on-beat.de.
