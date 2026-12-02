@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 22. November 2026
+**Zuletzt aktualisiert:** 2. Dezember 2026
 
 ## 1. Informationen zum Verantwortlichen
 
@@ -116,7 +116,7 @@ Dieser Abschnitt betrifft Besuche unserer Website beatloop.eu, einschließlich d
 
 **Ihr Widerspruchsrecht (Art. 21 DSGVO).** Sie können dieser Reichweitenmessung jederzeit widersprechen. Am einfachsten ist es, in Ihrem Browser **„Global Privacy Control"** oder **„Do Not Track"** einzuschalten: Sendet Ihr Browser eines dieser Signale, startet unsere Website die Messung gar nicht erst, und unsere Kurzlinks zählen Ihren Klick nicht. Auch gängige Content-Blocker verhindern sie. Sie können auch widersprechen, indem Sie an privacy@on-beat.de schreiben; da die Messung einzelne Besucher nicht wiedererkennt, wird Ihr Widerspruch auf Ihrem Gerät durch die Browsereinstellung wirksam.
 
-**Ihr Konto auf der Website.** Sie können Ihr BeatLoop-Konto auf der Website erstellen oder sich dort anmelden, mit E-Mail und Passwort oder mit Google oder Apple. Es handelt sich um dasselbe Konto wie in der App (siehe Abschnitte 4.1 und 4.3). Wenn Sie bei der Registrierung das Newsletter-Kästchen ankreuzen, dokumentieren wir Ihre Einwilligung mit Zeitstempel (siehe Abschnitt 6.6). Wenn Sie im angemeldeten Zustand die Web-App von der Website aus öffnen, übergeben wir ein einmalig gültiges Anmelde-Token, damit Sie sich nicht erneut anmelden müssen.
+**Ihr Konto auf der Website.** Sie können Ihr BeatLoop-Konto auf der Website erstellen oder sich dort anmelden, mit E-Mail und Passwort oder mit Google oder Apple. Es handelt sich um dasselbe Konto wie in der App (siehe Abschnitte 4.1 und 4.3). Wenn Sie bei der Registrierung das Newsletter-Kästchen ankreuzen, senden wir Ihnen eine Bestätigungs-E-Mail; angemeldet sind Sie erst, wenn Sie bestätigen (siehe Abschnitt 6.6). Wenn Sie im angemeldeten Zustand die Web-App von der Website aus öffnen, übergeben wir ein einmalig gültiges Anmelde-Token, damit Sie sich nicht erneut anmelden müssen.
 
 **Premium-Kauf auf der Website.** Für auf der Website verkaufte Abonnements wird eine von RevenueCat betriebene Bezahlseite (RevenueCat Web Billing) genutzt; die Zahlung selbst wird von Stripe abgewickelt. Wir übermitteln Ihre BeatLoop-Kontokennung, den von Ihnen gewählten Tarif, um das Formular vorauszufüllen, Ihre E-Mail-Adresse, sowie die Kampagnenbezeichnung des Links, über den Sie gekommen sind (siehe oben; ohne eine solche „website“), die RevenueCat mit dem Kauf speichert, damit wir sehen, welche unserer Links zu Abonnements führen. Wenn Sie mit einem Affiliate-Code kaufen, wird der Code übermittelt, damit der Kauf dem Affiliate gutgeschrieben werden kann (Insert Affiliate, siehe Abschnitt 10.1). Rechtsgrundlage: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO); für die Gutschrift an Affiliates unser berechtigtes Interesse an der korrekten Zahlung von Provisionen und für die Kampagnenbezeichnung unser berechtigtes Interesse daran, zu wissen, welche unserer Links zu Abonnements führen (Art. 6 Abs. 1 lit. f DSGVO).
 
@@ -129,6 +129,14 @@ Dieser Abschnitt betrifft Besuche unserer Website beatloop.eu, einschließlich d
 **Demovideo (YouTube).** Unsere Startseite zeigt ein Demovideo von YouTube. **Es wird erst geladen, wenn Sie die Wiedergabe starten**; bis dahin wird keine Verbindung zu YouTube hergestellt, und es wird unser eigenes Vorschaubild angezeigt. Wenn Sie die Wiedergabe starten, wird das Video im erweiterten Datenschutzmodus (youtube-nocookie.com) von YouTube geladen. YouTube erhält dann Ihre IP-Adresse und Browserinformationen und kann Informationen in Ihrem Browser speichern. Siehe Abschnitt 10.1.
 
 **Cookies auf der Website.** Unsere Website verwendet ausschließlich unbedingt erforderliche Cookies: Wenn Sie sich anmelden, halten Sitzungscookies Sie angemeldet (§ 25 Abs. 2 Nr. 2 TDDDG). Wir verwenden keine Werbe-, Social-Media- oder Analyse-Cookies; deshalb zeigt die Website kein Cookie-Banner an. Das Demovideo lädt YouTube und damit auch die Speicherung durch YouTube erst, nachdem Sie die Wiedergabe gestartet haben.
+
+### 4.6 Kurse verschenken
+
+Sie können einen Kurs, zum Beispiel Casino Basics, in der App oder in unserer Web-App (app.beatloop.eu) als Geschenk kaufen. Die Zahlung läuft wie bei anderen Käufen (Apple, Google oder im Web RevenueCat Web Billing mit Stripe, siehe Abschnitt 10.1). Wir speichern die Geschenkcodes mit Ihrem Konto, zusammen mit dem Kurs, dem Kaufdatum und ob und wann ein Code eingelöst wurde, damit Sie sie unter **Konto → Meine Geschenke** finden. Nach der Zahlung senden wir Ihnen die Codes und eine druckbare Geschenkkarte (PDF) an die E-Mail-Adresse Ihres Kontos (über Resend, siehe Abschnitt 10.1).
+
+Wenn Sie ein Geschenk per E-Mail an eine andere Adresse senden, verwenden wir diese Adresse nur für den Versand dieser einen E-Mail. Wir speichern sie nicht, sondern nur einen nicht umkehrbaren Hashwert, damit wir begrenzen können, wie viele E-Mails verschickt werden, und Missbrauch verhindern. Wer einen Code einlöst, erhält den Kurs in seinem eigenen Konto.
+
+Rechtsgrundlage: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO); für die Versandbegrenzung unser berechtigtes Interesse, Missbrauch unseres E-Mail-Versands zu verhindern (Art. 6 Abs. 1 lit. f DSGVO).
 
 ## 5. Integrationen von Musikdiensten Dritter
 
@@ -235,7 +243,37 @@ Bei der Abmeldung von Ihrem Konto werden die Themen-Abonnements Ihres Geräts au
 
 ### 6.6 E-Mail-Kommunikation
 
-Transaktions-E-Mails (Passwortzurücksetzung, Kontobestätigung, Kaufbelege) werden zur Vertragserfüllung versendet. **Newsletter und Marketing-E-Mails werden ausschließlich mit Ihrer gesonderten, ausdrücklichen Einwilligung** versendet, die mit Zeitstempel dokumentiert wird; jede dieser E-Mails enthält einen Abmeldelink.
+Transaktions-E-Mails (Passwortzurücksetzung, Kontobestätigung, Kaufbelege und Geschenkcodes, siehe Abschnitt 4.6) werden zur Vertragserfüllung versendet. **Newsletter und Marketing-E-Mails werden ausschließlich mit Ihrer gesonderten, ausdrücklichen Einwilligung versendet** (Art. 6 Abs. 1 lit. a DSGVO in Verbindung mit § 7 Abs. 2 UWG), und jede solche E-Mail enthält einen Abmeldelink.
+
+**Newsletter mit Double-Opt-in.** Unser Newsletter enthält Salsa-Tipps, Neuigkeiten zu neuen Kursen und Angebote. Sie können ihn über das freiwillige, nicht vorausgewählte Kästchen bei der Registrierung in der App oder auf unserer Website anfordern, in der App unter **Konto → Newsletter** oder wenn die App ihn Ihnen anbietet. Damit fordern Sie den Newsletter nur *an*: Wir senden Ihnen dann eine Bestätigungs-E-Mail, und angemeldet sind Sie erst, wenn Sie auf die Schaltfläche darin klicken (Double-Opt-in). Wir speichern, wann Sie ihn angefordert haben, wann wir die Bestätigungs-E-Mail gesendet haben, wann Sie bestätigt haben, und die Sprache Ihres Newsletters. Eine nicht bestätigte Anfrage verfällt nach 30 Tagen.
+
+**Kostenloser Mini-Kurs.** Zusammen mit dem Newsletter bieten wir unseren kostenlosen „Advanced Cuban Salsa Mini Course" an. Der Newsletter ist **keine** Bedingung: Sie können den Kurs auch ohne Anmeldung freischalten und behalten ihn, wenn Sie sich später abmelden.
+
+**Absender, Sprache und Antworten.** Die Bestätigungs-E-Mail sowie unsere Newsletter und Marketing-E-Mails werden über Resend (siehe Abschnitt 10.1) von unserer eigenen Absenderadresse unter news.on-beat.de versendet, getrennt von den E-Mails zu Ihrem Konto. Sie sind in Ihrer Sprache (Deutsch, Englisch oder Spanisch); wenn wir Ihre Sprache nicht kennen, auf Englisch (die Bestätigungs-E-Mail enthält dann zusätzlich eine deutsche Fassung). Antworten gehen an support@on-beat.de. Wir speichern, welche E-Mail-Kampagne wir Ihnen gesendet haben, damit Sie dieselbe nie zweimal erhalten.
+
+**Abmelden.** Sie können sich jederzeit so einfach abmelden, wie Sie sich angemeldet haben: über den Link am Ende jedes Newsletters (ein Klick), in der App unter **Konto → Newsletter** oder per E-Mail an privacy@on-beat.de. Danach erhalten Sie keine Newsletter oder Marketing-E-Mails mehr. Den Nachweis Ihrer früheren Einwilligung und den Zeitpunkt der Abmeldung bewahren wir als Beleg auf (Art. 7 Abs. 1 DSGVO).
+
+### 6.7 Automatische Instagram-Nachrichten (Kommentar-zu-DM)
+
+Wenn Sie unter einem unserer BeatLoop-Reels oder -Beiträge auf Instagram ein Stichwort kommentieren (zum Beispiel „LOOP"), sendet Ihnen unser System eine Direktnachricht (DM) mit den Links, um die Sie gebeten haben.
+
+**Herkunft der Daten.** Wir erhalten die Daten von **Meta Platforms Ireland Ltd.** (Instagram) über die Instagram-API (Meta Graph API), wenn Sie einen unserer Beiträge kommentieren.
+
+**Was wir speichern:**
+- Ihre Instagram-bezogene Nutzer-ID (eine ID, die Instagram nur für unser Konto vergibt) und Ihren Instagram-Benutzernamen,
+- den Text Ihres Kommentars, die ID des kommentierten Reels oder Beitrags und den Zeitpunkt des Kommentars,
+- ein Protokoll der Nachrichten, die wir Ihnen gesendet haben (welche Nachricht, wann und ob sie zugestellt wurde),
+- wie oft die Links in unseren Nachrichten geöffnet werden. Die Link-Schaltflächen in unseren DMs führen über signierte Weiterleitungslinks (`/go/…`); wir zählen jeden Klick für die Kampagne, zu der er gehört.
+
+**Zweck.** Wir verwenden diese Daten nur, um Ihnen die Nachricht zu senden, um die Sie mit Ihrem Kommentar gebeten haben, um doppelten Versand zu vermeiden und um zu messen, wie gut unsere Kampagnen funktionieren. Wir verkaufen sie **nicht**, nutzen sie **nicht** für Werbung oder Werbeprofile und verknüpfen sie nicht mit Ihrem BeatLoop-Konto.
+
+**Rechtsgrundlage.** Das Senden der DM, um die Sie mit dem Stichwort gebeten haben, beruht auf Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie mit dem Kommentar erteilen und jederzeit widerrufen können. Das Speichern des Nachrichtenprotokolls und das Zählen der Link-Klicks beruht auf unserem berechtigten Interesse, unsere Kampagnen zuverlässig zu betreiben und ihren Erfolg zu messen (Art. 6 Abs. 1 lit. f DSGVO).
+
+**Auftragsverarbeiter.** Die Automatisierung läuft bei **Cloudflare** (Cloudflare, Inc., Cloudflare Workers und Cloudflare-D1-Datenbank), das die Daten in unserem Auftrag auf Grundlage eines Auftragsverarbeitungsvertrags verarbeitet. Cloudflare kann Daten außerhalb der EU verarbeiten; Übermittlungen sind durch das EU-U.S. Data Privacy Framework und die EU-Standardvertragsklauseln abgesichert. Instagram selbst wird von Meta nach dessen eigener Datenschutzrichtlinie betrieben.
+
+**Speicherdauer.** Wir speichern diese Daten nur so lange, wie sie für die zugehörige Kampagne benötigt werden, und **höchstens 12 Monate**, sofern Sie nicht vorher die Löschung verlangen.
+
+**Löschung Ihrer Daten.** Schreiben Sie an [privacy@on-beat.de](mailto:privacy@on-beat.de) mit dem Betreff „Data deletion – Instagram" und Ihrem Instagram-Benutzernamen. Wir löschen Ihre Daten innerhalb von 30 Tagen und bestätigen dies per Antwort. Alle Möglichkeiten finden Sie in unserer [Anleitung zur Datenlöschung](https://beatloop.eu/legal/data-deletion). Ihre weiteren Rechte sind in Abschnitt 12 beschrieben.
 
 ## 7. Wie wir Ihre Informationen verwenden
 
@@ -258,6 +296,7 @@ Transaktions-E-Mails (Passwortzurücksetzung, Kontobestätigung, Kaufbelege) wer
 - Verwaltung von Premium-Abonnements
 - Antwort auf Support-Anfragen
 - Wichtige Richtlinien- oder Serviceänderungen (sofern gesetzlich vorgeschrieben)
+- Newsletter und Marketing-E-Mails, nur mit Ihrer Einwilligung (Abschnitt 6.6)
 
 ### 7.4 Analysen und Geschäftsbetrieb
 - Messung ohne Cookies, welche Seiten unserer Website und welche Marketingkampagnen zu Downloads und Käufen führen (Abschnitt 4.5)
@@ -412,7 +451,8 @@ Die folgenden Dienste können Ihre Daten außerhalb der EU verarbeiten:
 
 **Resend (E-Mail-Kommunikation):**
 - Datenstandort: Vereinigte Staaten
-- Zweck: Zustellung von Transaktions-E-Mails, einschließlich Bestätigungen von Kündigungen, die über unsere Website eingereicht werden, sowie Veranstaltungstickets mit ihren QR-Codes
+- Zweck: Zustellung von Transaktions-E-Mails, einschließlich Bestätigungen von Kündigungen, die über unsere Website eingereicht werden, Veranstaltungstickets mit ihren QR-Codes sowie Geschenkcodes mit der Geschenkkarte (Abschnitt 4.6); über ein separates Konto und unsere Absenderadresse unter news.on-beat.de die Bestätigungs-E-Mail für den Newsletter sowie Newsletter und Marketing-E-Mails (Abschnitt 6.6)
+- Verarbeitete Daten: Ihre E-Mail-Adresse, der Inhalt der E-Mail und ob sie zugestellt wurde
 - Schutzmaßnahmen: Standardvertragsklauseln und DSGVO-Konformitätsmaßnahmen
 
 **Sentry (Absturz- und Fehlerberichterstattung):**
@@ -635,6 +675,6 @@ Diese Datenschutzerklärung wird in englischer, deutscher und spanischer Sprache
 
 ---
 
-**Diese Datenschutzerklärung wurde zuletzt am 22. November 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
+**Diese Datenschutzerklärung wurde zuletzt am 2. Dezember 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
 
 Für die aktuellste Version unserer Datenschutzerklärung überprüfen Sie bitte regelmäßig dieses Dokument oder kontaktieren Sie uns unter privacy@on-beat.de.

@@ -111,6 +111,23 @@ A: Your existing sessions remain accessible. You can play them back but cannot a
 **Q: Can I share my premium account?**
 A: Premium features are tied to your account and cannot be shared. Each user needs their own premium subscription.
 
+### Courses, Gifts & Newsletter
+
+**Q: How do I give a course as a gift?**
+A: Open a course such as Casino Basics in the app or in the web app at app.beatloop.eu, tap "Gift this course" and choose "Me + a friend" or "Only as a gift". After paying, your gift codes are ready straight away: share the link, show the QR code, or send a printable gift card (PDF) by email. We also email the codes and the PDF to your account address. You can find your codes any time under Account > My gifts, where you can also see whether they have been redeemed.
+
+**Q: How do I redeem a gift code?**
+A: Open the gift link or scan the QR code, then tap "Redeem". You can also enter the code (it looks like BEAT-XXXX-XXXX) on the course page under "Have a gift or partner code?". The course is added to your account straight away, with no purchase needed. Each code works once. If you already own the course, the code stays valid and you can pass it on to someone else.
+
+**Q: How do I get the free mini course?**
+A: The Advanced Cuban Salsa Mini Course is free. When you open it, the app offers to sign you up for our newsletter, but you can also tap "Unlock without newsletter". If you do sign up, you keep the course even if you unsubscribe later.
+
+**Q: How does the newsletter work?**
+A: Our newsletter brings salsa tips, new courses and offers by email. You can sign up with the optional box when you create your account (in the app or on beatloop.eu) or in the app under Account > Newsletter. We then send you a confirmation email, and you are only subscribed after you click the button in it. If it doesn't arrive, please check your spam folder. Newsletter emails come from news.on-beat.de and are in your language (English if we don't know it yet). You can reply to them; replies reach support@on-beat.de.
+
+**Q: How do I unsubscribe from the newsletter?**
+A: Click the unsubscribe link at the bottom of any newsletter (one click), or switch off Account > Newsletter in the app. You keep any course you unlocked.
+
 ### Troubleshooting
 
 **Q: The app crashes when I load a large audio file.**
@@ -154,6 +171,7 @@ A: We collect the minimum necessary for the app to work:
 - Account information (email address, display name)
 - Session metadata (markers, segments, loop points, file names)
 - Subscription status
+- Your newsletter choice and any gift codes you buy, if you use these features
 - Product analytics — **only if you turn them on** (see below)
 - Crash reports, so we can fix what breaks
 
@@ -162,13 +180,16 @@ Audio and video content is stored **only on your device** and is never uploaded 
 On our website beatloop.eu we count visits without cookies and without storing anything on your device. If your browser sends "Global Privacy Control" or "Do Not Track", we do not count your visit at all. See Section 4.5 of the Privacy Policy.
 
 **Q: How do I turn push notifications on or off?**
-A: Notifications are **off unless you actively switch them on**. You're asked once, in a prompt separate from the Terms. Turn them on or off any time in Account > Settings, or in your phone's system settings. Turning them off unsubscribes your device immediately. We only target notifications by subscription tier and app language — never individually. See Section 6 of the Privacy Policy.
+A: Notifications are **off unless you actively switch them on**. You're asked once, in a prompt separate from the Terms. Notifications can be about new features and about offers and promotions. Turn them on or off any time in Account > Settings, or in your phone's system settings. Turning them off unsubscribes your device immediately. We only target notifications by subscription tier and app language — never individually. See Section 6 of the Privacy Policy.
 
 **Q: How do I turn analytics on or off?**
 A: Analytics are **off unless you actively switch them on**. You can change your mind any time in Account > Settings. If analytics are off, nothing is collected and the app works exactly the same. We use PostHog, hosted in Frankfurt, Germany, and your events are never linked to your account, name, email, or location.
 
 **Q: Does BeatLoop scan the files on my phone?**
 A: On Android, the file browser lists audio and video across your device's shared storage, including media folders created by other apps, so you can pick any track. This runs entirely on your device — **file names and paths are never sent to us or anyone else**. You can revoke the media permission any time in your device settings.
+
+**Q: I commented on a BeatLoop post on Instagram and got a direct message. Why?**
+A: When you comment a keyword (for example "LOOP") under one of our posts, our system automatically sends you a direct message with the links you asked for. We store your Instagram username, your comment and a log of the messages we sent you, for at most 12 months, and never link this to your BeatLoop account. To have this data deleted, email privacy@on-beat.de with the subject "Data deletion – Instagram" and your Instagram username. All options are on https://beatloop.eu/legal/data-deletion.
 
 **Q: What are my privacy rights?**
 A: Under GDPR and CCPA, you have the right to:
@@ -206,12 +227,15 @@ BeatLoop is intended for users who are at least 16 years old. Users under 16 sho
 ## Privacy Policy
 
 For detailed information about how we handle your data, please review our privacy policy:
-https://github.com/Justusschl/beatloop---support/blob/main/privacy_policy.md
+https://beatloop.eu/legal/privacy
+
+To delete data we collected through Instagram, see:
+https://beatloop.eu/legal/data-deletion
 
 ## Terms of Service
 
 For our complete Terms of Service, please review:
-https://github.com/Justusschl/beatloop---support/blob/main/terms_of_service.md
+https://beatloop.eu/legal/terms
 
 ## Additional Support
 
@@ -219,5 +243,5 @@ If you cannot find the answer to your question in this FAQ, please email us at *
 
 ---
 
-**Last Updated**: June 25, 2026
+**Last Updated**: December 2, 2026
 **App Version**: 2.0

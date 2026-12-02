@@ -1,7 +1,7 @@
 # Política de Privacidad
 
 **Fecha de Entrada en Vigor:** 15 de febrero de 2026
-**Última Actualización:** 22 de noviembre de 2026
+**Última Actualización:** 2 de diciembre de 2026
 
 ## 1. Información sobre el Responsable del Tratamiento
 
@@ -116,7 +116,7 @@ Esta sección abarca las visitas a nuestro Sitio Web beatloop.eu, incluidos los 
 
 **Su derecho de oposición (Art. 21 del RGPD).** Puede oponerse a esta medición del alcance en cualquier momento. La forma más sencilla es activar **«Global Privacy Control»** o **«Do Not Track»** en su navegador: cuando su navegador envía una de estas señales, nuestro Sitio Web no inicia la medición en absoluto y nuestros enlaces cortos no cuentan su clic. Los bloqueadores de contenido habituales también la impiden. También puede oponerse escribiendo a privacy@on-beat.de; como la medición no reconoce a visitantes individuales, es el ajuste del navegador lo que hace efectiva su oposición en su dispositivo.
 
-**Su cuenta en el Sitio Web.** En el Sitio Web puede crear su cuenta de BeatLoop o iniciar sesión en ella, con correo electrónico y contraseña o con Google o Apple. Es la misma cuenta que en la App (véanse las Secciones 4.1 y 4.3). Si marca la casilla del boletín al registrarse, registramos su consentimiento con fecha y hora (véase la Sección 6.6). Si abre la aplicación web desde el Sitio Web con la sesión iniciada, transferimos un token de inicio de sesión de un solo uso para que no tenga que volver a iniciar sesión.
+**Su cuenta en el Sitio Web.** En el Sitio Web puede crear su cuenta de BeatLoop o iniciar sesión en ella, con correo electrónico y contraseña o con Google o Apple. Es la misma cuenta que en la App (véanse las Secciones 4.1 y 4.3). Si marca la casilla del boletín al registrarse, le enviamos un correo de confirmación y solo queda suscrito cuando lo confirma (véase la Sección 6.6). Si abre la aplicación web desde el Sitio Web con la sesión iniciada, transferimos un token de inicio de sesión de un solo uso para que no tenga que volver a iniciar sesión.
 
 **Compra de Premium en el Sitio Web.** Las suscripciones que se venden en el Sitio Web utilizan una página de pago gestionada por RevenueCat (RevenueCat Web Billing); el pago en sí lo procesa Stripe. Transmitimos su identificador de cuenta de BeatLoop, el plan que ha seleccionado, para rellenar previamente el formulario, su dirección de correo electrónico, y la etiqueta de campaña del enlace por el que ha llegado (véase más arriba; «website» si no hay ninguna), que RevenueCat guarda con la compra para que podamos ver cuáles de nuestros enlaces llevan a suscripciones. Si compra con un código de afiliado, el código se transmite para que la compra pueda atribuirse al afiliado (Insert Affiliate, véase la Sección 10.1). Base jurídica: ejecución del contrato (Art. 6(1)(b) del RGPD); para la atribución a los afiliados, nuestro interés legítimo en pagar correctamente las comisiones, y para la etiqueta de campaña, nuestro interés legítimo en saber cuáles de nuestros enlaces llevan a suscripciones (Art. 6(1)(f) del RGPD).
 
@@ -129,6 +129,14 @@ Esta sección abarca las visitas a nuestro Sitio Web beatloop.eu, incluidos los 
 **Vídeo de demostración (YouTube).** Nuestra página de inicio muestra un vídeo de demostración de YouTube. **Solo se carga cuando usted pulsa el botón de reproducción**; hasta entonces no se establece ninguna conexión con YouTube y se muestra nuestra propia imagen de vista previa. Cuando pulsa el botón de reproducción, el vídeo se carga desde YouTube en el modo de privacidad mejorada (youtube-nocookie.com). YouTube recibe entonces su dirección IP e información del navegador y puede almacenar información en su navegador. Véase la Sección 10.1.
 
 **Cookies en el Sitio Web.** Nuestro Sitio Web solo utiliza cookies estrictamente necesarias: cuando inicia sesión, las cookies de sesión mantienen su sesión iniciada (§ 25(2) n.º 2 TDDDG). No utilizamos cookies de publicidad, de redes sociales ni de análisis, por lo que el Sitio Web no muestra ningún banner de cookies. El vídeo de demostración solo carga YouTube, y con él el almacenamiento propio de YouTube, después de que usted pulse el botón de reproducción.
+
+### 4.6 Regalar un Curso
+
+Puede comprar un curso como regalo, por ejemplo Casino Basics, en la App o en nuestra aplicación web (app.beatloop.eu). El pago funciona como en otras compras (Apple, Google o, en la web, RevenueCat Web Billing con Stripe, véase la Sección 10.1). Guardamos los códigos de regalo con su cuenta, junto con el curso, la fecha de compra y si se ha canjeado cada código y cuándo, para que pueda encontrarlos en **Cuenta → Mis regalos**. Tras el pago le enviamos los códigos y una tarjeta de regalo imprimible (PDF) a la dirección de correo de su cuenta (a través de Resend, véase la Sección 10.1).
+
+Si envía un regalo por correo electrónico a otra dirección, utilizamos esa dirección únicamente para enviar ese correo. No la guardamos; solo conservamos un hash irreversible de ella para poder limitar cuántos correos se envían y evitar abusos. Quien canjea un código recibe el curso en su propia cuenta.
+
+Base jurídica: ejecución del contrato (Art. 6(1)(b) del RGPD); para el límite de envíos, nuestro interés legítimo en evitar el abuso de nuestro envío de correos (Art. 6(1)(f) del RGPD).
 
 ## 5. Integraciones de Servicios de Música de Terceros
 
@@ -235,7 +243,37 @@ Al cerrar sesión, su dispositivo cancela automáticamente la suscripción a tod
 
 ### 6.6 Comunicaciones por Correo Electrónico
 
-Los correos transaccionales (restablecimiento de contraseña, confirmación de cuenta, recibos de compra) se envían sobre la base de la ejecución del contrato. **Los boletines y correos de marketing se envían únicamente con su consentimiento explícito e independiente**, registrado con fecha y hora, y todos ellos incluyen un enlace para darse de baja.
+Los correos electrónicos transaccionales (restablecimiento de contraseña, confirmación de cuenta, recibos de compra y códigos de regalo, véase la Sección 4.6) se envían sobre la base de la ejecución del contrato. **Los boletines y correos de marketing se envían únicamente con su consentimiento separado y explícito** (Art. 6(1)(a) del RGPD en relación con el § 7(2) UWG), y cada uno de ellos contiene un enlace para darse de baja.
+
+**Boletín con doble confirmación (double opt-in).** Nuestro boletín incluye consejos de salsa, novedades sobre nuevos cursos y ofertas. Puede solicitarlo con la casilla opcional y no marcada al registrarse en la App o en nuestro Sitio Web, en la App en **Cuenta → Newsletter** o cuando la App se lo ofrezca. Con ello solo *solicita* el boletín: a continuación le enviamos un correo de confirmación y solo queda suscrito cuando pulsa el botón que contiene (doble confirmación). Registramos cuándo lo solicitó, cuándo enviamos el correo de confirmación, cuándo confirmó y el idioma de su boletín. Una solicitud no confirmada caduca a los 30 días.
+
+**Minicurso gratuito.** Junto con el boletín ofrecemos nuestro «Advanced Cuban Salsa Mini Course» gratuito. El boletín **no** es una condición: puede desbloquear el curso sin suscribirse y lo conserva si más adelante se da de baja.
+
+**Remitente, idioma y respuestas.** El correo de confirmación y nuestros boletines y correos de marketing se envían a través de Resend (véase la Sección 10.1) desde nuestra propia dirección de envío en news.on-beat.de, separada de los correos de su cuenta. Están en su idioma (alemán, inglés o español); si no conocemos su idioma, en inglés (el correo de confirmación contiene entonces también una versión en alemán). Las respuestas llegan a support@on-beat.de. Registramos qué campaña de correo le hemos enviado, para que nunca reciba la misma dos veces.
+
+**Darse de baja.** Puede darse de baja en cualquier momento, tan fácilmente como se suscribió: con el enlace al final de cada boletín (un clic), en la App en **Cuenta → Newsletter** o por correo a privacy@on-beat.de. Después no le enviamos más boletines ni correos de marketing. Conservamos el registro de su consentimiento anterior y el momento en que se dio de baja como prueba (Art. 7(1) del RGPD).
+
+### 6.7 Mensajes Automáticos de Instagram (de Comentario a DM)
+
+Cuando comenta una palabra clave (por ejemplo «LOOP») bajo uno de nuestros reels o publicaciones de BeatLoop en Instagram, nuestro sistema le envía un mensaje directo (DM) con los enlaces que ha pedido.
+
+**Origen de los datos.** Recibimos los datos de **Meta Platforms Ireland Ltd.** (Instagram) a través de la API de Instagram (Meta Graph API) cuando comenta una de nuestras publicaciones.
+
+**Qué guardamos:**
+- su ID de usuario de Instagram específico para nuestra cuenta (un ID que Instagram emite solo para nuestra cuenta) y su nombre de usuario de Instagram,
+- el texto de su comentario, el ID del reel o publicación que comentó y la hora del comentario,
+- un registro de los mensajes que le enviamos (qué mensaje, cuándo y si se entregó),
+- cuántas veces se abren los enlaces de nuestros mensajes. Los botones de enlace de nuestros DM pasan por enlaces de redirección firmados (`/go/…`); contamos cada clic para la campaña a la que pertenece.
+
+**Finalidad.** Utilizamos estos datos únicamente para enviarle el mensaje que pidió con su comentario, para evitar enviarlo dos veces y para medir el rendimiento de nuestras campañas. **No** los vendemos, **no** los utilizamos para publicidad ni para crear perfiles publicitarios y no los combinamos con su cuenta de BeatLoop.
+
+**Base jurídica.** El envío del DM que pidió al comentar la palabra clave se basa en su consentimiento (Art. 6(1)(a) del RGPD), que otorga al comentar y puede retirar en cualquier momento. Guardar el registro de mensajes y contar los clics en los enlaces se basa en nuestro interés legítimo en gestionar nuestras campañas de forma fiable y medir su rendimiento (Art. 6(1)(f) del RGPD).
+
+**Encargado del tratamiento.** La automatización funciona en **Cloudflare** (Cloudflare, Inc., Cloudflare Workers y la base de datos Cloudflare D1), que trata los datos por cuenta nuestra en virtud de un contrato de encargo del tratamiento. Cloudflare puede tratar datos fuera de la UE; las transferencias están amparadas por el Marco de Privacidad de Datos UE-EE. UU. y las Cláusulas Contractuales Tipo de la UE. Instagram es operado por Meta conforme a su propia política de privacidad.
+
+**Conservación.** Conservamos estos datos solo mientras sean necesarios para la campaña correspondiente y **como máximo 12 meses**, salvo que nos pida antes su supresión.
+
+**Supresión de sus datos.** Escriba a [privacy@on-beat.de](mailto:privacy@on-beat.de) con el asunto «Data deletion – Instagram» y su nombre de usuario de Instagram. Suprimimos sus datos en un plazo de 30 días y se lo confirmamos por respuesta. Consulte todas las opciones en nuestras [instrucciones para la supresión de datos](https://beatloop.eu/legal/data-deletion). Sus demás derechos se describen en la Sección 12.
 
 ## 7. Cómo Usamos Su Información
 
@@ -258,6 +296,7 @@ Los correos transaccionales (restablecimiento de contraseña, confirmación de c
 - Gestión de suscripciones premium
 - Respuesta a consultas de soporte
 - Cambios importantes en las políticas o el servicio (cuando lo exija la ley)
+- Boletines y correos de marketing, solo con su consentimiento (Sección 6.6)
 
 ### 7.4 Análisis y Operaciones Comerciales
 - Medición de qué páginas del Sitio Web y qué campañas de marketing dan lugar a descargas y compras, sin cookies (Sección 4.5)
@@ -412,7 +451,8 @@ Los siguientes servicios pueden procesar sus datos fuera de la UE:
 
 **Resend (Comunicaciones por Correo Electrónico):**
 - Ubicación de los datos: Estados Unidos
-- Finalidad: Entrega de correos electrónicos transaccionales, incluidas las confirmaciones de las solicitudes de cancelación enviadas en nuestro Sitio Web y las entradas para eventos con sus códigos QR
+- Finalidad: Entrega de correos electrónicos transaccionales, incluidas las confirmaciones de las solicitudes de cancelación enviadas en nuestro Sitio Web, las entradas para eventos con sus códigos QR y los códigos de regalo con la tarjeta de regalo (Sección 4.6); a través de una cuenta separada y nuestra dirección de envío en news.on-beat.de, el correo de confirmación del boletín y los boletines y correos de marketing (Sección 6.6)
+- Datos tratados: su dirección de correo electrónico, el contenido del correo y si se entregó
 - Salvaguardias: Cláusulas Contractuales Tipo y medidas de cumplimiento del RGPD
 
 **Sentry (Informes de Fallos y Errores):**
@@ -635,6 +675,6 @@ Esta Política de Privacidad se publica en inglés, alemán y español. **La ver
 
 ---
 
-**Esta Política de Privacidad se actualizó por última vez el 22 de noviembre de 2026 y entra en vigor inmediatamente después de su publicación.**
+**Esta Política de Privacidad se actualizó por última vez el 2 de diciembre de 2026 y entra en vigor inmediatamente después de su publicación.**
 
 Para obtener la versión más actual de nuestra Política de Privacidad, consulte este documento periódicamente o póngase en contacto con nosotros en privacy@on-beat.de.
