@@ -1,7 +1,7 @@
 # Nutzungsbedingungen (Allgemeine Geschäftsbedingungen - AGB)
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 11. November 2026
+**Zuletzt aktualisiert:** 2. Dezember 2026
 
 ## 1. Diensteanbieter und Geltungsbereich
 
@@ -237,17 +237,18 @@ Die Kündigung ist nicht mit dem Widerruf (Ziffer 7.6) gleichzusetzen und begrü
 
 ### 7.5 Rückerstattungen für Käufe über beatloop.eu
 
-Diese Ziffer gilt **ausschließlich** für unmittelbar über unsere Website abgeschlossene Abonnements. Über Rückerstattungen für Käufe im App Store und bei Google Play entscheiden Apple bzw. Google nach deren eigenen Richtlinien; wir können solche Rückerstattungen weder gewähren noch verweigern.
+Diese Ziffer gilt **ausschließlich** für Käufe, die unmittelbar über unsere Website oder in der BeatLoop-Web-App (app.beatloop.eu) abgeschlossen werden: Abonnements, Kurse und Geschenkcodes. Über Rückerstattungen für Käufe im App Store und bei Google Play entscheiden Apple bzw. Google nach deren eigenen Richtlinien; wir können solche Rückerstattungen weder gewähren noch verweigern.
 
 - Ihre gesetzlichen Rechte — insbesondere das **Widerrufsrecht nach Ziffer 7.6** — gelten uneingeschränkt und werden durch diese Ziffer nicht berührt
 - Da jedes Web-Abonnement mit einer **7-tägigen kostenlosen Testphase** beginnt, können Sie es beenden, bevor eine Zahlung erfolgt
 - Über Ihre gesetzlichen Rechte hinaus können wir nach eigenem Ermessen eine Rückerstattung gewähren. Wenn Sie mit BeatLoop nicht zufrieden sind, schreiben Sie uns an **support@on-beat.de** und schildern Sie uns den Grund — uns ist mehr daran gelegen, davon zu erfahren, als daran, dass Sie für etwas zahlen, das Sie nicht nutzen
 - Wird eine Abonnementzahlung vollständig erstattet, wird das Abonnement zugleich gekündigt und der Premium-Zugang endet
+- Wird ein Kurs- oder Geschenkkauf erstattet, endet der Zugang zum Kurs, und die Geschenkcodes aus diesem Kauf werden ungültig (Ziffern 7.7 und 7.8)
 - Rückerstattungen erfolgen auf das ursprünglich verwendete Zahlungsmittel
 
 ### 7.6 Widerrufsrecht für Verbraucher
 
-*Diese Ziffer gilt, wenn Sie Verbraucher sind, also eine natürliche Person, die den Vertrag zu Zwecken abschließt, die überwiegend weder Ihrer gewerblichen noch Ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können. Sie gilt für über beatloop.eu abgeschlossene Abonnements.*
+*Diese Ziffer gilt, wenn Sie Verbraucher sind, also eine natürliche Person, die den Vertrag zu Zwecken abschließt, die überwiegend weder Ihrer gewerblichen noch Ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können. Sie gilt für Abonnements, Kurse und Geschenkcodes, die über beatloop.eu oder in der BeatLoop-Web-App (app.beatloop.eu) gekauft werden. Für Käufe im App Store oder bei Google Play gelten die Widerrufs- und Erstattungsregeln von Apple bzw. Google.*
 
 #### Widerrufsbelehrung
 
@@ -272,6 +273,16 @@ Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von 
 
 Haben Sie verlangt, dass die Dienstleistung während der Widerrufsfrist beginnen soll, so haben Sie uns einen angemessenen Betrag zu zahlen, der dem Anteil der bis zu dem Zeitpunkt, zu dem Sie uns von der Ausübung des Widerrufsrechts hinsichtlich dieses Vertrags unterrichten, bereits erbrachten Dienstleistungen im Vergleich zum Gesamtumfang der im Vertrag vorgesehenen Dienstleistungen entspricht.
 
+#### Vorzeitiges Erlöschen bei Kursen und Geschenkcodes (digitale Inhalte)
+
+Bei Kursen und Geschenkcodes erlischt Ihr Widerrufsrecht schon vor Ablauf der 14 Tage, sobald wir mit der Bereitstellung der digitalen Inhalte begonnen haben – also sobald der Kurs in Ihrem Konto freigeschaltet ist oder Ihnen die Geschenkcodes ausgegeben wurden –, jedoch nur, wenn
+
+- Sie vor dem Kauf ausdrücklich zugestimmt haben, dass wir vor Ablauf der Widerrufsfrist mit der Bereitstellung beginnen,
+- Sie Ihre Kenntnis davon bestätigt haben, dass Sie dadurch Ihr Widerrufsrecht verlieren, und
+- wir Ihnen den Vertrag auf einem dauerhaften Datenträger, zum Beispiel per E-Mail, bestätigt haben (§ 356 Abs. 5 BGB).
+
+Fehlt eine dieser Voraussetzungen, bleibt Ihr 14-tägiges Widerrufsrecht bestehen, auch wenn Sie den Kurs bereits begonnen haben. Widerrufen Sie einen Kurskauf, endet der Zugang zum Kurs. Widerrufen Sie einen Geschenkkauf, werden die Geschenkcodes aus diesem Kauf ungültig, auch bereits eingelöste.
+
 #### Muster-Widerrufsformular
 
 *(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)*
@@ -295,6 +306,29 @@ Haben Sie verlangt, dass die Dienstleistung während der Widerrufsfrist beginnen
 #### Online-Streitbeilegung
 
 Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung bereit: [https://ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr). Wir sind weder verpflichtet noch bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+
+### 7.7 Kurskäufe
+
+Neben dem Premium-Abonnement bietet BeatLoop Tanzkurse mit Videolektionen an. Ein Kurs kann **kostenlos**, **in Premium enthalten** oder **einzeln käuflich** sein.
+
+- Ein einzeln verkaufter Kurs ist ein **einmaliger Kauf**, kein Abonnement. Er verlängert sich nicht und wird nicht erneut berechnet.
+- Sie können ihn in der iOS-App (Apple In-App-Kauf), in der Android-App (Google Play Billing) oder in der BeatLoop-Web-App unter app.beatloop.eu kaufen (RevenueCat Web Billing, Zahlungsabwicklung durch Stripe). Es gilt der vor dem Kauf angezeigte Preis; ein Partnerrabatt oder Frühbucherpreis ist darin bereits enthalten.
+- Nach der Zahlung wird der Kurs für Ihr BeatLoop-Konto zeitlich unbegrenzt freigeschaltet, auf allen Geräten, auf denen Sie angemeldet sind.
+- Wenn wir einen Kurs nicht mehr anbieten, bleibt er für alle verfügbar, die ihn bereits gekauft haben.
+- Ein gekaufter Kurs ist an Ihr Konto gebunden. Er kann nicht auf ein anderes Konto übertragen werden, und der Zugang endet, wenn Ihr Konto endgültig gelöscht wird (Ziffer 9.7).
+- Erstattungen: Für Käufe im App Store und bei Google Play entscheiden Apple und Google nach ihren eigenen Richtlinien. Für Käufe über beatloop.eu oder app.beatloop.eu gelten Ziffer 7.5 und Ihr Widerrufsrecht nach Ziffer 7.6. Wird ein Kurskauf erstattet, endet der Zugang zum Kurs.
+
+### 7.8 Geschenkcodes
+
+Sie können einen Kurs als Geschenk kaufen: für sich selbst plus eine Freundin oder einen Freund, oder nur als einen oder mehrere Geschenkcodes. Geschenkcodes werden auf dieselben Wege gekauft wie Kurse (Ziffer 7.7).
+
+- **Zustellung:** Nach der Zahlung erhalten Sie die Geschenkcodes in der App und unter **Konto → Meine Geschenke**; zusätzlich senden wir sie mit einer druckbaren Geschenkkarte (PDF) an die E-Mail-Adresse Ihres Kontos. Sie können sie als Link, QR-Code oder per E-Mail weitergeben.
+- **Einlösung:** Jeder Code kann **einmal** eingelöst werden und schaltet den Kurs für das einlösende Konto ohne weitere Kosten frei. Wer einen Code zuerst einlöst, erhält den Kurs; teilen Sie Codes daher nur mit der Person, für die sie bestimmt sind. Wer den Kurs bereits besitzt, kann den Code nicht einlösen; er bleibt gültig und kann weitergegeben werden.
+- **Gültigkeit:** Geschenkcodes verfallen nicht.
+- **Keine Barauszahlung:** Geschenkcodes können nicht in Geld umgetauscht und nicht einzeln erstattet werden. Sie gelten nur für den Kurs, für den sie gekauft wurden.
+- **Verlorene oder weitergegebene Codes:** Ihre Codes sehen Sie jederzeit unter **Konto → Meine Geschenke**. Einen Code, den bereits jemand anderes eingelöst hat, können wir nicht ersetzen.
+- **Erstattung und Widerruf:** Wird ein Geschenkkauf erstattet oder widerrufen, werden alle Geschenkcodes aus diesem Kauf ungültig. Auch bereits eingelöste Codes werden aufgehoben, und die beschenkte Person verliert den Zugang zum Kurs.
+- Bei Missbrauch, etwa dem Versuch, Codes zu erraten, können Codes oder Konten gesperrt werden.
 
 ## 8. Rechte am geistigen Eigentum
 
@@ -453,4 +487,4 @@ Wichterichstraße 4
 **Durch die Erstellung eines Kontos oder die Nutzung von BeatLoop bestätigen Sie, dass Sie diese Nutzungsbedingungen und unsere Datenschutzerklärung gelesen und verstanden haben und sich damit einverstanden erklären, an sie gebunden zu sein.**
 
 
-**Diese Bedingungen wurden zuletzt am 11. November 2026 aktualisiert und treten unmittelbar nach Annahme in Kraft.**
+**Diese Bedingungen wurden zuletzt am 2. Dezember 2026 aktualisiert und treten unmittelbar nach Annahme in Kraft.**

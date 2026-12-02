@@ -1,7 +1,7 @@
 # Condiciones del Servicio (Allgemeine Geschäftsbedingungen - AGB)
 
 **Fecha de Entrada en Vigor:** 15 de febrero de 2026
-**Última Actualización:** 11 de noviembre de 2026
+**Última Actualización:** 2 de diciembre de 2026
 
 ## 1. Proveedor del Servicio y Alcance
 
@@ -237,17 +237,18 @@ La cancelación no equivale al desistimiento (Sección 7.6) y, por sí sola, no 
 
 ### 7.5 Reembolsos de Compras Realizadas en beatloop.eu
 
-Esta sección se aplica **únicamente** a las suscripciones contratadas directamente en nuestro sitio web. Los reembolsos de compras en App Store y Google Play los deciden Apple y Google conforme a sus propias políticas, y no está en nuestra mano concederlos ni denegarlos.
+Esta sección se aplica **únicamente** a las compras realizadas directamente en nuestro sitio web o en la aplicación web de BeatLoop (app.beatloop.eu): suscripciones, cursos y códigos de regalo. Los reembolsos de compras en App Store y Google Play los deciden Apple y Google conforme a sus propias políticas, y no está en nuestra mano concederlos ni denegarlos.
 
 - Sus derechos legales — en particular el **derecho de desistimiento de la Sección 7.6** — se aplican íntegramente y no se ven afectados por esta sección
 - Dado que toda suscripción web comienza con una **prueba gratuita de 7 días**, puede finalizarla antes de que se cobre importe alguno
 - Más allá de sus derechos legales, podemos conceder un reembolso a nuestra discreción. Si no está satisfecho con BeatLoop, escríbanos a **support@on-beat.de** y cuéntenos por qué: preferimos saberlo a que pague por algo que no utiliza
 - Cuando el pago de una suscripción se reembolsa íntegramente, la suscripción se cancela al mismo tiempo y el acceso Premium finaliza
+- Si se reembolsa la compra de un curso o de un regalo, el acceso al curso finaliza y los códigos de regalo de esa compra dejan de funcionar (Secciones 7.7 y 7.8)
 - Los reembolsos se devuelven al medio de pago original
 
 ### 7.6 Derecho de Desistimiento para Consumidores
 
-*Esta sección se aplica si usted es consumidor, es decir, una persona física que celebra el contrato con fines ajenos a su actividad comercial, empresarial o profesional. Se aplica a las suscripciones contratadas en beatloop.eu.*
+*Esta sección se aplica si usted es consumidor, es decir, una persona física que celebra el contrato con fines ajenos a su actividad comercial, empresarial o profesional. Se aplica a las suscripciones, cursos y códigos de regalo comprados en beatloop.eu o en la aplicación web de BeatLoop (app.beatloop.eu). Para las compras en App Store o Google Play se aplican las normas de desistimiento y reembolso de Apple y Google.*
 
 #### Derecho de desistimiento
 
@@ -272,6 +273,16 @@ En caso de desistimiento por su parte, le devolveremos todos los pagos recibidos
 
 Si usted solicitó que la prestación del servicio comenzara durante el plazo de desistimiento, deberá abonarnos un importe proporcional a la parte ya prestada del servicio en el momento en que nos comunique su desistimiento, en relación con el objeto total del contrato.
 
+#### Extinción anticipada en cursos y códigos de regalo (contenido digital)
+
+En los cursos y códigos de regalo, su derecho de desistimiento se extingue antes de que terminen los 14 días en cuanto hayamos comenzado a suministrar el contenido digital —es decir, en cuanto el curso se haya desbloqueado en su cuenta o se le hayan emitido los códigos de regalo—, pero solo si:
+
+- usted aceptó expresamente, antes de la compra, que comencemos el suministro antes de que finalice el plazo de desistimiento,
+- usted confirmó que sabe que con ello pierde su derecho de desistimiento, y
+- le confirmamos el contrato en un soporte duradero, por ejemplo por correo electrónico.
+
+Si no se cumple alguna de estas condiciones, su derecho de desistimiento de 14 días se mantiene, aunque ya haya empezado el curso. Si desiste de la compra de un curso, el acceso al curso finaliza. Si desiste de la compra de un regalo, los códigos de regalo de esa compra dejan de funcionar, incluidos los que ya se hayan canjeado.
+
 #### Modelo de formulario de desistimiento
 
 *(Solo debe cumplimentar y enviar el presente formulario si desea desistir del contrato.)*
@@ -295,6 +306,29 @@ Si usted solicitó que la prestación del servicio comenzara durante el plazo de
 #### Resolución de litigios en línea
 
 La Comisión Europea facilita una plataforma de resolución de litigios en línea en [https://ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr). No estamos obligados ni dispuestos a participar en procedimientos de resolución de litigios ante una junta de arbitraje de consumo.
+
+### 7.7 Compra de Cursos
+
+Además de la suscripción Premium, BeatLoop ofrece cursos de baile con lecciones en vídeo. Un curso puede ser **gratuito**, **incluido en Premium** o **de venta individual**.
+
+- Un curso de venta individual es una **compra única**, no una suscripción. No se renueva ni se vuelve a cobrar.
+- Puede comprarlo en la app de iOS (compra integrada de Apple), en la app de Android (Google Play Billing) o en la aplicación web de BeatLoop en app.beatloop.eu (RevenueCat Web Billing, con el pago procesado por Stripe). Se aplica el precio mostrado antes de la compra; cualquier descuento de socio o precio de lanzamiento ya está incluido en él.
+- Tras el pago, el curso se desbloquea para su cuenta de BeatLoop, sin límite de tiempo, en todos los dispositivos en los que haya iniciado sesión.
+- Si dejamos de ofrecer un curso, este sigue disponible para quienes ya lo hayan comprado.
+- Un curso comprado está vinculado a su cuenta. No puede transferirse a otra cuenta, y el acceso finaliza si su cuenta se elimina definitivamente (Sección 9.7).
+- Reembolsos: en las compras en App Store y Google Play deciden Apple y Google conforme a sus propias políticas. En las compras en beatloop.eu o app.beatloop.eu se aplican la Sección 7.5 y su derecho de desistimiento conforme a la Sección 7.6. Si se reembolsa la compra de un curso, el acceso al curso finaliza.
+
+### 7.8 Códigos de Regalo
+
+Puede comprar un curso como regalo: para usted más un amigo o amiga, o solo como uno o varios códigos de regalo. Los códigos de regalo se compran de las mismas formas que los cursos (Sección 7.7).
+
+- **Entrega:** tras el pago recibe los códigos de regalo en la app y en **Cuenta → Mis regalos**, y además se los enviamos, con una tarjeta de regalo imprimible (PDF), a la dirección de correo de su cuenta. Puede compartirlos como enlace, código QR o por correo electrónico.
+- **Canje:** cada código puede canjearse **una sola vez** y desbloquea el curso, sin coste adicional, para la cuenta que lo canjea. Quien canjea primero un código recibe el curso, así que comparta los códigos solo con la persona a la que van destinados. Quien ya tiene el curso no puede canjear el código; este sigue siendo válido y puede regalarse a otra persona.
+- **Validez:** los códigos de regalo no caducan.
+- **Sin valor en efectivo:** los códigos de regalo no pueden canjearse por dinero ni se reembolsan por separado. Solo sirven para el curso para el que se compraron.
+- **Códigos perdidos o compartidos:** puede ver sus códigos en cualquier momento en **Cuenta → Mis regalos**. No podemos sustituir un código que otra persona ya haya canjeado.
+- **Reembolso y desistimiento:** si se reembolsa la compra de un regalo o se desiste de ella, todos los códigos de regalo de esa compra dejan de funcionar. También se anulan los códigos ya canjeados, y la persona que recibió el regalo pierde el acceso al curso.
+- En caso de abuso, como intentar adivinar códigos, podemos bloquear códigos o cuentas.
 
 ## 8. Derechos de Propiedad Intelectual
 
@@ -453,4 +487,4 @@ Wichterichstraße 4
 **Al crear una cuenta o usar BeatLoop, usted reconoce que ha leído, entendido y acepta quedar vinculado por estas Condiciones del Servicio y nuestra Política de Privacidad.**
 
 
-**Estas Condiciones se actualizaron por última vez el 11 de noviembre de 2026 y entran en vigor inmediatamente después de su aceptación.**
+**Estas Condiciones se actualizaron por última vez el 2 de diciembre de 2026 y entran en vigor inmediatamente después de su aceptación.**
