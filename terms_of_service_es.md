@@ -313,7 +313,7 @@ Además de la suscripción Premium, BeatLoop ofrece cursos de baile con leccione
 
 - Un curso de venta individual es una **compra única**, no una suscripción. No se renueva ni se vuelve a cobrar.
 - Puede comprarlo en la app de iOS (compra integrada de Apple), en la app de Android (Google Play Billing) o en la aplicación web de BeatLoop en app.beatloop.eu (RevenueCat Web Billing, con el pago procesado por Stripe). Se aplica el precio mostrado antes de la compra; cualquier descuento de socio o precio de lanzamiento ya está incluido en él.
-- Tras el pago, el curso se desbloquea para su cuenta de BeatLoop, sin límite de tiempo, en todos los dispositivos en los que haya iniciado sesión.
+- Tras el pago, el curso se desbloquea para su cuenta de BeatLoop mientras ofrezcamos la app BeatLoop, en todos los dispositivos en los que haya iniciado sesión.
 - Si dejamos de ofrecer un curso, este sigue disponible para quienes ya lo hayan comprado.
 - Un curso comprado está vinculado a su cuenta. No puede transferirse a otra cuenta, y el acceso finaliza si su cuenta se elimina definitivamente (Sección 9.7).
 - Reembolsos: en las compras en App Store y Google Play deciden Apple y Google conforme a sus propias políticas. En las compras en beatloop.eu o app.beatloop.eu se aplican la Sección 7.5 y su derecho de desistimiento conforme a la Sección 7.6. Si se reembolsa la compra de un curso, el acceso al curso finaliza.
@@ -327,7 +327,7 @@ Puede comprar un curso como regalo: para usted más un amigo o amiga, o solo com
 - **Validez:** los códigos de regalo no caducan.
 - **Sin valor en efectivo:** los códigos de regalo no pueden canjearse por dinero ni se reembolsan por separado. Solo sirven para el curso para el que se compraron.
 - **Códigos perdidos o compartidos:** puede ver sus códigos en cualquier momento en **Cuenta → Mis regalos**. No podemos sustituir un código que otra persona ya haya canjeado.
-- **Reembolso y desistimiento:** si se reembolsa la compra de un regalo o se desiste de ella, todos los códigos de regalo de esa compra dejan de funcionar. También se anulan los códigos ya canjeados, y la persona que recibió el regalo pierde el acceso al curso.
+- **Reembolso y desistimiento:** si se reembolsa la compra de un regalo o se desiste de ella, todos los códigos de regalo de esa compra dejan de funcionar. También se anulan los códigos ya canjeados, y la persona que recibió el regalo pierde el acceso al curso. Téngalo en cuenta antes de solicitar un reembolso o desistir; cuando lo haga con nosotros, se lo recordaremos.
 - En caso de abuso, como intentar adivinar códigos, podemos bloquear códigos o cuentas.
 
 ## 8. Derechos de Propiedad Intelectual

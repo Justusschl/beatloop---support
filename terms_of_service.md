@@ -313,7 +313,7 @@ In addition to the Premium subscription, BeatLoop offers dance courses with vide
 
 - A course sold individually is a **one-time purchase**, not a subscription. It does not renew and is not charged again.
 - You can buy it in the iOS app (Apple In-App Purchase), in the Android app (Google Play Billing), or in the BeatLoop web app at app.beatloop.eu (RevenueCat Web Billing with payment processed by Stripe). The price shown before you buy applies; any partner discount or early-bird price is shown in that price.
-- After payment, the course is unlocked for your BeatLoop account, with no time limit, on every device where you are signed in.
+- After payment, the course is unlocked for your BeatLoop account for as long as we offer the BeatLoop app, on every device where you are signed in.
 - If we stop offering a course, it remains available to people who have already bought it.
 - A course you bought is tied to your account. It cannot be transferred to another account, and access ends if your account is permanently deleted (Section 9.7).
 - Refunds: for App Store and Google Play purchases, Apple and Google decide under their own policies. For purchases on beatloop.eu or app.beatloop.eu, Section 7.5 and your right of withdrawal under Section 7.6 apply. If a course purchase is refunded, access to the course ends.
@@ -327,7 +327,7 @@ You can buy a course as a gift: for yourself plus one friend, or as one or more 
 - **Validity:** gift codes do not expire.
 - **No cash value:** gift codes cannot be exchanged for cash and are not refunded on their own. They cannot be used for anything other than the course they were bought for.
 - **Lost or shared codes:** you can see your codes at any time under **Account → My gifts**. We cannot replace a code that someone else has already redeemed.
-- **Refunds and withdrawal:** if a gift purchase is refunded or withdrawn from, all gift codes from that purchase stop working. Codes that have already been redeemed are also cancelled, and the recipient loses access to the course.
+- **Refunds and withdrawal:** if a gift purchase is refunded or withdrawn from, all gift codes from that purchase stop working. Codes that have already been redeemed are also cancelled, and the recipient loses access to the course. Please keep this in mind before you ask for a refund or withdraw; when you do so with us, we will point it out to you again.
 - Misuse, such as trying to guess codes, may lead to codes or accounts being blocked.
 
 ## 8. Intellectual Property Rights

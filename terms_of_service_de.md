@@ -313,7 +313,7 @@ Neben dem Premium-Abonnement bietet BeatLoop Tanzkurse mit Videolektionen an. Ei
 
 - Ein einzeln verkaufter Kurs ist ein **einmaliger Kauf**, kein Abonnement. Er verlängert sich nicht und wird nicht erneut berechnet.
 - Sie können ihn in der iOS-App (Apple In-App-Kauf), in der Android-App (Google Play Billing) oder in der BeatLoop-Web-App unter app.beatloop.eu kaufen (RevenueCat Web Billing, Zahlungsabwicklung durch Stripe). Es gilt der vor dem Kauf angezeigte Preis; ein Partnerrabatt oder Frühbucherpreis ist darin bereits enthalten.
-- Nach der Zahlung wird der Kurs für Ihr BeatLoop-Konto zeitlich unbegrenzt freigeschaltet, auf allen Geräten, auf denen Sie angemeldet sind.
+- Nach der Zahlung wird der Kurs für Ihr BeatLoop-Konto freigeschaltet, solange wir die BeatLoop-App anbieten, auf allen Geräten, auf denen Sie angemeldet sind.
 - Wenn wir einen Kurs nicht mehr anbieten, bleibt er für alle verfügbar, die ihn bereits gekauft haben.
 - Ein gekaufter Kurs ist an Ihr Konto gebunden. Er kann nicht auf ein anderes Konto übertragen werden, und der Zugang endet, wenn Ihr Konto endgültig gelöscht wird (Ziffer 9.7).
 - Erstattungen: Für Käufe im App Store und bei Google Play entscheiden Apple und Google nach ihren eigenen Richtlinien. Für Käufe über beatloop.eu oder app.beatloop.eu gelten Ziffer 7.5 und Ihr Widerrufsrecht nach Ziffer 7.6. Wird ein Kurskauf erstattet, endet der Zugang zum Kurs.
@@ -327,7 +327,7 @@ Sie können einen Kurs als Geschenk kaufen: für sich selbst plus eine Freundin 
 - **Gültigkeit:** Geschenkcodes verfallen nicht.
 - **Keine Barauszahlung:** Geschenkcodes können nicht in Geld umgetauscht und nicht einzeln erstattet werden. Sie gelten nur für den Kurs, für den sie gekauft wurden.
 - **Verlorene oder weitergegebene Codes:** Ihre Codes sehen Sie jederzeit unter **Konto → Meine Geschenke**. Einen Code, den bereits jemand anderes eingelöst hat, können wir nicht ersetzen.
-- **Erstattung und Widerruf:** Wird ein Geschenkkauf erstattet oder widerrufen, werden alle Geschenkcodes aus diesem Kauf ungültig. Auch bereits eingelöste Codes werden aufgehoben, und die beschenkte Person verliert den Zugang zum Kurs.
+- **Erstattung und Widerruf:** Wird ein Geschenkkauf erstattet oder widerrufen, werden alle Geschenkcodes aus diesem Kauf ungültig. Auch bereits eingelöste Codes werden aufgehoben, und die beschenkte Person verliert den Zugang zum Kurs. Bitte bedenken Sie das, bevor Sie eine Erstattung verlangen oder widerrufen; wenn Sie dies bei uns tun, weisen wir Sie noch einmal darauf hin.
 - Bei Missbrauch, etwa dem Versuch, Codes zu erraten, können Codes oder Konten gesperrt werden.
 
 ## 8. Rechte am geistigen Eigentum
