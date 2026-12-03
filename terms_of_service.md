@@ -1,7 +1,7 @@
 # Terms of Service (Allgemeine Geschäftsbedingungen - AGB)
 
 **Effective Date:** February 15, 2026
-**Last Updated:** November 11, 2026
+**Last Updated:** December 2, 2026
 
 ## 1. Service Provider and Scope
 
@@ -237,17 +237,18 @@ Cancellation is not the same as withdrawal (Section 7.6) and does not by itself 
 
 ### 7.5 Refunds for Purchases Made on beatloop.eu
 
-This section applies **only** to subscriptions bought directly on our website. Refunds for App Store and Google Play purchases are decided by Apple and Google under their own policies, and we have no power to grant or refuse them.
+This section applies **only** to purchases made directly on our website or in the BeatLoop web app (app.beatloop.eu): subscriptions, courses and gift codes. Refunds for App Store and Google Play purchases are decided by Apple and Google under their own policies, and we have no power to grant or refuse them.
 
 - Your statutory rights — in particular the **right of withdrawal in Section 7.6** — apply in full and are unaffected by anything in this section
 - Because every web subscription begins with a **7-day free trial**, you can end it before any money is taken
 - Beyond your statutory rights, we may grant a refund at our discretion. If you are unhappy with BeatLoop, write to **support@on-beat.de** and tell us why — we would rather hear from you than have you pay for something you do not use
 - Where a subscription payment is refunded in full, the subscription is cancelled at the same time and Premium access ends
+- Where a course or gift purchase is refunded, access to the course ends and the gift codes from that purchase stop working (Sections 7.7 and 7.8)
 - Refunds are returned to the original payment method
 
 ### 7.6 Right of Withdrawal for Consumers (Widerrufsrecht)
 
-*This section applies if you are a consumer, i.e. a natural person entering into the contract for purposes outside your trade, business or profession. It applies to subscriptions purchased on beatloop.eu.*
+*This section applies if you are a consumer, i.e. a natural person entering into the contract for purposes outside your trade, business or profession. It applies to subscriptions, courses and gift codes purchased on beatloop.eu or in the BeatLoop web app (app.beatloop.eu). For purchases in the App Store or Google Play, the withdrawal and refund rules of Apple and Google apply.*
 
 #### Right of withdrawal
 
@@ -272,6 +273,16 @@ If you withdraw from this contract, we shall reimburse to you all payments recei
 
 If you requested that the provision of services should begin during the withdrawal period, you shall pay us a reasonable amount corresponding to the proportion of services already provided up to the point at which you notify us of your withdrawal, compared with the total scope of services provided for in the contract.
 
+#### Early expiry for courses and gift codes (digital content)
+
+For courses and gift codes, your right of withdrawal expires before the end of the 14 days once we have begun to supply the digital content — that is, once the course has been unlocked in your account or the gift codes have been issued to you — but only if:
+
+- you expressly agreed, before buying, that we begin supplying it before the withdrawal period ends,
+- you confirmed that you know you thereby lose your right of withdrawal, and
+- we confirmed the contract to you on a durable medium, for example by email.
+
+If any of these conditions is not met, your 14-day right of withdrawal remains in place, even if you have already started the course. If you withdraw from a course purchase, access to the course ends. If you withdraw from a gift purchase, the gift codes from that purchase stop working, including codes that have already been redeemed.
+
 #### Model withdrawal form
 
 *(Complete and return this form only if you wish to withdraw from the contract.)*
@@ -295,6 +306,29 @@ If you requested that the provision of services should begin during the withdraw
 #### Online dispute resolution
 
 The European Commission provides a platform for online dispute resolution at [https://ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr). We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board.
+
+### 7.7 Course Purchases
+
+In addition to the Premium subscription, BeatLoop offers dance courses with video lessons. A course can be **free**, **included with Premium**, or **sold individually**.
+
+- A course sold individually is a **one-time purchase**, not a subscription. It does not renew and is not charged again.
+- You can buy it in the iOS app (Apple In-App Purchase), in the Android app (Google Play Billing), or in the BeatLoop web app at app.beatloop.eu (RevenueCat Web Billing with payment processed by Stripe). The price shown before you buy applies; any partner discount or early-bird price is shown in that price.
+- After payment, the course is unlocked for your BeatLoop account for as long as we offer the BeatLoop app, on every device where you are signed in.
+- If we stop offering a course, it remains available to people who have already bought it.
+- A course you bought is tied to your account. It cannot be transferred to another account, and access ends if your account is permanently deleted (Section 9.7).
+- Refunds: for App Store and Google Play purchases, Apple and Google decide under their own policies. For purchases on beatloop.eu or app.beatloop.eu, Section 7.5 and your right of withdrawal under Section 7.6 apply. If a course purchase is refunded, access to the course ends.
+
+### 7.8 Gift Codes
+
+You can buy a course as a gift: for yourself plus one friend, or as one or more gift codes only. Gift codes are bought in the same ways as courses (Section 7.7).
+
+- **Delivery:** after payment you receive the gift codes in the app and under **Account → My gifts**, and we also send them, with a printable gift card (PDF), to the email address of your account. You can pass them on as a link, a QR code or by email.
+- **Redemption:** each code can be redeemed **once** and unlocks the course for the account that redeems it, at no further cost. Whoever redeems a code first receives the course, so please share codes only with the person they are meant for. A person who already owns the course cannot redeem the code; it stays valid and can be passed on.
+- **Validity:** gift codes do not expire.
+- **No cash value:** gift codes cannot be exchanged for cash and are not refunded on their own. They cannot be used for anything other than the course they were bought for.
+- **Lost or shared codes:** you can see your codes at any time under **Account → My gifts**. We cannot replace a code that someone else has already redeemed.
+- **Refunds and withdrawal:** if a gift purchase is refunded or withdrawn from, all gift codes from that purchase stop working. Codes that have already been redeemed are also cancelled, and the recipient loses access to the course. Please keep this in mind before you ask for a refund or withdraw; when you do so with us, we will point it out to you again.
+- Misuse, such as trying to guess codes, may lead to codes or accounts being blocked.
 
 ## 8. Intellectual Property Rights
 
@@ -453,4 +487,4 @@ Wichterichstraße 4
 **By creating an account or using BeatLoop, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service and our Privacy Policy.**
 
 
-**These Terms were last updated on November 11, 2026, and become effective immediately upon acceptance.**
+**These Terms were last updated on December 2, 2026, and become effective immediately upon acceptance.**
