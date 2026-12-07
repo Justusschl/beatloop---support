@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** February 15, 2026
-**Last Updated:** December 2, 2026
+**Last Updated:** December 7, 2026
 
 ## 1. Data Controller Information
 
@@ -223,29 +223,31 @@ Push notifications, and in particular **promotional** notifications, are sent **
 
 We use **Firebase Cloud Messaging (FCM)**, a service of Google Ireland Limited, as our delivery processor. Firebase Cloud Messaging is the **only** Firebase product we use — we do not use Firebase Analytics, Crashlytics, Firebase Authentication, Firestore, or Firebase Storage.
 
-Delivery is **topic-based, not individually addressed**. When you consent, your device subscribes to broadcast topics. The only two attributes used to select an audience are your **subscription tier** (premium or free) and your **app language**. Campaigns are sent to a whole topic at once. **We do not send notifications to individuals, and we do not build behavioural profiles for notification targeting.**
+**Topics and selected groups.** When you consent, your device subscribes to broadcast topics based on your **subscription tier** (premium or free) and your **app language**, and some campaigns are sent to a whole topic at once. In addition, while your consent is active, we store your device's push token with your BeatLoop account (see below), so that we can send a campaign to a **selected group of users** instead of a whole topic — for example users who joined in the last few days, users who own or have not yet bought a particular course, or users with a particular plan. We select these groups only from the data we already hold about your account (see Section 9.2): the date you signed up, your subscription tier and plan, your app language, the courses you own, and your saved practice progress in courses. We do not use the product analytics described in Section 14 for this. Our notifications are campaigns written for a group, not personal messages.
 
-**Device registration token.** For Firebase Cloud Messaging to function, the Firebase SDK registers your device with Google, and Google issues a device registration token. **BeatLoop never reads, receives, or stores this token, and we store no device identifiers for notification purposes.** Google processes the token under its own privacy policy. This registration happens when the App starts, before you are asked for notification consent; you can prevent it by denying BeatLoop notification permission at the operating system level.
+**Device registration token (push token).** For Firebase Cloud Messaging to function, the Firebase SDK registers your device with Google, and Google issues a device registration token. This registration happens when the App starts, before you are asked for notification consent; you can prevent it by denying BeatLoop notification permission at the operating system level. **Only while you have agreed to notifications in the App, your operating system allows notifications, and you are signed in**, the App sends this token to our server. We store it together with your account ID, your platform (iOS or Android), your app language, and the time it was stored or last updated. The stored tokens can be read only by our own campaign tools, never by the App or by other users. We delete the token from our server as soon as you switch notifications off in the App or sign out, the next time you open the App after revoking the permission in your system settings, and in any case when your account is erased (Section 12.5). Before every campaign we also check that your consent is still recorded in your profile, so a withdrawal on another device takes effect at once. Google processes the token under its own privacy policy.
 
 ### 6.4 Information Stored on Your Device (§ 25 TDDDG)
 
-With your consent, BeatLoop stores your notification consent choice and the list of topics your device is subscribed to, so that only changes need to be issued rather than re-subscribing on every launch. Under **§ 25 TDDDG** this on-device storage requires your consent, which is obtained by the prompt described in Section 6.2.
+With your consent, BeatLoop stores your notification consent choice, the list of topics your device is subscribed to and, while your consent is active, the push token last sent to our server together with its language and the account it belongs to, so that the App only contacts our server when something has changed rather than on every launch. Under **§ 25 TDDDG** this on-device storage requires your consent, which is obtained by the prompt described in Section 6.2.
 
 ### 6.5 Withdrawing Consent
 
 You can withdraw consent at any time, and doing so is **as easy as giving it** (GDPR Article 7(3)):
 
-- **In the App:** Account → Settings → notifications toggle. Switching it off immediately unsubscribes your device from every topic.
+- **In the App:** Account → Settings → notifications toggle. Switching it off immediately unsubscribes your device from every topic and deletes its push token from our server.
 - **On your device:** revoke the notification permission in your iOS or Android system settings.
 - **By email:** privacy@on-beat.de
 
-When you sign out, your device is unsubscribed from all topics automatically.
+When you sign out, your device is unsubscribed from all topics and its push token is deleted from our server automatically.
 
 ### 6.6 Email Communications
 
 Transactional emails (password reset, account confirmation, purchase receipts, and gift codes, see Section 4.6) are sent on the basis of contract performance. **Newsletter and marketing emails are sent only with your separate, explicit consent** (Art. 6(1)(a) GDPR together with § 7(2) UWG), and every such email contains an unsubscribe link.
 
 **Newsletter with double opt-in.** Our newsletter brings salsa tips, news about new courses, and offers. You can ask for it with the optional, unticked box when you sign up in the App or on our Website, in the App under **Account → Newsletter**, or when the App offers it to you. Asking only *requests* the newsletter: we then send you a confirmation email, and you are subscribed only after you click the button in it (double opt-in). We record when you asked, when we sent the confirmation email, when you confirmed, and the language of your newsletter. A request that is not confirmed lapses after 30 days.
+
+**Groups by plan and course.** Not every newsletter goes to every subscriber. So that you get content that fits you, we may choose the recipients of a newsletter by your **plan** (free, free trial, monthly subscription, yearly subscription, or premium from a gift or promo code) and by **course**: whether you own a course, whether you have saved practice progress in one of its lessons, or whether you have not bought it yet. We work this out from your account data (your subscription status as reported by Apple, Google or RevenueCat, your course purchases and gift redemptions, and your practice progress) at the moment a newsletter is sent. We do not keep a separate marketing profile for this and do not use the product analytics described in Section 14. If you unsubscribe, you are no longer selected for any group.
 
 **Free mini course.** We offer our free "Advanced Cuban Salsa Mini Course" together with the newsletter. The newsletter is **not** a condition: you can unlock the course without signing up, and you keep it if you unsubscribe later.
 
@@ -391,7 +393,7 @@ The following services may process your data outside the EU:
 - Operator: Google Ireland Limited
 - Data location: European Union and United States
 - Purpose: Delivery of push notifications to your device (see Section 6)
-- Data processed: device registration token, topic subscriptions, notification content
+- Data processed: device registration token (which we also store with your account while your consent is active, see Section 6.3), topic subscriptions, notification content
 - Safeguards: Google Cloud Data Processing Addendum, Standard Contractual Clauses, EU-US Data Privacy Framework
 
 **RevenueCat (Subscription Management and Website Checkout):**

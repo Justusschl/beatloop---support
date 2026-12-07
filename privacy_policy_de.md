@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 2. Dezember 2026
+**Zuletzt aktualisiert:** 7. Dezember 2026
 
 ## 1. Informationen zum Verantwortlichen
 
@@ -223,29 +223,31 @@ Push-Benachrichtigungen, insbesondere **werbliche** Benachrichtigungen, werden *
 
 Wir nutzen **Firebase Cloud Messaging (FCM)**, einen Dienst der Google Ireland Limited, als Auftragsverarbeiter für die Zustellung. Firebase Cloud Messaging ist das **einzige** Firebase-Produkt, das wir einsetzen — wir verwenden weder Firebase Analytics noch Crashlytics, Firebase Authentication, Firestore oder Firebase Storage.
 
-Die Zustellung erfolgt **themenbasiert und nicht individuell adressiert**. Mit Ihrer Einwilligung abonniert Ihr Gerät Broadcast-Themen. Die einzigen beiden Merkmale zur Auswahl der Zielgruppe sind Ihre **Abonnementstufe** (Premium oder kostenlos) und Ihre **App-Sprache**. Kampagnen werden jeweils an ein gesamtes Thema gesendet. **Wir senden keine Benachrichtigungen an einzelne Personen und erstellen keine Verhaltensprofile für die Ausspielung von Benachrichtigungen.**
+**Themen und ausgewählte Gruppen.** Mit Ihrer Einwilligung abonniert Ihr Gerät Broadcast-Themen nach Ihrer **Abonnementstufe** (Premium oder kostenlos) und Ihrer **App-Sprache**; manche Kampagnen werden an ein gesamtes Thema gesendet. Solange Ihre Einwilligung besteht, speichern wir außerdem das Push-Token Ihres Geräts zusammen mit Ihrem BeatLoop-Konto (siehe unten), damit wir eine Kampagne statt an ein ganzes Thema an eine **ausgewählte Gruppe von Nutzern** senden können — zum Beispiel an Nutzer, die sich in den letzten Tagen registriert haben, die einen bestimmten Kurs besitzen oder noch nicht gekauft haben, oder die einen bestimmten Tarif haben. Diese Gruppen bilden wir ausschließlich aus Daten, die wir ohnehin zu Ihrem Konto speichern (siehe Abschnitt 9.2): Registrierungsdatum, Abonnementstufe und Tarif, App-Sprache, Ihre Kurse und Ihr gespeicherter Übungsfortschritt in Kursen. Die in Abschnitt 14 beschriebene Produktanalyse nutzen wir dafür nicht. Unsere Benachrichtigungen sind Kampagnen für eine Gruppe, keine persönlichen Nachrichten.
 
-**Geräteregistrierungs-Token.** Damit Firebase Cloud Messaging funktioniert, registriert das Firebase-SDK Ihr Gerät bei Google, und Google stellt ein Geräteregistrierungs-Token aus. **BeatLoop liest, empfängt und speichert dieses Token zu keinem Zeitpunkt, und wir speichern keine Gerätekennungen für Benachrichtigungszwecke.** Google verarbeitet das Token nach seiner eigenen Datenschutzerklärung. Diese Registrierung erfolgt beim Start der App, bevor Sie um Ihre Einwilligung gebeten werden; Sie können sie verhindern, indem Sie BeatLoop die Benachrichtigungsberechtigung auf Betriebssystemebene verweigern.
+**Geräteregistrierungs-Token (Push-Token).** Damit Firebase Cloud Messaging funktioniert, registriert das Firebase-SDK Ihr Gerät bei Google, und Google stellt ein Geräteregistrierungs-Token aus. Diese Registrierung erfolgt beim Start der App, bevor Sie um Ihre Einwilligung gebeten werden; Sie können sie verhindern, indem Sie BeatLoop die Benachrichtigungsberechtigung auf Betriebssystemebene verweigern. **Nur solange Sie Benachrichtigungen in der App zugestimmt haben, Ihr Betriebssystem Benachrichtigungen erlaubt und Sie angemeldet sind**, übermittelt die App dieses Token an unseren Server. Wir speichern es zusammen mit Ihrer Konto-ID, Ihrer Plattform (iOS oder Android), Ihrer App-Sprache und dem Zeitpunkt der Speicherung bzw. letzten Aktualisierung. Die gespeicherten Token können nur unsere eigenen Kampagnen-Werkzeuge lesen, nie die App oder andere Nutzer. Wir löschen das Token von unserem Server, sobald Sie Benachrichtigungen in der App ausschalten oder sich abmelden, beim nächsten Öffnen der App, nachdem Sie die Berechtigung in den Systemeinstellungen entzogen haben, und in jedem Fall bei der endgültigen Löschung Ihres Kontos (Abschnitt 12.5). Vor jeder Kampagne prüfen wir zusätzlich, ob Ihre Einwilligung noch in Ihrem Profil vermerkt ist, sodass ein Widerruf auf einem anderen Gerät sofort wirkt. Google verarbeitet das Token nach seiner eigenen Datenschutzerklärung.
 
 ### 6.4 Auf Ihrem Endgerät gespeicherte Informationen (§ 25 TDDDG)
 
-Mit Ihrer Einwilligung speichert BeatLoop Ihre Entscheidung über Benachrichtigungen sowie die Liste der von Ihrem Gerät abonnierten Themen, sodass nur Änderungen übermittelt werden müssen und nicht bei jedem Start erneut abonniert wird. Nach **§ 25 TDDDG** erfordert diese Speicherung auf dem Endgerät Ihre Einwilligung, die über die in Abschnitt 6.2 beschriebene Abfrage eingeholt wird.
+Mit Ihrer Einwilligung speichert BeatLoop Ihre Entscheidung über Benachrichtigungen, die Liste der von Ihrem Gerät abonnierten Themen und, solange Ihre Einwilligung besteht, das zuletzt an unseren Server übermittelte Push-Token mit seiner Sprache und dem zugehörigen Konto, sodass die App unseren Server nur bei Änderungen kontaktiert und nicht bei jedem Start. Nach **§ 25 TDDDG** erfordert diese Speicherung auf dem Endgerät Ihre Einwilligung, die über die in Abschnitt 6.2 beschriebene Abfrage eingeholt wird.
 
 ### 6.5 Widerruf der Einwilligung
 
 Sie können Ihre Einwilligung jederzeit widerrufen; der Widerruf ist **so einfach wie die Erteilung** (Art. 7 Abs. 3 DSGVO):
 
-- **In der App:** Konto → Einstellungen → Schalter für Benachrichtigungen. Das Ausschalten beendet sofort alle Themen-Abonnements Ihres Geräts.
+- **In der App:** Konto → Einstellungen → Schalter für Benachrichtigungen. Das Ausschalten beendet sofort alle Themen-Abonnements Ihres Geräts und löscht sein Push-Token von unserem Server.
 - **Auf Ihrem Gerät:** Entziehen Sie die Benachrichtigungsberechtigung in den iOS- oder Android-Systemeinstellungen.
 - **Per E-Mail:** privacy@on-beat.de
 
-Bei der Abmeldung von Ihrem Konto werden die Themen-Abonnements Ihres Geräts automatisch beendet.
+Bei der Abmeldung von Ihrem Konto werden die Themen-Abonnements Ihres Geräts automatisch beendet und sein Push-Token von unserem Server gelöscht.
 
 ### 6.6 E-Mail-Kommunikation
 
 Transaktions-E-Mails (Passwortzurücksetzung, Kontobestätigung, Kaufbelege und Geschenkcodes, siehe Abschnitt 4.6) werden zur Vertragserfüllung versendet. **Newsletter und Marketing-E-Mails werden ausschließlich mit Ihrer gesonderten, ausdrücklichen Einwilligung versendet** (Art. 6 Abs. 1 lit. a DSGVO in Verbindung mit § 7 Abs. 2 UWG), und jede solche E-Mail enthält einen Abmeldelink.
 
 **Newsletter mit Double-Opt-in.** Unser Newsletter enthält Salsa-Tipps, Neuigkeiten zu neuen Kursen und Angebote. Sie können ihn über das freiwillige, nicht vorausgewählte Kästchen bei der Registrierung in der App oder auf unserer Website anfordern, in der App unter **Konto → Newsletter** oder wenn die App ihn Ihnen anbietet. Damit fordern Sie den Newsletter nur *an*: Wir senden Ihnen dann eine Bestätigungs-E-Mail, und angemeldet sind Sie erst, wenn Sie auf die Schaltfläche darin klicken (Double-Opt-in). Wir speichern, wann Sie ihn angefordert haben, wann wir die Bestätigungs-E-Mail gesendet haben, wann Sie bestätigt haben, und die Sprache Ihres Newsletters. Eine nicht bestätigte Anfrage verfällt nach 30 Tagen.
+
+**Gruppen nach Tarif und Kurs.** Nicht jeder Newsletter geht an alle Abonnenten. Damit Sie Inhalte erhalten, die zu Ihnen passen, können wir die Empfänger eines Newsletters nach Ihrem **Tarif** (kostenlos, kostenlose Testphase, Monatsabo, Jahresabo oder Premium über einen Geschenk- oder Aktionscode) und nach **Kurs** auswählen: ob Sie einen Kurs besitzen, ob Sie in einer seiner Lektionen Übungsfortschritt gespeichert haben oder ob Sie ihn noch nicht gekauft haben. Dies ermitteln wir aus Ihren Kontodaten (Ihrem Abonnementstatus, wie ihn Apple, Google oder RevenueCat melden, Ihren Kurskäufen und eingelösten Geschenken sowie Ihrem Übungsfortschritt) zum Zeitpunkt des Versands. Wir führen dafür kein separates Marketingprofil und nutzen nicht die in Abschnitt 14 beschriebene Produktanalyse. Wenn Sie sich abmelden, werden Sie für keine Gruppe mehr ausgewählt.
 
 **Kostenloser Mini-Kurs.** Zusammen mit dem Newsletter bieten wir unseren kostenlosen „Advanced Cuban Salsa Mini Course" an. Der Newsletter ist **keine** Bedingung: Sie können den Kurs auch ohne Anmeldung freischalten und behalten ihn, wenn Sie sich später abmelden.
 
@@ -409,7 +411,7 @@ Die folgenden Dienste können Ihre Daten außerhalb der EU verarbeiten:
 - Betreiber: Google Ireland Limited
 - Datenstandort: Europäische Union und Vereinigte Staaten
 - Zweck: Zustellung von Push-Benachrichtigungen an Ihr Gerät (siehe Abschnitt 6)
-- Verarbeitete Daten: Geräteregistrierungs-Token, Themen-Abonnements, Inhalt der Benachrichtigung
+- Verarbeitete Daten: Geräteregistrierungs-Token (das wir, solange Ihre Einwilligung besteht, auch mit Ihrem Konto speichern, siehe Abschnitt 6.3), Themen-Abonnements, Inhalt der Benachrichtigung
 - Schutzmaßnahmen: Google Cloud Data Processing Addendum, Standardvertragsklauseln, EU-US Data Privacy Framework
 
 **RevenueCat (Abonnementverwaltung und Bezahlseite der Website):**
