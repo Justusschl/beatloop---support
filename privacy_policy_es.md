@@ -1,7 +1,7 @@
 # Política de Privacidad
 
 **Fecha de Entrada en Vigor:** 15 de febrero de 2026
-**Última Actualización:** 2 de diciembre de 2026
+**Última Actualización:** 7 de diciembre de 2026
 
 ## 1. Información sobre el Responsable del Tratamiento
 
@@ -223,29 +223,31 @@ Las notificaciones push, y en particular las **promocionales**, se envían **ún
 
 Utilizamos **Firebase Cloud Messaging (FCM)**, un servicio de Google Ireland Limited, como encargado del tratamiento para el envío. Firebase Cloud Messaging es el **único** producto de Firebase que utilizamos: no usamos Firebase Analytics, Crashlytics, Firebase Authentication, Firestore ni Firebase Storage.
 
-El envío se realiza **por temas, no de forma individualizada**. Cuando usted da su consentimiento, su dispositivo se suscribe a temas de difusión. Los dos únicos atributos utilizados para seleccionar la audiencia son su **nivel de suscripción** (premium o gratuito) y el **idioma de la aplicación**. Las campañas se envían a un tema completo de una sola vez. **No enviamos notificaciones a personas concretas ni elaboramos perfiles de comportamiento para segmentar notificaciones.**
+**Temas y grupos seleccionados.** Cuando usted da su consentimiento, su dispositivo se suscribe a temas de difusión según su **nivel de suscripción** (premium o gratuito) y el **idioma de la aplicación**, y algunas campañas se envían a un tema completo. Además, mientras su consentimiento esté activo, almacenamos el token push de su dispositivo junto con su cuenta de BeatLoop (véase más abajo), para poder enviar una campaña a un **grupo seleccionado de usuarios** en lugar de a un tema completo; por ejemplo, a usuarios que se registraron en los últimos días, que tienen o aún no han comprado un curso determinado, o que tienen un plan determinado. Formamos estos grupos únicamente con los datos que ya conservamos sobre su cuenta (véase la Sección 9.2): la fecha de registro, su nivel de suscripción y plan, el idioma de la aplicación, los cursos que posee y su progreso de práctica guardado en los cursos. No utilizamos para ello la analítica de producto descrita en la Sección 14. Nuestras notificaciones son campañas redactadas para un grupo, no mensajes personales.
 
-**Token de registro del dispositivo.** Para que Firebase Cloud Messaging funcione, el SDK de Firebase registra su dispositivo en Google, y Google emite un token de registro del dispositivo. **BeatLoop nunca lee, recibe ni almacena este token, y no almacenamos identificadores de dispositivo con fines de notificación.** Google trata el token conforme a su propia política de privacidad. Este registro se produce al iniciarse la aplicación, antes de que se le solicite el consentimiento; puede evitarlo denegando a BeatLoop el permiso de notificaciones a nivel del sistema operativo.
+**Token de registro del dispositivo (token push).** Para que Firebase Cloud Messaging funcione, el SDK de Firebase registra su dispositivo en Google, y Google emite un token de registro del dispositivo. Este registro se produce al iniciarse la aplicación, antes de que se le solicite el consentimiento; puede evitarlo denegando a BeatLoop el permiso de notificaciones a nivel del sistema operativo. **Solo mientras usted haya aceptado las notificaciones en la aplicación, su sistema operativo permita las notificaciones y usted haya iniciado sesión**, la aplicación envía este token a nuestro servidor. Lo almacenamos junto con el ID de su cuenta, su plataforma (iOS o Android), el idioma de la aplicación y el momento en que se almacenó o actualizó por última vez. Los tokens almacenados solo pueden ser leídos por nuestras propias herramientas de campañas, nunca por la aplicación ni por otros usuarios. Eliminamos el token de nuestro servidor en cuanto desactiva las notificaciones en la aplicación o cierra sesión, la próxima vez que abra la aplicación tras retirar el permiso en los ajustes del sistema y, en todo caso, cuando se elimine definitivamente su cuenta (Sección 12.5). Antes de cada campaña comprobamos además que su consentimiento sigue registrado en su perfil, de modo que una retirada en otro dispositivo surte efecto de inmediato. Google trata el token conforme a su propia política de privacidad.
 
 ### 6.4 Información Almacenada en Su Dispositivo (§ 25 TDDDG)
 
-Con su consentimiento, BeatLoop almacena su decisión sobre las notificaciones y la lista de temas a los que su dispositivo está suscrito, de modo que solo sea necesario transmitir los cambios en lugar de volver a suscribirse en cada inicio. Conforme al **§ 25 TDDDG**, este almacenamiento en el dispositivo requiere su consentimiento, que se obtiene mediante el aviso descrito en la Sección 6.2.
+Con su consentimiento, BeatLoop almacena su decisión sobre las notificaciones, la lista de temas a los que su dispositivo está suscrito y, mientras su consentimiento esté activo, el último token push enviado a nuestro servidor junto con su idioma y la cuenta a la que pertenece, de modo que la aplicación solo contacte con nuestro servidor cuando algo haya cambiado y no en cada inicio. Conforme al **§ 25 TDDDG**, este almacenamiento en el dispositivo requiere su consentimiento, que se obtiene mediante el aviso descrito en la Sección 6.2.
 
 ### 6.5 Retirada del Consentimiento
 
 Puede retirar su consentimiento en cualquier momento, y hacerlo es **tan sencillo como otorgarlo** (Artículo 7(3) del RGPD):
 
-- **En la aplicación:** Cuenta → Ajustes → interruptor de notificaciones. Al desactivarlo, su dispositivo cancela inmediatamente la suscripción a todos los temas.
+- **En la aplicación:** Cuenta → Ajustes → interruptor de notificaciones. Al desactivarlo, su dispositivo cancela inmediatamente la suscripción a todos los temas y su token push se elimina de nuestro servidor.
 - **En su dispositivo:** revoque el permiso de notificaciones en los ajustes del sistema iOS o Android.
 - **Por correo electrónico:** privacy@on-beat.de
 
-Al cerrar sesión, su dispositivo cancela automáticamente la suscripción a todos los temas.
+Al cerrar sesión, su dispositivo cancela automáticamente la suscripción a todos los temas y su token push se elimina de nuestro servidor.
 
 ### 6.6 Comunicaciones por Correo Electrónico
 
 Los correos electrónicos transaccionales (restablecimiento de contraseña, confirmación de cuenta, recibos de compra y códigos de regalo, véase la Sección 4.6) se envían sobre la base de la ejecución del contrato. **Los boletines y correos de marketing se envían únicamente con su consentimiento separado y explícito** (Art. 6(1)(a) del RGPD en relación con el § 7(2) UWG), y cada uno de ellos contiene un enlace para darse de baja.
 
 **Boletín con doble confirmación (double opt-in).** Nuestro boletín incluye consejos de salsa, novedades sobre nuevos cursos y ofertas. Puede solicitarlo con la casilla opcional y no marcada al registrarse en la App o en nuestro Sitio Web, en la App en **Cuenta → Newsletter** o cuando la App se lo ofrezca. Con ello solo *solicita* el boletín: a continuación le enviamos un correo de confirmación y solo queda suscrito cuando pulsa el botón que contiene (doble confirmación). Registramos cuándo lo solicitó, cuándo enviamos el correo de confirmación, cuándo confirmó y el idioma de su boletín. Una solicitud no confirmada caduca a los 30 días.
+
+**Grupos por plan y por curso.** No todos los boletines se envían a todos los suscriptores. Para que reciba contenido adecuado para usted, podemos elegir a los destinatarios de un boletín según su **plan** (gratuito, prueba gratuita, suscripción mensual, suscripción anual o premium mediante un código de regalo o promocional) y según el **curso**: si posee un curso, si ha guardado progreso de práctica en alguna de sus lecciones o si aún no lo ha comprado. Lo determinamos a partir de los datos de su cuenta (el estado de su suscripción según lo comunican Apple, Google o RevenueCat, sus compras de cursos y regalos canjeados, y su progreso de práctica) en el momento del envío. No mantenemos para ello un perfil de marketing separado ni utilizamos la analítica de producto descrita en la Sección 14. Si se da de baja, deja de ser seleccionado para cualquier grupo.
 
 **Minicurso gratuito.** Junto con el boletín ofrecemos nuestro «Advanced Cuban Salsa Mini Course» gratuito. El boletín **no** es una condición: puede desbloquear el curso sin suscribirse y lo conserva si más adelante se da de baja.
 
@@ -409,7 +411,7 @@ Los siguientes servicios pueden procesar sus datos fuera de la UE:
 - Operador: Google Ireland Limited
 - Ubicación de los datos: Unión Europea y Estados Unidos
 - Finalidad: Envío de notificaciones push a su dispositivo (véase la Sección 6)
-- Datos tratados: token de registro del dispositivo, suscripciones a temas, contenido de la notificación
+- Datos tratados: token de registro del dispositivo (que también almacenamos con su cuenta mientras su consentimiento esté activo, véase la Sección 6.3), suscripciones a temas, contenido de la notificación
 - Salvaguardias: Anexo de Tratamiento de Datos de Google Cloud, Cláusulas Contractuales Tipo, Marco de Privacidad de Datos UE-EE. UU.
 
 **RevenueCat (Gestión de Suscripciones y Página de Pago del Sitio Web):**
