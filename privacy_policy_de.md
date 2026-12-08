@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 2. Dezember 2026
+**Zuletzt aktualisiert:** 8. Dezember 2026
 
 ## 1. Informationen zum Verantwortlichen
 
@@ -46,6 +46,12 @@ Wir verarbeiten Ihre personenbezogenen Daten auf der Grundlage der folgenden Rec
 - Videoaufnahmen von Übungssitzungen (nur lokal gespeichert)
 - Sitzungsmetadaten (Markierungen, Segmente, Loops, Übungsnotizen)
 - Daten zur Organisation und Benennung von Projekten
+
+**Kursbewertungen:**
+- Wenn Sie einen Kurs gekauft haben, kann die App Sie nach bestimmten abgeschlossenen Lektionen bitten, den Kurs mit 1 bis 5 Sternen und einem optionalen Kommentar (bis zu 1.000 Zeichen) zu bewerten. Wir speichern Ihre Bewertung mit Ihrem Konto und dem Kurs. **Ihren Kommentar liest nur das BeatLoop-Team**; andere Nutzer können ihn nicht sehen, und Sie sehen nur Ihre eigene Bewertung. Die Sterne können als Durchschnittsbewertung auf Kurskarten angezeigt werden. Außerdem speichern wir, welche dieser Abfragen Sie bereits gesehen und wie Sie geantwortet haben, damit Sie auf einem anderen Gerät (Smartphone oder Web) nicht erneut gefragt werden. Wir nutzen Bewertungen, um unsere Kurse zu verbessern und Durchschnittsbewertungen anzuzeigen (Art. 6 Abs. 1 lit. f DSGVO). Wenn Sie Ihre Bewertung ändern oder löschen lassen möchten, schreiben Sie an privacy@on-beat.de; sie wird mit Ihrem Konto gelöscht.
+
+**Quiz-Ergebnisse zu Lektionen:**
+- Ihre Antworten im kurzen Quiz nach einer Lektion, gespeichert mit Ihrem Konto und der Lektion, damit wir Ihren Fortschritt anzeigen und Sie zur nächsten Lektion führen können (Art. 6 Abs. 1 lit. b DSGVO). Sie werden mit Ihrem Konto gelöscht.
 
 **Kommunikation:**
 - Support-Anfragen und Feedback
@@ -208,6 +214,8 @@ Mit Ihrer Einwilligung sendet BeatLoop Push-Benachrichtigungen an Ihr Gerät. Di
 - **Produktbenachrichtigungen** — neue Funktionen und wichtige Serviceinformationen
 - **Werbliche Benachrichtigungen** — Angebote, Preisänderungen und Abonnement-Aktionen
 
+Werbliche Benachrichtigungen können **auf Sie zugeschnitten** sein: Wir können sie an eine Gruppe von Nutzern senden, die wir zum Beispiel danach auswählen, wann sie sich bei BeatLoop registriert haben, welche Kurse sie besitzen, ob sie Premium oder die kostenlose Version nutzen und welche App-Sprache sie verwenden (siehe Abschnitt 6.3).
+
 Beim Antippen einer Benachrichtigung kann die App auf dem Startbildschirm, in einer Übungssitzung oder im Abonnement-Bildschirm geöffnet werden.
 
 ### 6.2 Rechtsgrundlage und Einwilligung
@@ -223,23 +231,28 @@ Push-Benachrichtigungen, insbesondere **werbliche** Benachrichtigungen, werden *
 
 Wir nutzen **Firebase Cloud Messaging (FCM)**, einen Dienst der Google Ireland Limited, als Auftragsverarbeiter für die Zustellung. Firebase Cloud Messaging ist das **einzige** Firebase-Produkt, das wir einsetzen — wir verwenden weder Firebase Analytics noch Crashlytics, Firebase Authentication, Firestore oder Firebase Storage.
 
-Die Zustellung erfolgt **themenbasiert und nicht individuell adressiert**. Mit Ihrer Einwilligung abonniert Ihr Gerät Broadcast-Themen. Die einzigen beiden Merkmale zur Auswahl der Zielgruppe sind Ihre **Abonnementstufe** (Premium oder kostenlos) und Ihre **App-Sprache**. Kampagnen werden jeweils an ein gesamtes Thema gesendet. **Wir senden keine Benachrichtigungen an einzelne Personen und erstellen keine Verhaltensprofile für die Ausspielung von Benachrichtigungen.**
+**Geräteregistrierungs-Token.** Damit Firebase Cloud Messaging funktioniert, registriert das Firebase-SDK Ihr Gerät bei Google, und Google stellt ein Geräteregistrierungs-Token aus. Google verarbeitet das Token nach seiner eigenen Datenschutzerklärung. Diese Registrierung erfolgt beim Start der App, bevor Sie um Ihre Einwilligung gebeten werden; Sie können sie verhindern, indem Sie BeatLoop die Benachrichtigungsberechtigung auf Betriebssystemebene verweigern.
 
-**Geräteregistrierungs-Token.** Damit Firebase Cloud Messaging funktioniert, registriert das Firebase-SDK Ihr Gerät bei Google, und Google stellt ein Geräteregistrierungs-Token aus. **BeatLoop liest, empfängt und speichert dieses Token zu keinem Zeitpunkt, und wir speichern keine Gerätekennungen für Benachrichtigungszwecke.** Google verarbeitet das Token nach seiner eigenen Datenschutzerklärung. Diese Registrierung erfolgt beim Start der App, bevor Sie um Ihre Einwilligung gebeten werden; Sie können sie verhindern, indem Sie BeatLoop die Benachrichtigungsberechtigung auf Betriebssystemebene verweigern.
+Wir stellen Benachrichtigungen auf zwei Wegen zu:
+
+- **Broadcast-Themen.** Mit Ihrer Einwilligung abonniert Ihr Gerät Broadcast-Themen, die nach Ihrer **Abonnementstufe** (Premium oder kostenlos) und Ihrer **App-Sprache** ausgewählt werden. Eine Kampagne an ein Thema erreicht jedes Gerät, das dieses Thema abonniert hat.
+- **Gruppen von Nutzern.** Damit wir eine Benachrichtigung an eine ausgewählte Gruppe von Nutzern senden können (siehe Abschnitt 6.1), **speichern wir das Registrierungs-Token Ihres Geräts auf unserem Server** (Supabase, siehe Abschnitt 10.1), zusammen mit Ihrer Konto-ID, der Plattform Ihres Geräts (Android oder iOS), Ihrer App-Sprache und dem Zeitpunkt, zu dem das Token gespeichert und zuletzt aktualisiert wurde. **Wir speichern das Token nur, solange Sie Ihre Einwilligung in der App erteilt haben und Ihr Betriebssystem Benachrichtigungen erlaubt.** Wir löschen es, sobald Sie eines von beiden widerrufen, wenn Sie sich abmelden und wenn Sie Ihr Konto löschen. Wenn Sie sich auf demselben Gerät bei einem anderen Konto anmelden, wird das Token diesem Konto zugeordnet. **Nur unser Server kann die gespeicherten Tokens lesen**; kein Nutzer der App kann ein Token lesen, auch nicht sein eigenes. Vor dem Versand prüfen unsere Werkzeuge außerdem, ob für Ihr Konto weiterhin eine Einwilligung in Push-Benachrichtigungen gespeichert ist, sodass ein Widerruf auf einem anderen Gerät sofort wirkt.
+
+Rechtsgrundlage für beide Wege: Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 7 Abs. 2 UWG, siehe Abschnitt 6.2).
 
 ### 6.4 Auf Ihrem Endgerät gespeicherte Informationen (§ 25 TDDDG)
 
-Mit Ihrer Einwilligung speichert BeatLoop Ihre Entscheidung über Benachrichtigungen sowie die Liste der von Ihrem Gerät abonnierten Themen, sodass nur Änderungen übermittelt werden müssen und nicht bei jedem Start erneut abonniert wird. Nach **§ 25 TDDDG** erfordert diese Speicherung auf dem Endgerät Ihre Einwilligung, die über die in Abschnitt 6.2 beschriebene Abfrage eingeholt wird.
+Mit Ihrer Einwilligung speichert BeatLoop Ihre Entscheidung über Benachrichtigungen, die Liste der von Ihrem Gerät abonnierten Themen und das zuletzt auf unserem Server gespeicherte Registrierungs-Token (mit dessen Sprache und Konto), sodass nur Änderungen übermittelt werden müssen und nicht bei jedem Start erneut abonniert wird. Nach **§ 25 TDDDG** erfordert diese Speicherung auf dem Endgerät Ihre Einwilligung, die über die in Abschnitt 6.2 beschriebene Abfrage eingeholt wird.
 
 ### 6.5 Widerruf der Einwilligung
 
 Sie können Ihre Einwilligung jederzeit widerrufen; der Widerruf ist **so einfach wie die Erteilung** (Art. 7 Abs. 3 DSGVO):
 
-- **In der App:** Konto → Einstellungen → Schalter für Benachrichtigungen. Das Ausschalten beendet sofort alle Themen-Abonnements Ihres Geräts.
+- **In der App:** Konto → Einstellungen → Schalter für Benachrichtigungen. Das Ausschalten beendet sofort alle Themen-Abonnements Ihres Geräts und löscht das Registrierungs-Token Ihres Geräts von unserem Server.
 - **Auf Ihrem Gerät:** Entziehen Sie die Benachrichtigungsberechtigung in den iOS- oder Android-Systemeinstellungen.
 - **Per E-Mail:** privacy@on-beat.de
 
-Bei der Abmeldung von Ihrem Konto werden die Themen-Abonnements Ihres Geräts automatisch beendet.
+Wenn Sie die Berechtigung auf Ihrem Gerät entziehen, wird das Token beim nächsten Öffnen der App von unserem Server gelöscht. Bei der Abmeldung von Ihrem Konto werden die Themen-Abonnements Ihres Geräts automatisch beendet und sein Token wird von unserem Server gelöscht.
 
 ### 6.6 E-Mail-Kommunikation
 
@@ -382,7 +395,7 @@ Die folgenden Dienste können Ihre Daten außerhalb der EU verarbeiten:
 
 **Supabase (Datenbank & Authentifizierung):**
 - Datenstandort: EU-Region (Frankfurt/London) oder USA mit Standardvertragsklauseln
-- Zweck: Kontoverwaltung und Authentifizierung
+- Zweck: Kontoverwaltung und Authentifizierung; Speicherung der Push-Benachrichtigungs-Tokens von Geräten, deren Nutzer eingewilligt haben (siehe Abschnitt 6.3)
 - Schutzmaßnahmen: DSGVO-konformes Hosting und Datenverarbeitungsvereinbarungen
 
 **Vercel (Website-Hosting):**
@@ -409,7 +422,7 @@ Die folgenden Dienste können Ihre Daten außerhalb der EU verarbeiten:
 - Betreiber: Google Ireland Limited
 - Datenstandort: Europäische Union und Vereinigte Staaten
 - Zweck: Zustellung von Push-Benachrichtigungen an Ihr Gerät (siehe Abschnitt 6)
-- Verarbeitete Daten: Geräteregistrierungs-Token, Themen-Abonnements, Inhalt der Benachrichtigung
+- Verarbeitete Daten: Geräteregistrierungs-Token (das wir bei Geräten mit Einwilligung auch auf unserem Server speichern, siehe Abschnitt 6.3), Themen-Abonnements, Inhalt der Benachrichtigung
 - Schutzmaßnahmen: Google Cloud Data Processing Addendum, Standardvertragsklauseln, EU-US Data Privacy Framework
 
 **RevenueCat (Abonnementverwaltung und Bezahlseite der Website):**
@@ -449,6 +462,15 @@ Die folgenden Dienste können Ihre Daten außerhalb der EU verarbeiten:
 - Schutzmaßnahmen: Für das Vereinigte Königreich besteht ein Angemessenheitsbeschluss der Europäischen Kommission
 - Datenschutzerklärung der OpenStreetMap Foundation: [https://osmfoundation.org/wiki/Privacy_Policy](https://osmfoundation.org/wiki/Privacy_Policy)
 
+**Cloudflare (Auslieferung der Kursvideos):**
+- Betreiber: Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA
+- Zweck: Speicherung und Auslieferung unserer Kursvideos; die App lädt außerdem einen kurzen Teil eines Kursvideos herunter, um Ihre Verbindungsgeschwindigkeit zu messen (siehe Abschnitt 14.1)
+- Verarbeitete Daten: IP-Adresse und Anfragedaten (Datum und Uhrzeit, die angeforderte Datei, Browser- oder App-Informationen)
+- Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Kurse, die Sie nutzen)
+- Datenstandort: Die Videos werden in der Europäischen Union gespeichert (Cloudflare R2, EU-Rechtsraum); Anfragen werden über das globale Netzwerk von Cloudflare abgewickelt
+- Schutzmaßnahmen: Cloudflare Data Processing Addendum einschließlich Standardvertragsklauseln
+- Cloudflare-Datenschutzerklärung: [https://www.cloudflare.com/privacypolicy/](https://www.cloudflare.com/privacypolicy/)
+
 **Resend (E-Mail-Kommunikation):**
 - Datenstandort: Vereinigte Staaten
 - Zweck: Zustellung von Transaktions-E-Mails, einschließlich Bestätigungen von Kündigungen, die über unsere Website eingereicht werden, Veranstaltungstickets mit ihren QR-Codes sowie Geschenkcodes mit der Geschenkkarte (Abschnitt 4.6); über ein separates Konto und unsere Absenderadresse unter news.on-beat.de die Bestätigungs-E-Mail für den Newsletter sowie Newsletter und Marketing-E-Mails (Abschnitt 6.6)
@@ -459,7 +481,7 @@ Die folgenden Dienste können Ihre Daten außerhalb der EU verarbeiten:
 - **Datenstandort:** Europäische Union (Frankfurt am Main)
 - **Betreiber:** Sentry GmbH, Krausenstraße 9-10, 10117 Berlin, Deutschland (Muttergesellschaft: Functional Software, Inc., 45 Fremont Street, 8th Floor, San Francisco, CA 94105, USA)
 - **Zweck:** Erkennung und Behebung von Anwendungsfehlern und Abstürzen zur Verbesserung der Stabilität
-- **Verarbeitete Daten:** Fehlermeldungen, Stack-Traces, App-Version, Gerätetyp, Betriebssystemversion. Personenbezogene Daten (E-Mail-Adressen, Nutzer-IDs, Dateipfade) werden vor der Übertragung durch technische Schutzmaßnahmen (PII-Scrubbing) entfernt.
+- **Verarbeitete Daten:** Fehlermeldungen (einschließlich Fehlern bei der Videowiedergabe), Stack-Traces, App-Version, Gerätetyp, Betriebssystemversion. Videolinks werden vor dem Senden entfernt. Personenbezogene Daten (E-Mail-Adressen, Nutzer-IDs, Dateipfade) werden vor der Übertragung durch technische Schutzmaßnahmen (PII-Scrubbing) entfernt.
 - **Rechtsgrundlage:** Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Stabilität und dem fehlerfreien Betrieb unserer Anwendung)
 - **Aufbewahrungsfrist:** 90 Tage
 - **Schutzmaßnahmen:** Auftragsverarbeitungsvertrag (AVV) gemäß Art. 28 DSGVO abgeschlossen, einschließlich Standardvertragsklauseln
@@ -580,6 +602,10 @@ Die Löschung erfolgt in mehreren Schritten, die wir Ihnen transparent darlegen 
 - **Lokale Dateien:** Vollständig unter Ihrer Kontrolle auf Ihrem Gerät
 - **Sitzungsmetadaten:** Aufbewahrt, solange das Konto aktiv ist, gelöscht mit der Kontolöschung
 - **Support-Kommunikation:** Zu Qualitäts- und Schulungszwecken 3 Jahre aufbewahrt
+- **Kursbewertungen und Quiz-Ergebnisse zu Lektionen:** Aufbewahrt, solange Ihr Konto aktiv ist; Sie können uns jederzeit bitten, Ihre Bewertung zu löschen (privacy@on-beat.de); beide werden mit Ihrem Konto gelöscht
+
+### 13.5 Push-Benachrichtigungs-Tokens
+- **Geräteregistrierungs-Tokens:** Nur gespeichert, solange sowohl Ihre Einwilligung in Push-Benachrichtigungen als auch die Benachrichtigungsberechtigung Ihres Geräts bestehen; gelöscht, wenn eines von beiden widerrufen wird, wenn Sie sich abmelden und mit Ihrem Konto (siehe Abschnitt 6.3)
 
 ## 14. Cookies und Tracking-Technologien
 
@@ -587,6 +613,7 @@ Die Löschung erfolgt in mehreren Schritten, die wir Ihnen transparent darlegen 
 Die App verwendet minimale Tracking-Technologien:
 - **Authentifizierungs-Tokens:** Für sichere Anmeldung und Sitzungsverwaltung
 - **App-Präferenzen:** Lokal gespeichert, um Ihre Einstellungen zu speichern
+- **Videoqualität:** Die zuletzt gemessene Verbindungsgeschwindigkeit und die von Ihnen gewählte Videoqualität werden auf Ihrem Gerät gespeichert, damit Lektionen in einer Qualität starten, die zu Ihrer Verbindung passt. Dies ist für den von Ihnen gewünschten Dienst unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG), daher ist keine Einwilligung nötig
 - **Fehler-Tracking:** Grundlegende Absturzberichterstattung für App-Stabilität
 
 ### 14.2 Produktanalyse in der App (PostHog)
@@ -595,6 +622,7 @@ Wir verwenden **PostHog** (EU Cloud) für Produkt-/Nutzungsanalysen, um zu verst
 **Anonyme Zählung (ohne Einwilligung).** Bevor Sie sich entscheiden, und auch, wenn Sie ablehnen, zählen wir die Nutzung der App anonym:
 - Auf dem Smartphone sendet die App Nutzungsereignisse mit einer zufälligen Kennung, die nur bis zum Schließen der App gilt und nicht auf Ihrem Gerät gespeichert wird; die Analyse-Software von PostHog wird dabei gar nicht gestartet. In der Web-App (app.beatloop.eu) arbeitet PostHog ohne Cookies und ohne Speicher im Browser; seine Server leiten wie auf unserer Website einen täglich wechselnden Besucherschlüssel ab (siehe Abschnitt 4.5).
 - Es wird kein Profil gebildet, kein Standort ermittelt, keine Kennung Ihres Kontos übermittelt und nichts auf Ihrem Gerät gespeichert. Ereignisse verschiedener App-Sitzungen oder Tage lassen sich nicht verknüpfen.
+- Bei Lektionen umfassen die gezählten Ereignisse außerdem die Wiedergabequalität (zum Beispiel 480p, 720p oder 1080p), die gemessene Verbindungsgeschwindigkeit, ob mobile Daten genutzt wurden, wie oft das Video gepuffert hat oder hängen geblieben ist, sowie Fehler des Players. Videolinks werden vor dem Senden entfernt.
 - Jedes Ereignis trägt, falls vorhanden, die Kampagnenbezeichnung des Links, über den Sie gekommen sind (zum Beispiel `ig-r012`). Wenn Sie in der App oder der Web-App kaufen, geben wir diese Bezeichnung außerdem an RevenueCat weiter, das sie mit dem Kauf speichert (siehe Abschnitt 4.3).
 - Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO. Sie können jederzeit widersprechen (siehe Abschnitt 14.3).
 
@@ -642,6 +670,8 @@ Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren, um Ände
 ### 16.3 Änderungsverlauf
 Wir führen aus Gründen der Transparenz und Compliance eine Aufzeichnung wesentlicher Richtlinienänderungen.
 
+- **8. Dezember 2026:** Push-Benachrichtigungen können jetzt an ausgewählte Gruppen von Nutzern gesendet werden; dafür speichern wir das Registrierungs-Token von Geräten mit Einwilligung (Abschnitte 6.1, 6.3–6.5, 13.5). Ergänzt wurden Kursbewertungen und Quiz-Ergebnisse zu Lektionen (Abschnitt 4.1), Daten zur Videowiedergabe in der anonymen Zählung (Abschnitt 14.2), die auf dem Gerät gespeicherte Videoqualität (Abschnitt 14.1) und Cloudflare als Anbieter für die Auslieferung der Videos (Abschnitt 10.1).
+
 ## 17. Kontaktinformationen
 
 ### 17.1 Datenschutzanfragen
@@ -675,6 +705,6 @@ Diese Datenschutzerklärung wird in englischer, deutscher und spanischer Sprache
 
 ---
 
-**Diese Datenschutzerklärung wurde zuletzt am 2. Dezember 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
+**Diese Datenschutzerklärung wurde zuletzt am 8. Dezember 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
 
 Für die aktuellste Version unserer Datenschutzerklärung überprüfen Sie bitte regelmäßig dieses Dokument oder kontaktieren Sie uns unter privacy@on-beat.de.

@@ -87,7 +87,7 @@
 
 <div class="effective-date">
     <strong>Effective Date:</strong> February 15, 2026<br>
-    <strong>Last Updated:</strong> December 2, 2026
+    <strong>Last Updated:</strong> December 8, 2026
 </div>
 
 <h2>1. Data Controller Information</h2>
@@ -142,6 +142,18 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 <li>Video recordings of practice sessions (stored locally only)</li>
 <li>Session metadata (markers, segments, loops, practice notes)</li>
 <li>Project organization and naming data</li>
+</ul>
+
+<p><strong>Course Ratings:</strong></p>
+
+<ul>
+<li>If you have bought a course, the App may ask you after certain completed lessons to rate the course with 1 to 5 stars and an optional comment (up to 1,000 characters). We store your rating with your account and the course. <strong>Your comment is read only by the BeatLoop team</strong>; other users cannot see it, and you can see only your own. The stars may be shown as an average rating on course cards. We also record which of these prompts you have already seen and how you answered, so that you are not asked again on another device (phone or web). We use ratings to improve our courses and to show average ratings (Art. 6(1)(f) GDPR). To have your rating changed or deleted, write to <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a>; it is deleted with your account.</li>
+</ul>
+
+<p><strong>Lesson Quiz Results:</strong></p>
+
+<ul>
+<li>Your answers to the short quiz after a lesson, stored with your account and the lesson, so that we can show your progress and take you to the next lesson (Art. 6(1)(b) GDPR). They are deleted with your account.</li>
 </ul>
 
 <p><strong>Communications:</strong></p>
@@ -343,6 +355,8 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 <li><strong>Promotional notifications</strong> — offers, price changes, and subscription promotions</li>
 </ul>
 
+<p>Promotional notifications may be <strong>tailored to you</strong>: we can send them to a group of users chosen, for example, by when they signed up for BeatLoop, which courses they own, whether they use Premium or the free version, and their app language (see Section 6.3).</p>
+
 <p>Tapping a notification may open the App at the home screen, a practice session, or the subscription screen.</p>
 
 <h3>6.2 Legal Basis and Consent</h3>
@@ -360,25 +374,32 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 
 <p>We use <strong>Firebase Cloud Messaging (FCM)</strong>, a service of Google Ireland Limited, as our delivery processor. Firebase Cloud Messaging is the <strong>only</strong> Firebase product we use — we do not use Firebase Analytics, Crashlytics, Firebase Authentication, Firestore, or Firebase Storage.</p>
 
-<p>Delivery is <strong>topic-based, not individually addressed</strong>. When you consent, your device subscribes to broadcast topics. The only two attributes used to select an audience are your <strong>subscription tier</strong> (premium or free) and your <strong>app language</strong>. Campaigns are sent to a whole topic at once. <strong>We do not send notifications to individuals, and we do not build behavioural profiles for notification targeting.</strong></p>
+<p><strong>Device registration token.</strong> For Firebase Cloud Messaging to function, the Firebase SDK registers your device with Google, and Google issues a device registration token. Google processes the token under its own privacy policy. This registration happens when the App starts, before you are asked for notification consent; you can prevent it by denying BeatLoop notification permission at the operating system level.</p>
 
-<p><strong>Device registration token.</strong> For Firebase Cloud Messaging to function, the Firebase SDK registers your device with Google, and Google issues a device registration token. <strong>BeatLoop never reads, receives, or stores this token, and we store no device identifiers for notification purposes.</strong> Google processes the token under its own privacy policy. This registration happens when the App starts, before you are asked for notification consent; you can prevent it by denying BeatLoop notification permission at the operating system level.</p>
+<p>We deliver notifications in two ways:</p>
+
+<ul>
+<li><strong>Broadcast topics.</strong> When you consent, your device subscribes to broadcast topics chosen by your <strong>subscription tier</strong> (premium or free) and your <strong>app language</strong>. A campaign to a topic reaches every device subscribed to it.</li>
+<li><strong>Groups of users.</strong> So that we can send a notification to a chosen group of users (see Section 6.1), <strong>we store your device's registration token on our server</strong> (Supabase, see Section 10.1), together with your account ID, your device's platform (Android or iOS), your app language, and when the token was stored and last updated. <strong>We store the token only while you have given your in-app consent and your operating system allows notifications.</strong> We delete it as soon as you withdraw either one, when you sign out, and when you delete your account. If you sign in to another account on the same device, the token moves to that account. <strong>Only our server can read the stored tokens</strong>; no user of the App can read any token, not even their own. Before sending, our tools also check that your account still has push consent recorded, so a withdrawal on another device counts at once.</li>
+</ul>
+
+<p>Legal basis for both: your consent (Art. 6(1)(a) GDPR and § 7(2) UWG, see Section 6.2).</p>
 
 <h3>6.4 Information Stored on Your Device (§ 25 TDDDG)</h3>
 
-<p>With your consent, BeatLoop stores your notification consent choice and the list of topics your device is subscribed to, so that only changes need to be issued rather than re-subscribing on every launch. Under <strong>§ 25 TDDDG</strong> this on-device storage requires your consent, which is obtained by the prompt described in Section 6.2.</p>
+<p>With your consent, BeatLoop stores your notification consent choice, the list of topics your device is subscribed to, and the registration token last stored on our server (with its language and account), so that only changes need to be issued rather than re-subscribing on every launch. Under <strong>§ 25 TDDDG</strong> this on-device storage requires your consent, which is obtained by the prompt described in Section 6.2.</p>
 
 <h3>6.5 Withdrawing Consent</h3>
 
 <p>You can withdraw consent at any time, and doing so is <strong>as easy as giving it</strong> (GDPR Article 7(3)):</p>
 
 <ul>
-<li><strong>In the App:</strong> Account → Settings → notifications toggle. Switching it off immediately unsubscribes your device from every topic.</li>
+<li><strong>In the App:</strong> Account → Settings → notifications toggle. Switching it off immediately unsubscribes your device from every topic and deletes your device's registration token from our server.</li>
 <li><strong>On your device:</strong> revoke the notification permission in your iOS or Android system settings.</li>
 <li><strong>By email:</strong> <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></li>
 </ul>
 
-<p>When you sign out, your device is unsubscribed from all topics automatically.</p>
+<p>If you revoke the permission on your device, the token is deleted from our server the next time you open the App. When you sign out, your device is unsubscribed from all topics and its token is deleted from our server automatically.</p>
 
 <h3>6.6 Email Communications</h3>
 
@@ -559,7 +580,7 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 
 <ul>
 <li>Data location: EU region (Frankfurt/London) or US with Standard Contractual Clauses</li>
-<li>Purpose: Account management and authentication</li>
+<li>Purpose: Account management and authentication; storing the push notification tokens of devices whose users have consented (see Section 6.3)</li>
 <li>Safeguards: GDPR-compliant hosting and data processing agreements</li>
 </ul>
 
@@ -598,7 +619,7 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 <li>Operator: Google Ireland Limited</li>
 <li>Data location: European Union and United States</li>
 <li>Purpose: Delivery of push notifications to your device (see Section 6)</li>
-<li>Data processed: device registration token, topic subscriptions, notification content</li>
+<li>Data processed: device registration token (which, for consenting devices, we also store on our server, see Section 6.3), topic subscriptions, notification content</li>
 <li>Safeguards: Google Cloud Data Processing Addendum, Standard Contractual Clauses, EU-US Data Privacy Framework</li>
 </ul>
 
@@ -654,6 +675,18 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 <li>OpenStreetMap Foundation Privacy Policy: <a href="https://osmfoundation.org/wiki/Privacy_Policy">https://osmfoundation.org/wiki/Privacy_Policy</a></li>
 </ul>
 
+<p><strong>Cloudflare (Course Video Delivery):</strong></p>
+
+<ul>
+<li>Operator: Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA</li>
+<li>Purpose: Storing and delivering our course videos; the App also downloads a short part of a course video to measure your connection speed (see Section 14.1)</li>
+<li>Data processed: IP address and request data (date and time, the requested file, browser or app information)</li>
+<li>Legal basis: Art. 6(1)(b) GDPR (delivering the courses you use)</li>
+<li>Data location: videos are stored in the European Union (Cloudflare R2, EU jurisdiction); requests are handled by Cloudflare's global network</li>
+<li>Safeguards: Cloudflare Data Processing Addendum including Standard Contractual Clauses</li>
+<li>Cloudflare Privacy Policy: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></li>
+</ul>
+
 <p><strong>Resend (Email Communications):</strong></p>
 
 <ul>
@@ -669,7 +702,7 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 <li><strong>Data location:</strong> European Union (Frankfurt am Main)</li>
 <li><strong>Operator:</strong> Sentry GmbH, Krausenstraße 9-10, 10117 Berlin, Germany (parent company: Functional Software, Inc., 45 Fremont Street, 8th Floor, San Francisco, CA 94105, USA)</li>
 <li><strong>Purpose:</strong> Detection and resolution of application errors and crashes to improve stability</li>
-<li><strong>Data processed:</strong> Error messages, stack traces, app version, device type, operating system version. Personally identifiable information (email addresses, user IDs, file paths) is removed before transmission through technical safeguards (PII scrubbing).</li>
+<li><strong>Data processed:</strong> Error messages (including video playback errors), stack traces, app version, device type, operating system version. Video links are removed before sending. Personally identifiable information (email addresses, user IDs, file paths) is removed before transmission through technical safeguards (PII scrubbing).</li>
 <li><strong>Legal basis:</strong> Art. 6(1)(f) GDPR (legitimate interest in the stability and error-free operation of our application)</li>
 <li><strong>Retention period:</strong> 90 days</li>
 <li><strong>Safeguards:</strong> Data Processing Agreement (DPA) signed pursuant to Art. 28 GDPR, including Standard Contractual Clauses</li>
@@ -820,6 +853,13 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 <li><strong>Local files:</strong> Under your complete control on your device</li>
 <li><strong>Session metadata:</strong> Retained while account is active, deleted with account deletion</li>
 <li><strong>Support communications:</strong> Retained for 3 years for quality and training purposes</li>
+<li><strong>Course ratings and lesson quiz results:</strong> Retained while your account is active; you can ask us to delete your rating at any time (<a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a>); both are deleted with your account</li>
+</ul>
+
+<h3>13.5 Push Notification Tokens</h3>
+
+<ul>
+<li><strong>Device registration tokens:</strong> Stored only while your push consent and your device's notification permission both last; deleted when either is withdrawn, when you sign out, and with your account (see Section 6.3)</li>
 </ul>
 
 <h2>14. Cookies and Tracking Technologies</h2>
@@ -831,6 +871,7 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 <ul>
 <li><strong>Authentication tokens:</strong> For secure login and session management</li>
 <li><strong>App preferences:</strong> Stored locally to remember your settings</li>
+<li><strong>Video quality:</strong> The last measured connection speed and the video quality you chose are stored on your device, so that lessons start in a quality that suits your connection. This is strictly necessary for the service you request (§ 25(2) No. 2 TDDDG), so no consent is needed</li>
 <li><strong>Error tracking:</strong> Basic crash reporting for app stability</li>
 </ul>
 
@@ -842,6 +883,7 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 <ul>
 <li>On your phone, the App sends usage events with a random identifier that lasts only until the App is closed and is not stored on your device; PostHog's analytics software is not even started. In the web app (app.beatloop.eu), PostHog runs without cookies and without browser storage; its servers derive a daily-changing visitor key, as on our Website (see Section 4.5).</li>
 <li>No profile is built, no location is derived, no identifier of your account is sent, and nothing is stored on your device. Events from different app sessions or days cannot be linked.</li>
+<li>For lessons, the counted events also include playback quality (for example 480p, 720p or 1080p), the measured connection speed, whether mobile data was used, how often the video buffered or stalled, and player errors. Video links are removed before sending.</li>
 <li>Each event carries the campaign label of the link you came through (for example <code>ig-r012</code>), if any. When you buy in the App or the web app, we also pass this label to RevenueCat, which stores it with the purchase (see Section 4.3).</li>
 <li>Legal basis: Art. 6(1)(f) GDPR. You can object at any time (see Section 14.3).</li>
 </ul>
@@ -902,6 +944,10 @@ Email: <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a></p>
 
 <p>We maintain a record of significant policy changes for transparency and compliance purposes.</p>
 
+<ul>
+<li><strong>December 8, 2026:</strong> Push notifications can now be sent to chosen groups of users; for this we store the registration token of consenting devices (Sections 6.1, 6.3–6.5, 13.5). Added course ratings and lesson quiz results (Section 4.1), video playback data in anonymous counting (Section 14.2), video quality stored on the device (Section 14.1), and Cloudflare as video delivery provider (Section 10.1).</li>
+</ul>
+
 <h2>17. Contact Information</h2>
 
 <h3>17.1 Privacy Inquiries</h3>
@@ -945,7 +991,7 @@ Wichterichstraße 4<br>
 <p>This Privacy Policy is published in English, German and Spanish. <strong>The English version is the authoritative version</strong>; the German and Spanish versions are convenience translations, and in case of any discrepancy the English version prevails. This does not affect your rights under mandatory data protection law.</p>
 
 <div class="footer">
-<p><strong>This Privacy Policy was last updated on December 2, 2026, and becomes effective immediately upon posting.</strong></p>
+<p><strong>This Privacy Policy was last updated on December 8, 2026, and becomes effective immediately upon posting.</strong></p>
 
 <p>For the most current version of our Privacy Policy, please check this document regularly or contact us at <a href="mailto:privacy@on-beat.de">privacy@on-beat.de</a>.</p>
 </div>
