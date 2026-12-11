@@ -1,7 +1,7 @@
 # Política de Privacidad
 
 **Fecha de Entrada en Vigor:** 15 de febrero de 2026
-**Última Actualización:** 8 de diciembre de 2026
+**Última Actualización:** 11 de diciembre de 2026
 
 ## 1. Información sobre el Responsable del Tratamiento
 
@@ -177,23 +177,11 @@ Los usuarios pueden importar archivos de audio desde el almacenamiento local de 
 - Los archivos locales se procesan íntegramente en el dispositivo y nunca se cargan en nuestros servidores.
 - BeatLoop no supervisa, escanea ni valida el contenido o el estado de los derechos de autor de los archivos locales.
 
-### 5.4 Google Drive
-
-BeatLoop permite a los usuarios importar archivos de audio desde su Google Drive.
-
-- **Tipo de Acceso:** Acceso de solo lectura a los archivos que el usuario selecciona explícitamente a través del Google Picker
-- **Datos Recopilados:** Metadatos del archivo (nombre, tipo, tamaño) y contenido del archivo de audio para la reproducción
-- **Almacenamiento de Datos:** El audio importado se procesa y almacena únicamente de forma local en el dispositivo del usuario. BeatLoop NO carga, guarda en caché ni almacena archivos de Google Drive en sus servidores
-- **Intercambio de Datos:** Los datos de los archivos de Google Drive no se comparten con ningún tercero
-- **Revocación:** Los usuarios pueden revocar el acceso de BeatLoop en cualquier momento a través de [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)
-- **Cumplimiento de la Política de Datos de Usuario de los Servicios de la API de Google:** El uso por parte de BeatLoop de la información recibida de las API de Google se ajustará a la [Política de Datos de Usuario de los Servicios de la API de Google](https://developers.google.com/terms/api-services-user-data-policy), incluidos los requisitos de Uso Limitado.
-- **Condiciones del Servicio de Google:** [https://developers.google.com/terms](https://developers.google.com/terms)
-
-### 5.5 Almacenamiento de Metadatos
+### 5.4 Almacenamiento de Metadatos
 
 Los metadatos de la música en streaming (título de la canción, artista, marcadores de tempo, puntos de bucle) pueden almacenarse localmente en su dispositivo con fines de gestión de la sesión. El contenido de audio real de los servicios de streaming NO es almacenado por BeatLoop.
 
-### 5.6 Transmisión a Pantallas Externas (Chromecast y AirPlay)
+### 5.5 Transmisión a Pantallas Externas (Chromecast y AirPlay)
 
 Cuando transmite un vídeo grabado a un dispositivo Chromecast o AirPlay, BeatLoop inicia un **servidor HTTP temporal en su red Wi-Fi local** y sirve el archivo de vídeo seleccionado al dispositivo receptor. Para ello, la aplicación lee la dirección de red local de su dispositivo y utiliza Bonjour y Bluetooth para detectar receptores cercanos.
 
@@ -201,7 +189,7 @@ Cuando transmite un vídeo grabado a un dispositivo Chromecast o AirPlay, BeatLo
 - No requiere autenticación. Cualquier otra persona conectada a la misma red Wi-Fi podría, en principio, acceder al archivo servido mientras la transmisión está en curso. **Evite transmitir en redes públicas no confiables.**
 - No se transmiten datos de la reproducción a nuestros servidores.
 
-### 5.7 Visibilidad de Archivos en el Dispositivo (iOS)
+### 5.6 Visibilidad de Archivos en el Dispositivo (iOS)
 
 En iOS, la carpeta de documentos de BeatLoop es accesible desde la aplicación Archivos y desde Finder/iTunes por USB, para que pueda recuperar sus propias grabaciones. Por tanto, cualquier persona con acceso físico a su ordenador desbloqueado mientras su dispositivo está conectado puede acceder a esos archivos. Se trata de una función a nivel de dispositivo y no implica ninguna transmisión hacia nosotros.
 
@@ -412,10 +400,9 @@ Los siguientes servicios pueden procesar sus datos fuera de la UE:
 - Finalidad: Procesamiento de pagos (iOS) e integración con Apple Music
 - Salvaguardias: Los compromisos de privacidad de Apple y los acuerdos de tratamiento de datos
 
-**Google (Play Billing, YouTube API y Google Drive):**
+**Google (Play Billing y YouTube API):**
 - Ubicación de los datos: Estados Unidos y UE
-- Finalidad: Procesamiento de pagos (Android), integración con YouTube e importación de archivos de audio seleccionados por el usuario a través de Google Drive
-- Datos (Drive): Metadatos del archivo y contenido de audio (solo lectura, procesamiento local únicamente)
+- Finalidad: Procesamiento de pagos (Android) e integración con YouTube
 - Salvaguardias: Cláusulas Contractuales Tipo y las condiciones de tratamiento de datos de Google
 
 **Google — Firebase Cloud Messaging (Envío de Notificaciones Push):**
@@ -670,6 +657,8 @@ Podemos actualizar esta Política de Privacidad de vez en cuando para reflejar c
 ### 16.3 Historial de Cambios
 Mantenemos un registro de los cambios significativos en la política con fines de transparencia y cumplimiento.
 
+- **11 de diciembre de 2026:** Se elimina la importación desde Google Drive (antes Sección 5.4), que la App no ofrece; las Secciones 5.5–5.7 pasan a ser 5.4–5.6. Google figura ahora solo para Play Billing y la YouTube API (Sección 10).
+
 - **8 de diciembre de 2026:** Las notificaciones push ahora pueden enviarse a grupos de usuarios elegidos; para ello almacenamos el token de registro de los dispositivos con consentimiento (Secciones 6.1, 6.3–6.5, 13.5). Se añaden las valoraciones de cursos y los resultados de los cuestionarios de las lecciones (Sección 4.1), los datos de reproducción de vídeo en el recuento anónimo (Sección 14.2), la calidad de vídeo guardada en el dispositivo (Sección 14.1) y Cloudflare como proveedor de entrega de vídeos (Sección 10.1).
 
 ## 17. Información de Contacto
@@ -705,6 +694,6 @@ Esta Política de Privacidad se publica en inglés, alemán y español. **La ver
 
 ---
 
-**Esta Política de Privacidad se actualizó por última vez el 8 de diciembre de 2026 y entra en vigor inmediatamente después de su publicación.**
+**Esta Política de Privacidad se actualizó por última vez el 11 de diciembre de 2026 y entra en vigor inmediatamente después de su publicación.**
 
 Para obtener la versión más actual de nuestra Política de Privacidad, consulte este documento periódicamente o póngase en contacto con nosotros en privacy@on-beat.de.

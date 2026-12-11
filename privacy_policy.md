@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** February 15, 2026
-**Last Updated:** December 8, 2026
+**Last Updated:** December 11, 2026
 
 ## 1. Data Controller Information
 
@@ -177,23 +177,11 @@ Users may import audio files from their device's local storage.
 - Local files are processed entirely on-device and are never uploaded to our servers.
 - BeatLoop does not monitor, scan, or validate the content or copyright status of local files.
 
-### 5.4 Google Drive
-
-BeatLoop allows users to import audio files from their Google Drive.
-
-- **Access Type:** Read-only access to files the user explicitly selects via the Google Picker
-- **Data Collected:** File metadata (name, type, size) and audio file content for playback
-- **Data Storage:** Imported audio is processed and stored locally on the user's device only. BeatLoop does NOT upload, cache, or store Google Drive files on its servers
-- **Data Sharing:** Google Drive file data is not shared with any third parties
-- **Revocation:** Users can revoke BeatLoop's access at any time via [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)
-- **Google API Services User Data Policy Compliance:** BeatLoop's use of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
-- **Google Terms of Service:** [https://developers.google.com/terms](https://developers.google.com/terms)
-
-### 5.5 Metadata Storage
+### 5.4 Metadata Storage
 
 Streaming music metadata (song title, artist, tempo markers, loop points) may be stored locally on your device for session management purposes. Actual audio content from streaming services is NOT stored by BeatLoop.
 
-### 5.6 Casting to External Displays (Chromecast and AirPlay)
+### 5.5 Casting to External Displays (Chromecast and AirPlay)
 
 When you cast a recorded video to a Chromecast or AirPlay device, BeatLoop starts a **temporary HTTP server on your local Wi-Fi network** and serves the selected video file to the receiving device. To do this the App reads your device's local network address and uses Bonjour and Bluetooth to discover nearby cast targets.
 
@@ -201,7 +189,7 @@ When you cast a recorded video to a Chromecast or AirPlay device, BeatLoop start
 - It does not require authentication. Anyone else on the same Wi-Fi network could, in principle, reach the served file while a cast is in progress. **Avoid casting on untrusted public networks.**
 - No cast data is transmitted to our servers.
 
-### 5.7 On-Device File Visibility (iOS)
+### 5.6 On-Device File Visibility (iOS)
 
 On iOS, BeatLoop's documents folder is exposed to the Files app and to Finder/iTunes over USB, so that you can retrieve your own recordings. Anyone with physical access to your unlocked computer while your device is connected can therefore reach those files. This is a device-level feature and involves no transmission to us.
 
@@ -394,10 +382,9 @@ The following services may process your data outside the EU:
 - Purpose: Payment processing (iOS) and Apple Music integration
 - Safeguards: Apple's privacy commitments and data processing agreements
 
-**Google (Play Billing, YouTube API & Google Drive):**
+**Google (Play Billing & YouTube API):**
 - Data location: United States and EU
-- Purpose: Payment processing (Android), YouTube integration, and user-selected audio file import via Google Drive
-- Data (Drive): File metadata and audio content (read-only, local processing only)
+- Purpose: Payment processing (Android) and YouTube integration
 - Safeguards: Standard Contractual Clauses and Google's data processing terms
 
 **Google — Firebase Cloud Messaging (Push Notification Delivery):**
@@ -652,6 +639,8 @@ We may update this Privacy Policy from time to time to reflect changes in our pr
 ### 16.3 Change History
 We maintain a record of significant policy changes for transparency and compliance purposes.
 
+- **December 11, 2026:** Removed the Google Drive import (formerly Section 5.4), which the App does not offer; Sections 5.5–5.7 are now 5.4–5.6. Google is now listed for Play Billing and the YouTube API only (Section 10).
+
 - **December 8, 2026:** Push notifications can now be sent to chosen groups of users; for this we store the registration token of consenting devices (Sections 6.1, 6.3–6.5, 13.5). Added course ratings and lesson quiz results (Section 4.1), video playback data in anonymous counting (Section 14.2), video quality stored on the device (Section 14.1), and Cloudflare as video delivery provider (Section 10.1).
 
 ## 17. Contact Information
@@ -687,6 +676,6 @@ This Privacy Policy is published in English, German and Spanish. **The English v
 
 ---
 
-**This Privacy Policy was last updated on December 8, 2026, and becomes effective immediately upon posting.**
+**This Privacy Policy was last updated on December 11, 2026, and becomes effective immediately upon posting.**
 
 For the most current version of our Privacy Policy, please check this document regularly or contact us at privacy@on-beat.de.
