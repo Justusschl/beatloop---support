@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 8. Dezember 2026
+**Zuletzt aktualisiert:** 11. Dezember 2026
 
 ## 1. Informationen zum Verantwortlichen
 
@@ -177,23 +177,11 @@ Nutzer können Audiodateien aus dem lokalen Speicher ihres Geräts importieren.
 - Lokale Dateien werden vollständig auf dem Gerät verarbeitet und niemals auf unsere Server hochgeladen.
 - BeatLoop überwacht, scannt oder validiert den Inhalt oder Urheberrechtsstatus lokaler Dateien nicht.
 
-### 5.4 Google Drive
-
-BeatLoop ermöglicht es Nutzern, Audiodateien aus ihrem Google Drive zu importieren.
-
-- **Zugriffsart:** Schreibgeschützter Zugriff auf Dateien, die der Nutzer ausdrücklich über den Google Picker auswählt
-- **Erhobene Daten:** Dateimetadaten (Name, Typ, Größe) und Audiodateiinhalt für die Wiedergabe
-- **Datenspeicherung:** Importiertes Audio wird ausschließlich lokal auf dem Gerät des Nutzers verarbeitet und gespeichert. BeatLoop lädt KEINE Google Drive-Dateien auf seine Server hoch, zwischenspeichert oder speichert sie nicht
-- **Datenweitergabe:** Google Drive-Dateidaten werden nicht an Dritte weitergegeben
-- **Widerruf:** Nutzer können den Zugriff von BeatLoop jederzeit über [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions) widerrufen
-- **Einhaltung der Google API Services User Data Policy:** Die Nutzung der von Google APIs erhaltenen Informationen durch BeatLoop entspricht der [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), einschließlich der Limited-Use-Anforderungen.
-- **Google-Nutzungsbedingungen:** [https://developers.google.com/terms](https://developers.google.com/terms)
-
-### 5.5 Speicherung von Metadaten
+### 5.4 Speicherung von Metadaten
 
 Metadaten von Streaming-Musik (Songtitel, Künstler, Tempo-Markierungen, Loop-Punkte) können zu Zwecken der Sitzungsverwaltung lokal auf Ihrem Gerät gespeichert werden. Die tatsächlichen Audioinhalte von Streaming-Diensten werden von BeatLoop NICHT gespeichert.
 
-### 5.6 Übertragung auf externe Bildschirme (Chromecast und AirPlay)
+### 5.5 Übertragung auf externe Bildschirme (Chromecast und AirPlay)
 
 Wenn Sie ein aufgenommenes Video an ein Chromecast- oder AirPlay-Gerät übertragen, startet BeatLoop einen **temporären HTTP-Server in Ihrem lokalen WLAN** und stellt die ausgewählte Videodatei für das Empfangsgerät bereit. Dazu liest die App die lokale Netzwerkadresse Ihres Geräts aus und nutzt Bonjour und Bluetooth, um Empfangsgeräte in der Nähe zu finden.
 
@@ -201,7 +189,7 @@ Wenn Sie ein aufgenommenes Video an ein Chromecast- oder AirPlay-Gerät übertra
 - Er erfordert keine Authentifizierung. Andere Personen im selben WLAN könnten die bereitgestellte Datei während einer laufenden Übertragung grundsätzlich abrufen. **Vermeiden Sie die Übertragung in nicht vertrauenswürdigen öffentlichen Netzwerken.**
 - Es werden keine Übertragungsdaten an unsere Server gesendet.
 
-### 5.7 Sichtbarkeit von Dateien auf dem Gerät (iOS)
+### 5.6 Sichtbarkeit von Dateien auf dem Gerät (iOS)
 
 Unter iOS ist der Dokumentenordner von BeatLoop über die Dateien-App sowie über Finder/iTunes per USB zugänglich, damit Sie Ihre eigenen Aufnahmen abrufen können. Wer physischen Zugang zu Ihrem entsperrten Computer hat, während Ihr Gerät angeschlossen ist, kann daher auf diese Dateien zugreifen. Dies ist eine Funktion auf Geräteebene; eine Übermittlung an uns findet nicht statt.
 
@@ -412,10 +400,9 @@ Die folgenden Dienste können Ihre Daten außerhalb der EU verarbeiten:
 - Zweck: Zahlungsabwicklung (iOS) und Apple Music-Integration
 - Schutzmaßnahmen: Apples Datenschutzverpflichtungen und Datenverarbeitungsvereinbarungen
 
-**Google (Play Billing, YouTube API & Google Drive):**
+**Google (Play Billing & YouTube API):**
 - Datenstandort: Vereinigte Staaten und EU
-- Zweck: Zahlungsabwicklung (Android), YouTube-Integration und vom Nutzer ausgewählter Audiodatei-Import über Google Drive
-- Daten (Drive): Dateimetadaten und Audioinhalte (schreibgeschützt, nur lokale Verarbeitung)
+- Zweck: Zahlungsabwicklung (Android) und YouTube-Integration
 - Schutzmaßnahmen: Standardvertragsklauseln und Googles Datenverarbeitungsbedingungen
 
 **Google — Firebase Cloud Messaging (Zustellung von Push-Benachrichtigungen):**
@@ -670,6 +657,8 @@ Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren, um Ände
 ### 16.3 Änderungsverlauf
 Wir führen aus Gründen der Transparenz und Compliance eine Aufzeichnung wesentlicher Richtlinienänderungen.
 
+- **11. Dezember 2026:** Der Import aus Google Drive (bisher Abschnitt 5.4), den die App nicht anbietet, wurde entfernt; die Abschnitte 5.5–5.7 sind jetzt 5.4–5.6. Google wird nur noch für Play Billing und die YouTube API aufgeführt (Abschnitt 10).
+
 - **8. Dezember 2026:** Push-Benachrichtigungen können jetzt an ausgewählte Gruppen von Nutzern gesendet werden; dafür speichern wir das Registrierungs-Token von Geräten mit Einwilligung (Abschnitte 6.1, 6.3–6.5, 13.5). Ergänzt wurden Kursbewertungen und Quiz-Ergebnisse zu Lektionen (Abschnitt 4.1), Daten zur Videowiedergabe in der anonymen Zählung (Abschnitt 14.2), die auf dem Gerät gespeicherte Videoqualität (Abschnitt 14.1) und Cloudflare als Anbieter für die Auslieferung der Videos (Abschnitt 10.1).
 
 ## 17. Kontaktinformationen
@@ -705,6 +694,6 @@ Diese Datenschutzerklärung wird in englischer, deutscher und spanischer Sprache
 
 ---
 
-**Diese Datenschutzerklärung wurde zuletzt am 8. Dezember 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
+**Diese Datenschutzerklärung wurde zuletzt am 11. Dezember 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
 
 Für die aktuellste Version unserer Datenschutzerklärung überprüfen Sie bitte regelmäßig dieses Dokument oder kontaktieren Sie uns unter privacy@on-beat.de.
