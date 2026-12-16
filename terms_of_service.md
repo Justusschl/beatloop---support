@@ -1,7 +1,7 @@
 # Terms of Service (Allgemeine Geschäftsbedingungen - AGB)
 
 **Effective Date:** February 15, 2026
-**Last Updated:** December 2, 2026
+**Last Updated:** December 12, 2026
 
 ## 1. Service Provider and Scope
 
@@ -41,7 +41,7 @@ BeatLoop allows users to access music from the following sources:
 
 **Local Files:** Audio files imported from your device's local storage are processed and stored locally on your device. BeatLoop does not upload, store, or access your local media files on our servers.
 
-**YouTube:** Music accessed via YouTube API Services. BeatLoop does NOT download, store, or cache YouTube audio or video content. All playback occurs via the YouTube API. Use of YouTube features is subject to the [YouTube Terms of Service](https://www.youtube.com/t/terms) and [Google Privacy Policy](https://policies.google.com/privacy).
+**YouTube:** Music accessed via YouTube API Services. BeatLoop does NOT download, store, or cache YouTube audio or video content. All playback occurs via the YouTube API. By using BeatLoop's YouTube features, you agree to be bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms). The [Google Privacy Policy](https://policies.google.com/privacy) also applies.
 
 **Apple Music:** Music streamed via the Apple MusicKit API. BeatLoop does NOT download, store, or cache Apple Music audio content. Users must have an active Apple Music subscription. Use is subject to the [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
@@ -487,4 +487,4 @@ Wichterichstraße 4
 **By creating an account or using BeatLoop, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service and our Privacy Policy.**
 
 
-**These Terms were last updated on December 2, 2026, and become effective immediately upon acceptance.**
+**These Terms were last updated on December 12, 2026, and become effective immediately upon acceptance.**

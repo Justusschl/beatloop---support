@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 8. Dezember 2026
+**Zuletzt aktualisiert:** 12. Dezember 2026
 
 ## 1. Informationen zum Verantwortlichen
 
@@ -154,6 +154,8 @@ BeatLoop verwendet YouTube API Services, um Nutzern die Suche nach und Wiedergab
 
 - **Erhobene Daten:** Video-Metadaten (Titel, Künstler, Dauer), Wiedergabe-Interaktionsdaten
 - **NICHT erhobene Daten:** BeatLoop lädt KEINE YouTube-Audio- oder Videoinhalte herunter, speichert oder zwischenspeichert sie. Die gesamte Wiedergabe erfolgt über die YouTube-API.
+- **Auf Ihrem Gerät gespeichert:** Wenn Sie eine Session aus einem YouTube-Video erstellen, speichert BeatLoop die Video-ID, den Titel, den Kanalnamen und den Link zum Vorschaubild auf Ihrem Gerät (in der Web-App in Ihrem Browser), damit die Session den Song anzeigen und abspielen kann. Diese Daten werden nicht an unsere Server übertragen. BeatLoop aktualisiert sie mindestens alle 30 Tage über YouTube; ist ein Video auf YouTube nicht mehr verfügbar, werden der gespeicherte Titel, der Kanalname und der Link zum Vorschaubild gelöscht. Beim Erstellen einer Session wird ihr Name mit dem Videotitel vorausgefüllt; der Session-Name ist Ihr eigener Text, den Sie jederzeit ändern können, und er wird durch diese Aktualisierung weder geändert noch gelöscht. Wenn Sie die Session löschen, werden diese Daten gelöscht.
+- **Suchstatistik:** Wir zählen YouTube-Suchen (Anzahl der Ergebnisse und ob die Suche funktioniert hat), um unsere YouTube-Nutzungslimits zu verwalten. Der Suchtext wird nicht erfasst.
 - **YouTube-Nutzungsbedingungen:** [https://www.youtube.com/t/terms](https://www.youtube.com/t/terms)
 - **Google-Datenschutzerklärung:** [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
@@ -670,6 +672,7 @@ Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren, um Ände
 ### 16.3 Änderungsverlauf
 Wir führen aus Gründen der Transparenz und Compliance eine Aufzeichnung wesentlicher Richtlinienänderungen.
 
+- **12. Dezember 2026:** Abschnitt 5.1 (YouTube) erklärt jetzt, welche YouTube-Daten auf Ihrem Gerät gespeichert werden, dass sie mindestens alle 30 Tage aktualisiert und gelöscht werden, wenn ein Video nicht mehr verfügbar ist, dass der Session-Name Ihr eigener Text ist, und dass wir YouTube-Suchen zählen, ohne den Suchtext zu erfassen.
 - **8. Dezember 2026:** Push-Benachrichtigungen können jetzt an ausgewählte Gruppen von Nutzern gesendet werden; dafür speichern wir das Registrierungs-Token von Geräten mit Einwilligung (Abschnitte 6.1, 6.3–6.5, 13.5). Ergänzt wurden Kursbewertungen und Quiz-Ergebnisse zu Lektionen (Abschnitt 4.1), Daten zur Videowiedergabe in der anonymen Zählung (Abschnitt 14.2), die auf dem Gerät gespeicherte Videoqualität (Abschnitt 14.1) und Cloudflare als Anbieter für die Auslieferung der Videos (Abschnitt 10.1).
 
 ## 17. Kontaktinformationen
@@ -705,6 +708,6 @@ Diese Datenschutzerklärung wird in englischer, deutscher und spanischer Sprache
 
 ---
 
-**Diese Datenschutzerklärung wurde zuletzt am 8. Dezember 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
+**Diese Datenschutzerklärung wurde zuletzt am 12. Dezember 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
 
 Für die aktuellste Version unserer Datenschutzerklärung überprüfen Sie bitte regelmäßig dieses Dokument oder kontaktieren Sie uns unter privacy@on-beat.de.

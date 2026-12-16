@@ -1,7 +1,7 @@
 # Nutzungsbedingungen (Allgemeine Geschäftsbedingungen - AGB)
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 2. Dezember 2026
+**Zuletzt aktualisiert:** 12. Dezember 2026
 
 ## 1. Diensteanbieter und Geltungsbereich
 
@@ -41,7 +41,7 @@ BeatLoop ermöglicht es Nutzern, auf Musik aus den folgenden Quellen zuzugreifen
 
 **Lokale Dateien:** Audiodateien, die aus dem lokalen Speicher Ihres Geräts importiert werden, werden lokal auf Ihrem Gerät verarbeitet und gespeichert. BeatLoop lädt Ihre lokalen Mediendateien nicht hoch, speichert sie nicht und greift nicht auf unseren Servern darauf zu.
 
-**YouTube:** Über YouTube API Services aufgerufene Musik. BeatLoop lädt KEINE YouTube-Audio- oder Videoinhalte herunter, speichert oder zwischenspeichert sie. Die gesamte Wiedergabe erfolgt über die YouTube-API. Die Nutzung der YouTube-Funktionen unterliegt den [YouTube-Nutzungsbedingungen](https://www.youtube.com/t/terms) und der [Google-Datenschutzerklärung](https://policies.google.com/privacy).
+**YouTube:** Über YouTube API Services aufgerufene Musik. BeatLoop lädt KEINE YouTube-Audio- oder Videoinhalte herunter, speichert oder zwischenspeichert sie. Die gesamte Wiedergabe erfolgt über die YouTube-API. Durch die Nutzung der YouTube-Funktionen von BeatLoop erklären Sie sich damit einverstanden, an die [YouTube-Nutzungsbedingungen](https://www.youtube.com/t/terms) gebunden zu sein. Zusätzlich gilt die [Google-Datenschutzerklärung](https://policies.google.com/privacy).
 
 **Apple Music:** Über die Apple MusicKit API gestreamte Musik. BeatLoop lädt KEINE Apple Music-Audioinhalte herunter, speichert oder zwischenspeichert sie. Nutzer müssen über ein aktives Apple Music-Abonnement verfügen. Die Nutzung unterliegt den [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
@@ -487,4 +487,4 @@ Wichterichstraße 4
 **Durch die Erstellung eines Kontos oder die Nutzung von BeatLoop bestätigen Sie, dass Sie diese Nutzungsbedingungen und unsere Datenschutzerklärung gelesen und verstanden haben und sich damit einverstanden erklären, an sie gebunden zu sein.**
 
 
-**Diese Bedingungen wurden zuletzt am 2. Dezember 2026 aktualisiert und treten unmittelbar nach Annahme in Kraft.**
+**Diese Bedingungen wurden zuletzt am 12. Dezember 2026 aktualisiert und treten unmittelbar nach Annahme in Kraft.**

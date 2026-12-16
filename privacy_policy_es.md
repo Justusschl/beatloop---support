@@ -1,7 +1,7 @@
 # Política de Privacidad
 
 **Fecha de Entrada en Vigor:** 15 de febrero de 2026
-**Última Actualización:** 8 de diciembre de 2026
+**Última Actualización:** 12 de diciembre de 2026
 
 ## 1. Información sobre el Responsable del Tratamiento
 
@@ -154,6 +154,8 @@ BeatLoop utiliza YouTube API Services para permitir a los usuarios buscar y repr
 
 - **Datos recopilados:** Metadatos del vídeo (título, artista, duración), datos de interacción de reproducción
 - **Datos NO recopilados:** BeatLoop NO descarga, almacena ni guarda en caché contenido de audio o vídeo de YouTube. Toda la reproducción se realiza a través de la API de YouTube.
+- **Guardado en su dispositivo:** Cuando usted crea una sesión a partir de un vídeo de YouTube, BeatLoop guarda el ID del vídeo, el título, el nombre del canal y el enlace a la miniatura en su dispositivo (en su navegador si usa la aplicación web) para que la sesión pueda mostrar y reproducir la canción. Estos datos no se envían a nuestros servidores. BeatLoop los actualiza con YouTube al menos cada 30 días; si un vídeo ya no está disponible en YouTube, se eliminan el título, el nombre del canal y el enlace a la miniatura guardados. Al crear una sesión, su nombre se rellena con el título del vídeo como sugerencia; el nombre de la sesión es su propio texto, que puede cambiar en cualquier momento, y esta actualización no lo modifica ni lo elimina. Al eliminar la sesión se eliminan estos datos.
+- **Estadísticas de búsqueda:** Contamos las búsquedas en YouTube (número de resultados y si la búsqueda funcionó) para gestionar nuestros límites de uso de YouTube. El texto de búsqueda no se registra.
 - **Condiciones del Servicio de YouTube:** [https://www.youtube.com/t/terms](https://www.youtube.com/t/terms)
 - **Política de Privacidad de Google:** [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
@@ -670,6 +672,7 @@ Podemos actualizar esta Política de Privacidad de vez en cuando para reflejar c
 ### 16.3 Historial de Cambios
 Mantenemos un registro de los cambios significativos en la política con fines de transparencia y cumplimiento.
 
+- **12 de diciembre de 2026:** La sección 5.1 (YouTube) explica ahora qué datos de YouTube se guardan en su dispositivo, que se actualizan al menos cada 30 días y se eliminan cuando un vídeo ya no está disponible, que el nombre de la sesión es su propio texto, y que contamos las búsquedas en YouTube sin registrar el texto de búsqueda.
 - **8 de diciembre de 2026:** Las notificaciones push ahora pueden enviarse a grupos de usuarios elegidos; para ello almacenamos el token de registro de los dispositivos con consentimiento (Secciones 6.1, 6.3–6.5, 13.5). Se añaden las valoraciones de cursos y los resultados de los cuestionarios de las lecciones (Sección 4.1), los datos de reproducción de vídeo en el recuento anónimo (Sección 14.2), la calidad de vídeo guardada en el dispositivo (Sección 14.1) y Cloudflare como proveedor de entrega de vídeos (Sección 10.1).
 
 ## 17. Información de Contacto
@@ -705,6 +708,6 @@ Esta Política de Privacidad se publica en inglés, alemán y español. **La ver
 
 ---
 
-**Esta Política de Privacidad se actualizó por última vez el 8 de diciembre de 2026 y entra en vigor inmediatamente después de su publicación.**
+**Esta Política de Privacidad se actualizó por última vez el 12 de diciembre de 2026 y entra en vigor inmediatamente después de su publicación.**
 
 Para obtener la versión más actual de nuestra Política de Privacidad, consulte este documento periódicamente o póngase en contacto con nosotros en privacy@on-beat.de.

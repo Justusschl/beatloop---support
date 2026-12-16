@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** February 15, 2026
-**Last Updated:** December 8, 2026
+**Last Updated:** December 12, 2026
 
 ## 1. Data Controller Information
 
@@ -154,6 +154,8 @@ BeatLoop uses YouTube API Services to allow users to search for and play music f
 
 - **Data collected:** Video metadata (title, artist, duration), playback interaction data
 - **Data NOT collected:** BeatLoop does NOT download, store, or cache YouTube audio or video content. All playback occurs via the YouTube API.
+- **Stored on your device:** When you create a session from a YouTube video, BeatLoop saves the video ID, title, channel name and thumbnail link on your device (in your browser for the web app) so the session can show and play the song. This data is not sent to our servers. BeatLoop refreshes it with YouTube at least every 30 days; if a video is no longer available on YouTube, the stored title, channel name and thumbnail link are deleted. When you create a session, its name is filled in with the video title as a suggestion; the session name is your own text, which you can change at any time, and it is not updated or deleted by this refresh. Deleting the session deletes this data.
+- **Search statistics:** We count YouTube searches (number of results and whether the search worked) to manage our YouTube usage limits. The search text is not recorded.
 - **YouTube Terms of Service:** [https://www.youtube.com/t/terms](https://www.youtube.com/t/terms)
 - **Google Privacy Policy:** [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
@@ -652,6 +654,7 @@ We may update this Privacy Policy from time to time to reflect changes in our pr
 ### 16.3 Change History
 We maintain a record of significant policy changes for transparency and compliance purposes.
 
+- **December 12, 2026:** Section 5.1 (YouTube) now explains which YouTube data is stored on your device, that it is refreshed at least every 30 days and deleted when a video is no longer available, that the session name is your own text, and that we count YouTube searches without recording the search text.
 - **December 8, 2026:** Push notifications can now be sent to chosen groups of users; for this we store the registration token of consenting devices (Sections 6.1, 6.3–6.5, 13.5). Added course ratings and lesson quiz results (Section 4.1), video playback data in anonymous counting (Section 14.2), video quality stored on the device (Section 14.1), and Cloudflare as video delivery provider (Section 10.1).
 
 ## 17. Contact Information
@@ -687,6 +690,6 @@ This Privacy Policy is published in English, German and Spanish. **The English v
 
 ---
 
-**This Privacy Policy was last updated on December 8, 2026, and becomes effective immediately upon posting.**
+**This Privacy Policy was last updated on December 12, 2026, and becomes effective immediately upon posting.**
 
 For the most current version of our Privacy Policy, please check this document regularly or contact us at privacy@on-beat.de.

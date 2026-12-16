@@ -1,7 +1,7 @@
 # Condiciones del Servicio (Allgemeine Geschäftsbedingungen - AGB)
 
 **Fecha de Entrada en Vigor:** 15 de febrero de 2026
-**Última Actualización:** 2 de diciembre de 2026
+**Última Actualización:** 12 de diciembre de 2026
 
 ## 1. Proveedor del Servicio y Alcance
 
@@ -41,7 +41,7 @@ BeatLoop permite a los usuarios acceder a música desde las siguientes fuentes:
 
 **Archivos Locales:** Los archivos de audio importados desde el almacenamiento local de su dispositivo se procesan y almacenan localmente en su dispositivo. BeatLoop no carga, almacena ni accede a sus archivos multimedia locales en nuestros servidores.
 
-**YouTube:** Música a la que se accede a través de YouTube API Services. BeatLoop NO descarga, almacena ni guarda en caché contenido de audio o vídeo de YouTube. Toda la reproducción se realiza a través de la API de YouTube. El uso de las funciones de YouTube está sujeto a las [Condiciones del Servicio de YouTube](https://www.youtube.com/t/terms) y a la [Política de Privacidad de Google](https://policies.google.com/privacy).
+**YouTube:** Música a la que se accede a través de YouTube API Services. BeatLoop NO descarga, almacena ni guarda en caché contenido de audio o vídeo de YouTube. Toda la reproducción se realiza a través de la API de YouTube. Al utilizar las funciones de YouTube de BeatLoop, aceptas quedar vinculado por las [Condiciones del Servicio de YouTube](https://www.youtube.com/t/terms). También se aplica la [Política de Privacidad de Google](https://policies.google.com/privacy).
 
 **Apple Music:** Música transmitida a través de la API de Apple MusicKit. BeatLoop NO descarga, almacena ni guarda en caché contenido de audio de Apple Music. Los usuarios deben tener una suscripción activa de Apple Music. El uso está sujeto a los [Términos y Condiciones de los Servicios de Medios de Apple](https://www.apple.com/legal/internet-services/itunes/).
 
@@ -487,4 +487,4 @@ Wichterichstraße 4
 **Al crear una cuenta o usar BeatLoop, usted reconoce que ha leído, entendido y acepta quedar vinculado por estas Condiciones del Servicio y nuestra Política de Privacidad.**
 
 
-**Estas Condiciones se actualizaron por última vez el 2 de diciembre de 2026 y entran en vigor inmediatamente después de su aceptación.**
+**Estas Condiciones se actualizaron por última vez el 12 de diciembre de 2026 y entran en vigor inmediatamente después de su aceptación.**
