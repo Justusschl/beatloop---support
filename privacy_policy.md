@@ -27,7 +27,7 @@ We process your personal data based on the following legal grounds:
 
 - **Contract Performance** (Article 6(1)(b)): To provide App services, account management, and premium features, and to sell subscriptions and event tickets on our Website
 - **Legitimate Interests** (Article 6(1)(f)): Security, fraud prevention, crash and error diagnostics (Sentry), customer support, hosting and delivering our Website, redirecting our short links, **measuring the reach of our Website without cookies** (Section 4.5), **anonymous usage counting in the App** (Section 14.2), crediting affiliate codes, and recording the campaign label of a purchase
-- **Consent** (Article 6(1)(a)): **Push notifications and marketing communications** (Article 6(1)(a) GDPR together with § 7(2) UWG — see Section 6), **personal product and usage analytics in the App (PostHog)** — linking your usage to your account, free-text survey answers, your approximate location (city) and, on Android, the install source — the **Meta Pixel on our Website** (Section 4.5), and certain optional third-party integrations. This analytics runs **only** after you give explicit opt-in consent and can be withdrawn at any time. Without consent, we only count usage anonymously (see Section 14.2).
+- **Consent** (Article 6(1)(a)): **Push notifications and marketing communications** (Article 6(1)(a) GDPR together with § 7(2) UWG — see Section 6), **personal product and usage analytics in the App (PostHog)** — linking your usage to your account, free-text survey answers, your approximate location (city) and, on Android, the install source — the **Meta Pixel on our Website** (Section 4.5), **Meta ads measurement in the App** (Section 14.1), and certain optional third-party integrations. This analytics runs **only** after you give explicit opt-in consent and can be withdrawn at any time. Without consent, we only count usage anonymously (see Section 14.2).
 - **Legal Obligation** (Article 6(1)(c)): Compliance with applicable laws, tax obligations, and legal requests
 
 ## 4. Information We Collect
@@ -502,6 +502,13 @@ The following services may process your data outside the EU:
 - **Transfer to the USA:** EU-U.S. Data Privacy Framework (Art. 45 GDPR)
 - **Meta Privacy Policy:** [https://www.facebook.com/privacy/policy](https://www.facebook.com/privacy/policy)
 
+**Meta (ads measurement in the App, only with your consent):**
+- **Operator:** Meta Platforms Ireland Ltd., Merrion Road, Dublin 4, D04 X2K5, Ireland (parent company Meta Platforms, Inc., USA)
+- **Purpose:** measuring which of our Facebook and Instagram ads lead to app installs, free trials and subscriptions (see Section 14.1)
+- **Data processed:** app install and app opens, trial/subscription/purchase events with product, price and currency (sent by RevenueCat), anonymous Meta app ID, IP address, device and app information; on iPhone the advertising identifier (IDFA) only if you also allow it in Apple's prompt
+- **Legal basis:** consent (Art. 6(1)(a) GDPR; § 25(1) TDDDG); joint controllership for collection and transmission (Art. 26 GDPR)
+- **Transfer to the USA:** EU-U.S. Data Privacy Framework (Art. 45 GDPR)
+
 ### 10.2 Legal Safeguards
 All international data transfers are protected by appropriate safeguards including:
 - Standard Contractual Clauses approved by the European Commission
@@ -614,6 +621,7 @@ The App uses minimal tracking technologies:
 - **App preferences:** Stored locally to remember your settings
 - **Video quality:** The last measured connection speed and the video quality you chose are stored on your device, so that lessons start in a quality that suits your connection. This is strictly necessary for the service you request (§ 25(2) No. 2 TDDDG), so no consent is needed
 - **Error tracking:** Basic crash reporting for app stability
+- **Meta ads measurement (only with your consent):** The phone app contains Meta's software kit (Meta SDK) of Meta Platforms Ireland Ltd. (see Section 10.1), which stays **switched off** until you switch on "Measure our ads?" in the App's privacy pop-up (or tap "Allow all" there) or switch on **Account → Ad measurement (Meta)**. Then the App tells Meta that it was installed and opened, and our payment provider RevenueCat tells Meta when you start a free trial, a subscription or a purchase (product, price, currency), together with an anonymous Meta app ID, your IP address and device information. On iPhone, Apple then asks you separately whether the App may use the advertising identifier (IDFA); it is used only if you choose "Allow" there. On Android, we never send the advertising ID to RevenueCat. We send no name and no email address. Purpose: to see which of our Facebook and Instagram ads lead to installs and subscriptions. Meta can link this data to your Meta account and use it for its own purposes; for collecting and passing it to Meta, we and Meta are jointly responsible (Art. 26 GDPR, [Meta Controller Addendum](https://www.facebook.com/legal/controller_addendum)). Legal basis: your consent (Art. 6(1)(a) GDPR; § 25(1) TDDDG); transfer to the USA under the EU-U.S. Data Privacy Framework. You can withdraw consent at any time in **Account → Ad measurement (Meta)**; the SDK is then switched off again and the Meta app ID is deleted at RevenueCat
 
 ### 14.2 Product Analytics in the App (PostHog)
 We use **PostHog** (EU Cloud) for product/usage analytics to understand how the App is used, which of our links bring people to it, and to improve it. There are two levels:
@@ -640,7 +648,7 @@ See Section 10.1 (PostHog) for hosting, retention, sub-processors, and safeguard
 - **Analytics with your consent:** you can grant or withdraw consent at any time in **Account → Share Usage Data**
 - **Anonymous counting in the App:** you can object (Art. 21 GDPR) — in the web app by switching on "Global Privacy Control" or "Do Not Track" in your browser, after which nothing is sent without your consent; in the phone app by email to privacy@on-beat.de. After an objection, we send no analytics data for your account while you are signed in — neither anonymous nor with consent
 - **Reach measurement on the Website:** switch on "Global Privacy Control" or "Do Not Track" in your browser (see Section 4.5)
-- **Meta Pixel on the Website:** runs only with your consent; withdraw it at any time via "Cookie settings" at the bottom of every page (see Section 4.5). The App does not use advertising or social media tracking pixels and does not track you across other apps or websites
+- **Meta Pixel on the Website:** runs only with your consent; withdraw it at any time via "Cookie settings" at the bottom of every page (see Section 4.5). **Meta ads measurement in the App:** only with your consent; change it at any time in **Account → Ad measurement (Meta)** (see Section 14.1). On iPhone you can also switch off tracking for BeatLoop in the iOS Settings under Privacy & Security → Tracking
 
 ### 14.4 On our Website
 Without your consent, our Website only uses cookies that are strictly necessary to keep you signed in, plus one browser storage entry that remembers your cookie-banner answer for 12 months (§ 25(2) No. 2 TDDDG). Its reach measurement works without cookies and keeps nothing on your device. The Meta Pixel and its cookies are used only after you click "Accept" in the cookie banner, and you can change your choice at any time via "Cookie settings" at the bottom of every page. The demo video on our homepage loads YouTube only after you press play. See Section 4.5 for details.
