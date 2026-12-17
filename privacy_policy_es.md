@@ -1,7 +1,7 @@
 # Política de Privacidad
 
 **Fecha de Entrada en Vigor:** 15 de febrero de 2026
-**Última Actualización:** 12 de diciembre de 2026
+**Última Actualización:** 17 de diciembre de 2026
 
 ## 1. Información sobre el Responsable del Tratamiento
 
@@ -27,7 +27,7 @@ Procesamos sus datos personales sobre la base de los siguientes fundamentos jur�
 
 - **Ejecución de un Contrato** (Artículo 6(1)(b)): Para proporcionar los servicios de la App, la gestión de cuentas y las funciones premium, así como para vender suscripciones y entradas para eventos en nuestro Sitio Web
 - **Intereses Legítimos** (Artículo 6(1)(f)): Seguridad, prevención del fraude, diagnóstico de fallos y errores (Sentry), atención al cliente, alojamiento y entrega de nuestro Sitio Web, redirección de nuestros enlaces cortos, **medición del alcance de nuestro Sitio Web sin cookies** (Sección 4.5), **recuento anónimo del uso en la App** (Sección 14.2), atribución de códigos de afiliado y registro de la etiqueta de campaña de una compra
-- **Consentimiento** (Artículo 6(1)(a)): **Notificaciones push y comunicaciones de marketing** (Artículo 6(1)(a) del RGPD junto con el § 7(2) de la UWG — véase la Sección 6), **análisis personal de producto y de uso en la App (PostHog)** — la vinculación de su uso con su cuenta, las respuestas de texto libre en encuestas, su ubicación aproximada (ciudad) y, en Android, el origen de la instalación — y determinadas integraciones opcionales de terceros. Este análisis se realiza **únicamente** después de que usted dé su consentimiento explícito (opt-in) y puede retirarse en cualquier momento. Sin consentimiento, solo contamos el uso de forma anónima (véase la Sección 14.2).
+- **Consentimiento** (Artículo 6(1)(a)): **Notificaciones push y comunicaciones de marketing** (Artículo 6(1)(a) del RGPD junto con el § 7(2) de la UWG — véase la Sección 6), **análisis personal de producto y de uso en la App (PostHog)** — la vinculación de su uso con su cuenta, las respuestas de texto libre en encuestas, su ubicación aproximada (ciudad) y, en Android, el origen de la instalación — el **Píxel de Meta en nuestro Sitio Web** (Sección 4.5) y determinadas integraciones opcionales de terceros. Este análisis se realiza **únicamente** después de que usted dé su consentimiento explícito (opt-in) y puede retirarse en cualquier momento. Sin consentimiento, solo contamos el uso de forma anónima (véase la Sección 14.2).
 - **Obligación Legal** (Artículo 6(1)(c)): Cumplimiento de las leyes aplicables, obligaciones fiscales y solicitudes legales
 
 ## 4. Información que Recopilamos
@@ -134,7 +134,14 @@ Esta sección abarca las visitas a nuestro Sitio Web beatloop.eu, incluidos los 
 
 **Vídeo de demostración (YouTube).** Nuestra página de inicio muestra un vídeo de demostración de YouTube. **Solo se carga cuando usted pulsa el botón de reproducción**; hasta entonces no se establece ninguna conexión con YouTube y se muestra nuestra propia imagen de vista previa. Cuando pulsa el botón de reproducción, el vídeo se carga desde YouTube en el modo de privacidad mejorada (youtube-nocookie.com). YouTube recibe entonces su dirección IP e información del navegador y puede almacenar información en su navegador. Véase la Sección 10.1.
 
-**Cookies en el Sitio Web.** Nuestro Sitio Web solo utiliza cookies estrictamente necesarias: cuando inicia sesión, las cookies de sesión mantienen su sesión iniciada (§ 25(2) n.º 2 TDDDG). No utilizamos cookies de publicidad, de redes sociales ni de análisis, por lo que el Sitio Web no muestra ningún banner de cookies. El vídeo de demostración solo carga YouTube, y con él el almacenamiento propio de YouTube, después de que usted pulse el botón de reproducción.
+**Píxel de Meta (solo con su consentimiento).** Para ver qué anuncios nuestros en Facebook e Instagram llevan a visitas y registros, y para mostrar nuestros anuncios a personas que probablemente estén interesadas, nuestro Sitio Web puede utilizar el **Píxel de Meta** de Meta Platforms Ireland Ltd. (véase la Sección 10.1). Solo funciona **después de que usted pulse «Aceptar»** en el banner de cookies; si pulsa «Rechazar» o no hace nada, no se establece ninguna conexión con Meta. Nunca se inicia en navegadores que envían Global Privacy Control o Do Not Track, ni en las páginas de inicio de sesión, cuenta, administración, cancelación, confirmación del boletín o resultado del pago.
+- **Qué se envía a Meta:** la dirección de la página que visita y de la página de la que viene, su dirección IP e información del navegador, las cookies de Meta `_fbp` y, si llegó desde un anuncio de Meta, `_fbc` (ambas se conservan hasta 90 días), y dos tipos de eventos: una visita a la página y un clic en «Prueba gratuita» junto con el plan elegido. El seguimiento automático de botones y formularios está desactivado. No enviamos ni nombre ni dirección de correo electrónico.
+- **Qué puede hacer Meta con ello:** si tiene la sesión iniciada en Facebook o Instagram, Meta puede vincular estos datos a su cuenta de Meta y utilizarlos para sus propios fines, incluida la publicidad, conforme a su propia política de privacidad. Nosotros solo recibimos informes agregados.
+- **Corresponsabilidad:** de la recogida de los datos en nuestro Sitio Web y su transmisión a Meta somos responsables conjuntamente con Meta (Art. 26 RGPD). El [Controller Addendum](https://www.facebook.com/legal/controller_addendum) de Meta establece el reparto de tareas; puede ejercer sus derechos frente a cualquiera de nosotros. Del tratamiento posterior es responsable únicamente Meta.
+- **Base jurídica:** su consentimiento (Art. 6(1)(a) RGPD; § 25(1) TDDDG). Meta puede tratar los datos en Estados Unidos; Meta está certificada en el Marco de Privacidad de Datos UE-EE. UU. (Art. 45 RGPD).
+- **Retirada del consentimiento:** en cualquier momento, con efecto para el futuro, mediante **«Cookie settings»** al pie de cada página de nuestro Sitio Web y luego «Rechazar». Recordamos su elección en su navegador durante 12 meses (véase más abajo) y después volvemos a preguntar.
+
+**Cookies en el Sitio Web.** Sin su consentimiento, nuestro Sitio Web solo utiliza lo estrictamente necesario (§ 25(2) n.º 2 TDDDG): cookies de sesión que mantienen su sesión iniciada y una entrada en el almacenamiento de su navegador (`bl-marketing-consent`) que recuerda su respuesta en el banner de cookies durante 12 meses. Las cookies publicitarias (el Píxel de Meta, véase más arriba) solo se colocan después de que pulse «Aceptar». Nuestra medición del alcance funciona sin cookies (véase más arriba). El vídeo de demostración solo carga YouTube, y con él el almacenamiento propio de YouTube, después de que usted pulse el botón de reproducción.
 
 ### 4.6 Regalar un Curso
 
@@ -505,6 +512,14 @@ Los siguientes servicios pueden procesar sus datos fuera de la UE:
 - **Política de Privacidad de PostHog:** [https://posthog.com/privacy](https://posthog.com/privacy)
 - **Lista de Subencargados del Tratamiento:** [https://posthog.com/subprocessors](https://posthog.com/subprocessors)
 
+**Meta (Píxel de Meta en nuestro Sitio Web, solo con su consentimiento):**
+- **Operador:** Meta Platforms Ireland Ltd., Merrion Road, Dublin 4, D04 X2K5, Irlanda (empresa matriz Meta Platforms, Inc., EE. UU.)
+- **Finalidad:** medir qué anuncios nuestros en Facebook e Instagram llevan a visitas y registros, y mostrar nuestros anuncios a personas interesadas (véase la Sección 4.5)
+- **Datos tratados:** dirección de la página y página de procedencia, dirección IP, información del navegador, cookies de Meta `_fbp`/`_fbc`, visitas a páginas y clics en «Prueba gratuita» con el plan
+- **Base jurídica:** consentimiento (Art. 6(1)(a) RGPD; § 25(1) TDDDG); corresponsabilidad en la recogida y transmisión (Art. 26 RGPD, [Meta Controller Addendum](https://www.facebook.com/legal/controller_addendum))
+- **Transferencia a EE. UU.:** Marco de Privacidad de Datos UE-EE. UU. (Art. 45 RGPD)
+- **Política de privacidad de Meta:** [https://www.facebook.com/privacy/policy](https://www.facebook.com/privacy/policy)
+
 ### 10.2 Salvaguardias Legales
 Todas las transferencias internacionales de datos están protegidas por salvaguardias adecuadas, entre ellas:
 - Cláusulas Contractuales Tipo aprobadas por la Comisión Europea
@@ -643,10 +658,10 @@ Véase la Sección 10.1 (PostHog) para el alojamiento, la conservación, los sub
 - **Análisis con su consentimiento:** puede otorgar o retirar el consentimiento en cualquier momento en **Cuenta → Compartir datos de uso**
 - **Recuento anónimo en la App:** puede oponerse (Art. 21 del RGPD) — en la aplicación web, activando «Global Privacy Control» o «Do Not Track» en su navegador, tras lo cual no se envía nada sin su consentimiento; en la app del teléfono, por correo electrónico a privacy@on-beat.de. Tras su oposición, no enviamos datos de análisis de su cuenta mientras haya iniciado sesión, ni anónimos ni con consentimiento
 - **Medición del alcance en el Sitio Web:** active «Global Privacy Control» o «Do Not Track» en su navegador (véase la Sección 4.5)
-- **Seguimiento de terceros:** No utilizamos píxeles de seguimiento de publicidad ni de redes sociales, y no le rastreamos a través de otras apps o sitios web
+- **Píxel de Meta en el Sitio Web:** solo funciona con su consentimiento; puede retirarlo en cualquier momento mediante «Cookie settings» al pie de cada página (véase la Sección 4.5). La App no utiliza píxeles de seguimiento de publicidad ni de redes sociales y no le rastrea a través de otras apps o sitios web
 
 ### 14.4 En nuestro Sitio Web
-Nuestro Sitio Web solo utiliza cookies estrictamente necesarias para mantener su sesión iniciada (§ 25(2) n.º 2 TDDDG). Su medición del alcance funciona sin cookies y no guarda nada en su dispositivo (véase la Sección 4.5). Por este motivo, el Sitio Web no muestra ningún banner de cookies. El vídeo de demostración de nuestra página de inicio solo carga YouTube después de que usted pulse el botón de reproducción (véase la Sección 4.5).
+Sin su consentimiento, nuestro Sitio Web solo utiliza cookies estrictamente necesarias para mantener su sesión iniciada, además de una entrada en el almacenamiento del navegador que recuerda su respuesta en el banner de cookies durante 12 meses (§ 25(2) n.º 2 TDDDG). Su medición del alcance funciona sin cookies y no guarda nada en su dispositivo. El Píxel de Meta y sus cookies solo se utilizan después de que pulse «Aceptar» en el banner de cookies, y puede cambiar su elección en cualquier momento mediante «Cookie settings» al pie de cada página. El vídeo de demostración de nuestra página de inicio solo carga YouTube después de que usted pulse el botón de reproducción. Para más detalles, véase la Sección 4.5.
 
 ## 15. Privacidad de los Menores
 

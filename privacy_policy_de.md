@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 12. Dezember 2026
+**Zuletzt aktualisiert:** 17. Dezember 2026
 
 ## 1. Informationen zum Verantwortlichen
 
@@ -27,7 +27,7 @@ Wir verarbeiten Ihre personenbezogenen Daten auf der Grundlage der folgenden Rec
 
 - **Vertragserfüllung** (Artikel 6 Abs. 1 lit. b): Zur Bereitstellung von App-Diensten, Kontoverwaltung und Premium-Funktionen sowie zum Verkauf von Abonnements und Veranstaltungstickets auf unserer Website
 - **Berechtigte Interessen** (Artikel 6 Abs. 1 lit. f): Sicherheit, Betrugsprävention, Absturz- und Fehlerdiagnose (Sentry), Kundensupport, Hosting und Bereitstellung unserer Website, Weiterleitung unserer Kurzlinks, **Reichweitenmessung unserer Website ohne Cookies** (Abschnitt 4.5), **anonyme Nutzungszählung in der App** (Abschnitt 14.2), Zuordnung von Affiliate-Codes sowie Speicherung der Kampagnenbezeichnung eines Kaufs
-- **Einwilligung** (Artikel 6 Abs. 1 lit. a): **Push-Benachrichtigungen und Marketingkommunikation** (Art. 6 Abs. 1 lit. a DSGVO i.V.m. § 7 Abs. 2 UWG — siehe Abschnitt 6), **personenbezogene Produkt- und Nutzungsanalyse in der App (PostHog)** — die Verknüpfung Ihrer Nutzung mit Ihrem Konto, Freitext-Antworten in Umfragen, Ihr ungefährer Standort (Stadt) und unter Android die Installationsquelle — sowie bestimmte optionale Integrationen von Drittanbietern. Diese Analyse läuft **nur** nach Ihrer ausdrücklichen Einwilligung (Opt-in) und kann jederzeit widerrufen werden. Ohne Einwilligung zählen wir die Nutzung nur anonym (siehe Abschnitt 14.2).
+- **Einwilligung** (Artikel 6 Abs. 1 lit. a): **Push-Benachrichtigungen und Marketingkommunikation** (Art. 6 Abs. 1 lit. a DSGVO i.V.m. § 7 Abs. 2 UWG — siehe Abschnitt 6), **personenbezogene Produkt- und Nutzungsanalyse in der App (PostHog)** — die Verknüpfung Ihrer Nutzung mit Ihrem Konto, Freitext-Antworten in Umfragen, Ihr ungefährer Standort (Stadt) und unter Android die Installationsquelle — das **Meta-Pixel auf unserer Website** (Abschnitt 4.5) sowie bestimmte optionale Integrationen von Drittanbietern. Diese Analyse läuft **nur** nach Ihrer ausdrücklichen Einwilligung (Opt-in) und kann jederzeit widerrufen werden. Ohne Einwilligung zählen wir die Nutzung nur anonym (siehe Abschnitt 14.2).
 - **Rechtliche Verpflichtung** (Artikel 6 Abs. 1 lit. c): Einhaltung geltender Gesetze, steuerlicher Verpflichtungen und behördlicher Anfragen
 
 ## 4. Informationen, die wir erheben
@@ -134,7 +134,14 @@ Dieser Abschnitt betrifft Besuche unserer Website beatloop.eu, einschließlich d
 
 **Demovideo (YouTube).** Unsere Startseite zeigt ein Demovideo von YouTube. **Es wird erst geladen, wenn Sie die Wiedergabe starten**; bis dahin wird keine Verbindung zu YouTube hergestellt, und es wird unser eigenes Vorschaubild angezeigt. Wenn Sie die Wiedergabe starten, wird das Video im erweiterten Datenschutzmodus (youtube-nocookie.com) von YouTube geladen. YouTube erhält dann Ihre IP-Adresse und Browserinformationen und kann Informationen in Ihrem Browser speichern. Siehe Abschnitt 10.1.
 
-**Cookies auf der Website.** Unsere Website verwendet ausschließlich unbedingt erforderliche Cookies: Wenn Sie sich anmelden, halten Sitzungscookies Sie angemeldet (§ 25 Abs. 2 Nr. 2 TDDDG). Wir verwenden keine Werbe-, Social-Media- oder Analyse-Cookies; deshalb zeigt die Website kein Cookie-Banner an. Das Demovideo lädt YouTube und damit auch die Speicherung durch YouTube erst, nachdem Sie die Wiedergabe gestartet haben.
+**Meta-Pixel (nur mit Ihrer Einwilligung).** Um zu sehen, welche unserer Anzeigen auf Facebook und Instagram zu Besuchen und Anmeldungen führen, und um unsere Anzeigen Menschen zu zeigen, die sich wahrscheinlich dafür interessieren, kann unsere Website das **Meta-Pixel** der Meta Platforms Ireland Ltd. verwenden (siehe Abschnitt 10.1). Es läuft **erst, nachdem Sie im Cookie-Banner auf „Akzeptieren“ geklickt haben**; klicken Sie auf „Ablehnen“ oder tun Sie nichts, wird keine Verbindung zu Meta hergestellt. In Browsern, die Global Privacy Control oder Do Not Track senden, wird es nie gestartet, ebenso nie auf Anmelde-, Konto-, Verwaltungs-, Kündigungs-, Newsletter-Bestätigungs- und Zahlungsergebnisseiten.
+- **Was an Meta gesendet wird:** die Adresse der aufgerufenen Seite und der Seite, von der Sie kamen, Ihre IP-Adresse und Browserinformationen, die Meta-Cookies `_fbp` und, wenn Sie über eine Meta-Anzeige kamen, `_fbc` (beide bis zu 90 Tage gespeichert), sowie zwei Arten von Ereignissen: ein Seitenaufruf und ein Klick auf „Kostenlos testen“ mit dem gewählten Tarif. Das automatische Erfassen von Schaltflächen und Formularen ist abgeschaltet. Wir senden weder Namen noch E-Mail-Adresse.
+- **Was Meta damit tun kann:** Wenn Sie bei Facebook oder Instagram angemeldet sind, kann Meta diese Daten Ihrem Meta-Konto zuordnen und nach seiner eigenen Datenschutzrichtlinie für eigene Zwecke nutzen, auch für Werbung. Wir erhalten nur zusammengefasste Auswertungen.
+- **Gemeinsame Verantwortlichkeit:** Für die Erhebung der Daten auf unserer Website und ihre Übermittlung an Meta sind wir und Meta gemeinsam verantwortlich (Art. 26 DSGVO). Die [Controller Addendum](https://www.facebook.com/legal/controller_addendum) von Meta regelt die Aufgabenverteilung; Sie können Ihre Rechte gegenüber jedem von uns geltend machen. Für die weitere Verarbeitung ist allein Meta verantwortlich.
+- **Rechtsgrundlage:** Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO; § 25 Abs. 1 TDDDG). Meta kann die Daten in den USA verarbeiten; Meta ist nach dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO).
+- **Widerruf:** jederzeit mit Wirkung für die Zukunft über **„Cookie-Einstellungen“** unten auf jeder Seite unserer Website und dann „Ablehnen“. Ihre Wahl merken wir uns 12 Monate in Ihrem Browser (siehe unten) und fragen dann erneut.
+
+**Cookies auf der Website.** Ohne Ihre Einwilligung verwendet unsere Website nur, was unbedingt erforderlich ist (§ 25 Abs. 2 Nr. 2 TDDDG): Sitzungscookies, die Sie angemeldet halten, und einen Eintrag im Speicher Ihres Browsers (`bl-marketing-consent`), der Ihre Antwort im Cookie-Banner 12 Monate lang speichert. Werbe-Cookies (das Meta-Pixel, siehe oben) werden erst gesetzt, nachdem Sie auf „Akzeptieren“ geklickt haben. Unsere Reichweitenmessung funktioniert ohne Cookies (siehe oben). Das Demovideo lädt YouTube und damit auch die Speicherung durch YouTube erst, nachdem Sie die Wiedergabe gestartet haben.
 
 ### 4.6 Kurse verschenken
 
@@ -505,6 +512,14 @@ Die folgenden Dienste können Ihre Daten außerhalb der EU verarbeiten:
 - **PostHog-Datenschutzerklärung:** [https://posthog.com/privacy](https://posthog.com/privacy)
 - **Liste der Unterauftragsverarbeiter:** [https://posthog.com/subprocessors](https://posthog.com/subprocessors)
 
+**Meta (Meta-Pixel auf unserer Website, nur mit Ihrer Einwilligung):**
+- **Betreiber:** Meta Platforms Ireland Ltd., Merrion Road, Dublin 4, D04 X2K5, Irland (Muttergesellschaft Meta Platforms, Inc., USA)
+- **Zweck:** Messen, welche unserer Facebook- und Instagram-Anzeigen zu Besuchen und Anmeldungen führen, und Ausspielen unserer Anzeigen an Interessierte (siehe Abschnitt 4.5)
+- **Verarbeitete Daten:** Seitenadresse und verweisende Seite, IP-Adresse, Browserinformationen, Meta-Cookies `_fbp`/`_fbc`, Seitenaufrufe und Klicks auf „Kostenlos testen“ mit dem Tarif
+- **Rechtsgrundlage:** Einwilligung (Art. 6 Abs. 1 lit. a DSGVO; § 25 Abs. 1 TDDDG); gemeinsame Verantwortlichkeit für Erhebung und Übermittlung (Art. 26 DSGVO, [Meta Controller Addendum](https://www.facebook.com/legal/controller_addendum))
+- **Übermittlung in die USA:** EU-US Data Privacy Framework (Art. 45 DSGVO)
+- **Datenschutzrichtlinie von Meta:** [https://www.facebook.com/privacy/policy](https://www.facebook.com/privacy/policy)
+
 ### 10.2 Rechtliche Schutzmaßnahmen
 Alle internationalen Datenübermittlungen sind durch geeignete Schutzmaßnahmen geschützt, einschließlich:
 - Von der Europäischen Kommission genehmigte Standardvertragsklauseln
@@ -643,10 +658,10 @@ Siehe Abschnitt 10.1 (PostHog) für Hosting, Aufbewahrung, Unterauftragsverarbei
 - **Analyse mit Ihrer Einwilligung:** Sie können die Einwilligung jederzeit unter **Konto → Nutzungsdaten teilen** erteilen oder widerrufen
 - **Anonyme Zählung in der App:** Sie können widersprechen (Art. 21 DSGVO) — in der Web-App, indem Sie in Ihrem Browser „Global Privacy Control" oder „Do Not Track" einschalten; dann wird ohne Ihre Einwilligung nichts gesendet; in der Smartphone-App per E-Mail an privacy@on-beat.de. Nach einem Widerspruch senden wir für Ihr Konto keine Analysedaten mehr, solange Sie angemeldet sind — weder anonym noch mit Einwilligung
 - **Reichweitenmessung auf der Website:** Schalten Sie in Ihrem Browser „Global Privacy Control" oder „Do Not Track" ein (siehe Abschnitt 4.5)
-- **Tracking durch Dritte:** Wir verwenden keine Werbe- oder Social-Media-Tracking-Pixel und verfolgen Sie nicht über andere Apps oder Websites hinweg
+- **Meta-Pixel auf der Website:** läuft nur mit Ihrer Einwilligung; Widerruf jederzeit über „Cookie-Einstellungen“ unten auf jeder Seite (siehe Abschnitt 4.5). Die App verwendet keine Werbe- oder Social-Media-Tracking-Pixel und verfolgt Sie nicht über andere Apps oder Websites hinweg
 
 ### 14.4 Auf unserer Website
-Unsere Website verwendet ausschließlich Cookies, die unbedingt erforderlich sind, um Sie angemeldet zu halten (§ 25 Abs. 2 Nr. 2 TDDDG). Ihre Reichweitenmessung funktioniert ohne Cookies und speichert nichts auf Ihrem Gerät (siehe Abschnitt 4.5). Aus diesem Grund zeigt die Website kein Cookie-Banner an. Das Demovideo auf unserer Startseite lädt YouTube erst, nachdem Sie die Wiedergabe gestartet haben (siehe Abschnitt 4.5).
+Ohne Ihre Einwilligung verwendet unsere Website nur Cookies, die unbedingt erforderlich sind, um Sie angemeldet zu halten, sowie einen Eintrag im Browserspeicher, der Ihre Antwort im Cookie-Banner 12 Monate lang speichert (§ 25 Abs. 2 Nr. 2 TDDDG). Ihre Reichweitenmessung funktioniert ohne Cookies und speichert nichts auf Ihrem Gerät. Das Meta-Pixel und seine Cookies werden erst verwendet, nachdem Sie im Cookie-Banner auf „Akzeptieren“ geklickt haben; Ihre Wahl können Sie jederzeit über „Cookie-Einstellungen“ unten auf jeder Seite ändern. Das Demovideo auf unserer Startseite lädt YouTube erst, nachdem Sie die Wiedergabe gestartet haben. Einzelheiten siehe Abschnitt 4.5.
 
 ## 15. Datenschutz von Kindern
 

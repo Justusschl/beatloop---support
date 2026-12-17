@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** February 15, 2026
-**Last Updated:** December 12, 2026
+**Last Updated:** December 17, 2026
 
 ## 1. Data Controller Information
 
@@ -27,7 +27,7 @@ We process your personal data based on the following legal grounds:
 
 - **Contract Performance** (Article 6(1)(b)): To provide App services, account management, and premium features, and to sell subscriptions and event tickets on our Website
 - **Legitimate Interests** (Article 6(1)(f)): Security, fraud prevention, crash and error diagnostics (Sentry), customer support, hosting and delivering our Website, redirecting our short links, **measuring the reach of our Website without cookies** (Section 4.5), **anonymous usage counting in the App** (Section 14.2), crediting affiliate codes, and recording the campaign label of a purchase
-- **Consent** (Article 6(1)(a)): **Push notifications and marketing communications** (Article 6(1)(a) GDPR together with § 7(2) UWG — see Section 6), **personal product and usage analytics in the App (PostHog)** — linking your usage to your account, free-text survey answers, your approximate location (city) and, on Android, the install source — and certain optional third-party integrations. This analytics runs **only** after you give explicit opt-in consent and can be withdrawn at any time. Without consent, we only count usage anonymously (see Section 14.2).
+- **Consent** (Article 6(1)(a)): **Push notifications and marketing communications** (Article 6(1)(a) GDPR together with § 7(2) UWG — see Section 6), **personal product and usage analytics in the App (PostHog)** — linking your usage to your account, free-text survey answers, your approximate location (city) and, on Android, the install source — the **Meta Pixel on our Website** (Section 4.5), and certain optional third-party integrations. This analytics runs **only** after you give explicit opt-in consent and can be withdrawn at any time. Without consent, we only count usage anonymously (see Section 14.2).
 - **Legal Obligation** (Article 6(1)(c)): Compliance with applicable laws, tax obligations, and legal requests
 
 ## 4. Information We Collect
@@ -134,7 +134,14 @@ This section covers visits to our Website beatloop.eu, including the short links
 
 **Demo video (YouTube).** Our homepage shows a demo video from YouTube. **It is loaded only when you press play**; until then no connection to YouTube is made and our own preview image is shown. When you press play, the video is loaded from YouTube in privacy-enhanced mode (youtube-nocookie.com). YouTube then receives your IP address and browser information and may store information in your browser. See Section 10.1.
 
-**Cookies on the Website.** Our Website only uses cookies that are strictly necessary: when you sign in, session cookies keep you signed in (§ 25(2) No. 2 TDDDG). We do not use advertising, social media or analytics cookies, which is why the Website shows no cookie banner. The demo video only loads YouTube, and with it YouTube's own storage, after you press play.
+**Meta Pixel (only with your consent).** To see which of our ads on Facebook and Instagram lead to visits and sign-ups, and to show our ads to people who are likely to be interested, our Website can use the **Meta Pixel** of Meta Platforms Ireland Ltd. (see Section 10.1). It runs **only after you click "Accept"** in the cookie banner; if you click "Reject" or do nothing, no connection to Meta is made. It is never started in browsers that send Global Privacy Control or Do Not Track, and never on sign-in, account, administration, cancellation, newsletter-confirmation or payment-result pages.
+- **What is sent to Meta:** the address of the page you view and the page you came from, your IP address and browser information, the Meta cookies `_fbp` and, if you came from a Meta ad, `_fbc` (both kept for up to 90 days), and two kinds of events: a page view, and a click on "Start free trial" together with the plan you chose. Automatic button and form tracking is switched off. We send no name and no email address.
+- **What Meta may do with it:** if you are signed in to Facebook or Instagram, Meta can link this data to your Meta account and use it for its own purposes, including ad targeting, under its own privacy policy. We receive only aggregated reports.
+- **Joint responsibility:** for collecting the data on our Website and passing it to Meta, we and Meta are jointly responsible (Art. 26 GDPR). Meta's [Controller Addendum](https://www.facebook.com/legal/controller_addendum) sets out who does what; you can exercise your rights against either of us. Meta alone is responsible for what it does with the data afterwards.
+- **Legal basis:** your consent (Art. 6(1)(a) GDPR; § 25(1) TDDDG). Meta may process the data in the United States; Meta is certified under the EU-U.S. Data Privacy Framework (Art. 45 GDPR).
+- **Withdrawing consent:** at any time, with effect for the future, via **"Cookie settings"** at the bottom of every page of our Website and then "Reject". We remember your choice in your browser for 12 months (see below), then ask again.
+
+**Cookies on the Website.** Without your consent, our Website only uses what is strictly necessary (§ 25(2) No. 2 TDDDG): session cookies that keep you signed in, and one entry in your browser's storage (`bl-marketing-consent`) that remembers your answer in the cookie banner for 12 months. Advertising cookies (the Meta Pixel, see above) are set only after you click "Accept". Our reach measurement works without cookies (see above). The demo video only loads YouTube, and with it YouTube's own storage, after you press play.
 
 ### 4.6 Gifting a Course
 
@@ -487,6 +494,14 @@ The following services may process your data outside the EU:
 - **PostHog Privacy Policy:** [https://posthog.com/privacy](https://posthog.com/privacy)
 - **List of Sub-processors:** [https://posthog.com/subprocessors](https://posthog.com/subprocessors)
 
+**Meta (Meta Pixel on our Website, only with your consent):**
+- **Operator:** Meta Platforms Ireland Ltd., Merrion Road, Dublin 4, D04 X2K5, Ireland (parent company Meta Platforms, Inc., USA)
+- **Purpose:** measuring which of our Facebook and Instagram ads lead to visits and sign-ups, and showing our ads to interested people (see Section 4.5)
+- **Data processed:** page address and referring page, IP address, browser information, Meta cookies `_fbp`/`_fbc`, page views and "Start free trial" clicks with the plan
+- **Legal basis:** consent (Art. 6(1)(a) GDPR; § 25(1) TDDDG); joint controllership for collection and transmission (Art. 26 GDPR, [Meta Controller Addendum](https://www.facebook.com/legal/controller_addendum))
+- **Transfer to the USA:** EU-U.S. Data Privacy Framework (Art. 45 GDPR)
+- **Meta Privacy Policy:** [https://www.facebook.com/privacy/policy](https://www.facebook.com/privacy/policy)
+
 ### 10.2 Legal Safeguards
 All international data transfers are protected by appropriate safeguards including:
 - Standard Contractual Clauses approved by the European Commission
@@ -625,10 +640,10 @@ See Section 10.1 (PostHog) for hosting, retention, sub-processors, and safeguard
 - **Analytics with your consent:** you can grant or withdraw consent at any time in **Account → Share Usage Data**
 - **Anonymous counting in the App:** you can object (Art. 21 GDPR) — in the web app by switching on "Global Privacy Control" or "Do Not Track" in your browser, after which nothing is sent without your consent; in the phone app by email to privacy@on-beat.de. After an objection, we send no analytics data for your account while you are signed in — neither anonymous nor with consent
 - **Reach measurement on the Website:** switch on "Global Privacy Control" or "Do Not Track" in your browser (see Section 4.5)
-- **Third-party tracking:** We do not use advertising or social media tracking pixels, and we do not track you across other apps or websites
+- **Meta Pixel on the Website:** runs only with your consent; withdraw it at any time via "Cookie settings" at the bottom of every page (see Section 4.5). The App does not use advertising or social media tracking pixels and does not track you across other apps or websites
 
 ### 14.4 On our Website
-Our Website only uses cookies that are strictly necessary to keep you signed in (§ 25(2) No. 2 TDDDG). Its reach measurement works without cookies and keeps nothing on your device (see Section 4.5). For this reason the Website shows no cookie banner. The demo video on our homepage loads YouTube only after you press play (see Section 4.5).
+Without your consent, our Website only uses cookies that are strictly necessary to keep you signed in, plus one browser storage entry that remembers your cookie-banner answer for 12 months (§ 25(2) No. 2 TDDDG). Its reach measurement works without cookies and keeps nothing on your device. The Meta Pixel and its cookies are used only after you click "Accept" in the cookie banner, and you can change your choice at any time via "Cookie settings" at the bottom of every page. The demo video on our homepage loads YouTube only after you press play. See Section 4.5 for details.
 
 ## 15. Children's Privacy
 
