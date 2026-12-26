@@ -1,7 +1,7 @@
 # Condiciones del Servicio (Allgemeine Geschäftsbedingungen - AGB)
 
 **Fecha de Entrada en Vigor:** 15 de febrero de 2026
-**Última Actualización:** 12 de diciembre de 2026
+**Última Actualización:** 26 de diciembre de 2026
 
 ## 1. Proveedor del Servicio y Alcance
 
@@ -44,8 +44,6 @@ BeatLoop permite a los usuarios acceder a música desde las siguientes fuentes:
 **YouTube:** Música a la que se accede a través de YouTube API Services. BeatLoop NO descarga, almacena ni guarda en caché contenido de audio o vídeo de YouTube. Toda la reproducción se realiza a través de la API de YouTube. Al utilizar las funciones de YouTube de BeatLoop, aceptas quedar vinculado por las [Condiciones del Servicio de YouTube](https://www.youtube.com/t/terms). También se aplica la [Política de Privacidad de Google](https://policies.google.com/privacy).
 
 **Apple Music:** Música transmitida a través de la API de Apple MusicKit. BeatLoop NO descarga, almacena ni guarda en caché contenido de audio de Apple Music. Los usuarios deben tener una suscripción activa de Apple Music. El uso está sujeto a los [Términos y Condiciones de los Servicios de Medios de Apple](https://www.apple.com/legal/internet-services/itunes/).
-
-**Google Drive:** BeatLoop permite a los usuarios importar archivos de audio desde su Google Drive a través del Google Picker. BeatLoop solicita acceso de solo lectura únicamente a los archivos seleccionados por el usuario. BeatLoop no modifica, elimina ni almacena archivos de Google Drive en sus servidores. El audio importado se procesa y almacena localmente en su dispositivo. Los usuarios pueden revocar el acceso en cualquier momento a través de [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
 ### 2.3 Responsabilidad sobre el Contenido
 **IMPORTANTE**: BeatLoop no proporciona, distribuye, aloja, guarda en caché ni pone a disposición música protegida por derechos de autor, pistas de audio u otro contenido multimedia. Los archivos locales son proporcionados por los usuarios, y al contenido en streaming se accede a través de API de terceros bajo las propias cuentas y suscripciones del usuario.
@@ -330,6 +328,17 @@ Puede comprar un curso como regalo: para usted más un amigo o amiga, o solo com
 - **Reembolso y desistimiento:** si se reembolsa la compra de un regalo o se desiste de ella, todos los códigos de regalo de esa compra dejan de funcionar. También se anulan los códigos ya canjeados, y la persona que recibió el regalo pierde el acceso al curso. Téngalo en cuenta antes de solicitar un reembolso o desistir; cuando lo haga con nosotros, se lo recordaremos.
 - En caso de abuso, como intentar adivinar códigos, podemos bloquear códigos o cuentas.
 
+### 7.9 Códigos de Descuento
+
+Algunos socios de BeatLoop, como profesores de baile, estudios e influencers, comparten un código personal que reduce el precio de una compra.
+
+- **Qué obtiene con un código:** el descuento que se muestra antes de comprar, actualmente del **20 %**. En una suscripción Premium se aplica a un período de introducción: el primer año del plan anual o los primeros pagos del plan mensual, según se muestre antes de comprar. La prueba gratuita que se muestre con la oferta sigue siendo gratuita. En cursos y códigos de regalo reduce el precio único cuando se acepta un código.
+- **Después del período de introducción:** la suscripción se renueva automáticamente al precio estándar de su plan, salvo que cancele antes (Sección 7.4). Solo cambia el precio; sus funciones Premium siguen siendo las mismas.
+- **Verificación del código:** verificamos el código antes de mostrar un precio con descuento. Si está mal escrito, retirado o es desconocido, se aplica el precio estándar, que se le muestra antes de pagar.
+- **Condiciones:** el código debe introducirse antes de la compra, no puede añadirse a una compra o suscripción ya iniciada y no puede combinarse con otro código. Los códigos no tienen valor en efectivo.
+- **App Store y Google Play:** Apple y Google aplican el descuento mediante sus propias ofertas y también rigen sus condiciones, por ejemplo sobre quién puede usar una oferta. Le muestran el precio antes de comprar.
+- Su derecho a cancelar (Sección 7.4) y su derecho de desistimiento (Sección 7.6) son los mismos que en una compra a precio estándar.
+
 ## 8. Derechos de Propiedad Intelectual
 
 ### 8.1 Propiedad Intelectual de BeatLoop
@@ -487,4 +496,4 @@ Wichterichstraße 4
 **Al crear una cuenta o usar BeatLoop, usted reconoce que ha leído, entendido y acepta quedar vinculado por estas Condiciones del Servicio y nuestra Política de Privacidad.**
 
 
-**Estas Condiciones se actualizaron por última vez el 12 de diciembre de 2026 y entran en vigor inmediatamente después de su aceptación.**
+**Estas Condiciones se actualizaron por última vez el 26 de diciembre de 2026 y entran en vigor inmediatamente después de su aceptación.**

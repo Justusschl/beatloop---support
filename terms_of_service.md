@@ -1,7 +1,7 @@
 # Terms of Service (Allgemeine Geschäftsbedingungen - AGB)
 
 **Effective Date:** February 15, 2026
-**Last Updated:** December 12, 2026
+**Last Updated:** December 26, 2026
 
 ## 1. Service Provider and Scope
 
@@ -44,8 +44,6 @@ BeatLoop allows users to access music from the following sources:
 **YouTube:** Music accessed via YouTube API Services. BeatLoop does NOT download, store, or cache YouTube audio or video content. All playback occurs via the YouTube API. By using BeatLoop's YouTube features, you agree to be bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms). The [Google Privacy Policy](https://policies.google.com/privacy) also applies.
 
 **Apple Music:** Music streamed via the Apple MusicKit API. BeatLoop does NOT download, store, or cache Apple Music audio content. Users must have an active Apple Music subscription. Use is subject to the [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
-
-**Google Drive:** BeatLoop allows users to import audio files from their Google Drive via the Google Picker. BeatLoop requests read-only access to user-selected files only. BeatLoop does not modify, delete, or store Google Drive files on its servers. Imported audio is processed and stored locally on your device. Users can revoke access at any time via [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
 ### 2.3 Content Responsibility
 **IMPORTANT**: BeatLoop does not provide, distribute, host, cache, or make available any copyrighted music, audio tracks, or other media content. Local files are provided by users, and streaming content is accessed via third-party APIs under the user's own accounts and subscriptions.
@@ -330,6 +328,17 @@ You can buy a course as a gift: for yourself plus one friend, or as one or more 
 - **Refunds and withdrawal:** if a gift purchase is refunded or withdrawn from, all gift codes from that purchase stop working. Codes that have already been redeemed are also cancelled, and the recipient loses access to the course. Please keep this in mind before you ask for a refund or withdraw; when you do so with us, we will point it out to you again.
 - Misuse, such as trying to guess codes, may lead to codes or accounts being blocked.
 
+### 7.9 Discount Codes
+
+Some BeatLoop partners, such as dance teachers, studios and influencers, share a personal code that lowers the price of a purchase.
+
+- **What a code gives you:** the discount shown before you buy, currently **20%**. On a Premium subscription it applies to an introductory period: the first year of the yearly plan, or the first payments of the monthly plan as shown before you buy. A free trial shown with the offer stays free. On courses and gift codes, it lowers the one-time price where a code is accepted.
+- **After the introductory period:** the subscription renews automatically at the standard price of your plan, unless you cancel before then (Section 7.4). Only the price changes; your Premium features stay the same.
+- **Checking the code:** we check a code before we show a discounted price. If a code is mistyped, withdrawn or unknown, you pay the standard price, which is shown to you before you pay.
+- **Conditions:** a code must be entered before the purchase, cannot be added to a purchase or subscription that has already started, and cannot be combined with another code. Codes have no cash value.
+- **App Store and Google Play:** Apple and Google apply the discount through their own offers, and their conditions apply as well, for example on who can use an offer. They show you the price before you buy.
+- Your right to cancel (Section 7.4) and your right of withdrawal (Section 7.6) are the same as for a purchase at the standard price.
+
 ## 8. Intellectual Property Rights
 
 ### 8.1 BeatLoop's Intellectual Property
@@ -487,4 +496,4 @@ Wichterichstraße 4
 **By creating an account or using BeatLoop, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service and our Privacy Policy.**
 
 
-**These Terms were last updated on December 12, 2026, and become effective immediately upon acceptance.**
+**These Terms were last updated on December 26, 2026, and become effective immediately upon acceptance.**

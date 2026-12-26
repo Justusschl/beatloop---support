@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** February 15, 2026
-**Last Updated:** December 17, 2026
+**Last Updated:** December 26, 2026
 
 ## 1. Data Controller Information
 
@@ -186,23 +186,11 @@ Users may import audio files from their device's local storage.
 - Local files are processed entirely on-device and are never uploaded to our servers.
 - BeatLoop does not monitor, scan, or validate the content or copyright status of local files.
 
-### 5.4 Google Drive
-
-BeatLoop allows users to import audio files from their Google Drive.
-
-- **Access Type:** Read-only access to files the user explicitly selects via the Google Picker
-- **Data Collected:** File metadata (name, type, size) and audio file content for playback
-- **Data Storage:** Imported audio is processed and stored locally on the user's device only. BeatLoop does NOT upload, cache, or store Google Drive files on its servers
-- **Data Sharing:** Google Drive file data is not shared with any third parties
-- **Revocation:** Users can revoke BeatLoop's access at any time via [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)
-- **Google API Services User Data Policy Compliance:** BeatLoop's use of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
-- **Google Terms of Service:** [https://developers.google.com/terms](https://developers.google.com/terms)
-
-### 5.5 Metadata Storage
+### 5.4 Metadata Storage
 
 Streaming music metadata (song title, artist, tempo markers, loop points) may be stored locally on your device for session management purposes. Actual audio content from streaming services is NOT stored by BeatLoop.
 
-### 5.6 Casting to External Displays (Chromecast and AirPlay)
+### 5.5 Casting to External Displays (Chromecast and AirPlay)
 
 When you cast a recorded video to a Chromecast or AirPlay device, BeatLoop starts a **temporary HTTP server on your local Wi-Fi network** and serves the selected video file to the receiving device. To do this the App reads your device's local network address and uses Bonjour and Bluetooth to discover nearby cast targets.
 
@@ -210,7 +198,7 @@ When you cast a recorded video to a Chromecast or AirPlay device, BeatLoop start
 - It does not require authentication. Anyone else on the same Wi-Fi network could, in principle, reach the served file while a cast is in progress. **Avoid casting on untrusted public networks.**
 - No cast data is transmitted to our servers.
 
-### 5.7 On-Device File Visibility (iOS)
+### 5.6 On-Device File Visibility (iOS)
 
 On iOS, BeatLoop's documents folder is exposed to the Files app and to Finder/iTunes over USB, so that you can retrieve your own recordings. Anyone with physical access to your unlocked computer while your device is connected can therefore reach those files. This is a device-level feature and involves no transmission to us.
 
@@ -272,6 +260,8 @@ Transactional emails (password reset, account confirmation, purchase receipts, a
 **Free mini course.** We offer our free "Advanced Cuban Salsa Mini Course" together with the newsletter. The newsletter is **not** a condition: you can unlock the course without signing up, and you keep it if you unsubscribe later.
 
 **Sender, language and replies.** The confirmation email and our newsletter and marketing emails are sent through Resend (see Section 10.1) from our own sending address at news.on-beat.de, separately from the emails for your account. They are in your language (German, English or Spanish); if we do not know your language, in English (the confirmation email then also contains a German version). Replies go to support@on-beat.de. We record which email campaign we sent to you, so that you never receive the same one twice.
+
+**Groups by plan and course.** Not every newsletter goes to every subscriber. So that you get content that fits you, we may choose the recipients of a newsletter by your **plan** (free, free trial, monthly subscription, yearly subscription, or premium from a gift or promo code) and by **course**: whether you own a course, whether you have saved practice progress in one of its lessons, or whether you have not bought it yet. We work this out from your account data (your subscription status as reported by Apple, Google or RevenueCat, your course purchases and gift redemptions, and your practice progress) at the moment a newsletter is sent. We do not keep a separate marketing profile for this and do not use the product analytics described in Section 14. If you unsubscribe, you are no longer selected for any group.
 
 **Unsubscribing.** You can unsubscribe at any time, as easily as you subscribed: with the link at the bottom of every newsletter (one click), in the App under **Account → Newsletter**, or by email to privacy@on-beat.de. After that we send you no further newsletter or marketing emails. We keep the record of your earlier consent and the time you unsubscribed as proof (GDPR Article 7(1)).
 
@@ -403,10 +393,9 @@ The following services may process your data outside the EU:
 - Purpose: Payment processing (iOS) and Apple Music integration
 - Safeguards: Apple's privacy commitments and data processing agreements
 
-**Google (Play Billing, YouTube API & Google Drive):**
+**Google (Play Billing & YouTube API):**
 - Data location: United States and EU
-- Purpose: Payment processing (Android), YouTube integration, and user-selected audio file import via Google Drive
-- Data (Drive): File metadata and audio content (read-only, local processing only)
+- Purpose: Payment processing (Android) and YouTube integration
 - Safeguards: Standard Contractual Clauses and Google's data processing terms
 
 **Google — Firebase Cloud Messaging (Push Notification Delivery):**
@@ -677,6 +666,7 @@ We may update this Privacy Policy from time to time to reflect changes in our pr
 ### 16.3 Change History
 We maintain a record of significant policy changes for transparency and compliance purposes.
 
+- **December 26, 2026:** Section 6.6 now explains that we may choose newsletter recipients by plan and course. Removed the Google Drive import (formerly Section 5.4), which the App does not offer; Sections 5.5–5.7 are now 5.4–5.6, and Google is listed for Play Billing and the YouTube API only (Section 10.1).
 - **December 12, 2026:** Section 5.1 (YouTube) now explains which YouTube data is stored on your device, that it is refreshed at least every 30 days and deleted when a video is no longer available, that the session name is your own text, and that we count YouTube searches without recording the search text.
 - **December 8, 2026:** Push notifications can now be sent to chosen groups of users; for this we store the registration token of consenting devices (Sections 6.1, 6.3–6.5, 13.5). Added course ratings and lesson quiz results (Section 4.1), video playback data in anonymous counting (Section 14.2), video quality stored on the device (Section 14.1), and Cloudflare as video delivery provider (Section 10.1).
 
@@ -713,6 +703,6 @@ This Privacy Policy is published in English, German and Spanish. **The English v
 
 ---
 
-**This Privacy Policy was last updated on December 12, 2026, and becomes effective immediately upon posting.**
+**This Privacy Policy was last updated on December 26, 2026, and becomes effective immediately upon posting.**
 
 For the most current version of our Privacy Policy, please check this document regularly or contact us at privacy@on-beat.de.
