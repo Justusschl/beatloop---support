@@ -332,7 +332,7 @@ Puede comprar un curso como regalo: para usted más un amigo o amiga, o solo com
 
 Algunos socios de BeatLoop, como profesores de baile, estudios e influencers, comparten un código personal que reduce el precio de una compra.
 
-- **Qué obtiene con un código:** el descuento que se muestra antes de comprar, actualmente del **20 %**. En una suscripción Premium se aplica a un período de introducción: el primer año del plan anual o los primeros pagos del plan mensual, según se muestre antes de comprar. La prueba gratuita que se muestre con la oferta sigue siendo gratuita. En cursos y códigos de regalo reduce el precio único cuando se acepta un código.
+- **Qué obtiene con un código:** el descuento que se muestra antes de comprar, actualmente del **20 %**. En una suscripción Premium se aplica a un período de introducción: el primer año del plan anual o los primeros 3 meses del plan mensual. La prueba gratuita que se muestre con la oferta sigue siendo gratuita. En cursos y códigos de regalo reduce el precio único cuando se acepta un código.
 - **Después del período de introducción:** la suscripción se renueva automáticamente al precio estándar de su plan, salvo que cancele antes (Sección 7.4). Solo cambia el precio; sus funciones Premium siguen siendo las mismas.
 - **Verificación del código:** verificamos el código antes de mostrar un precio con descuento. Si está mal escrito, retirado o es desconocido, se aplica el precio estándar, que se le muestra antes de pagar.
 - **Condiciones:** el código debe introducirse antes de la compra, no puede añadirse a una compra o suscripción ya iniciada y no puede combinarse con otro código. Los códigos no tienen valor en efectivo.

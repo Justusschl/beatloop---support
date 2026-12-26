@@ -332,7 +332,7 @@ Sie können einen Kurs als Geschenk kaufen: für sich selbst plus eine Freundin 
 
 Einige BeatLoop-Partner, zum Beispiel Tanzlehrkräfte, Studios und Influencer, geben einen persönlichen Code weiter, der den Preis eines Kaufs senkt.
 
-- **Was ein Code bewirkt:** den vor dem Kauf angezeigten Rabatt, derzeit **20 %**. Bei einem Premium-Abonnement gilt er für einen Einführungszeitraum: das erste Jahr des Jahresabonnements oder die ersten Zahlungen des Monatsabonnements, wie vor dem Kauf angezeigt. Eine mit dem Angebot angezeigte kostenlose Testphase bleibt kostenlos. Bei Kursen und Geschenkcodes senkt er den einmaligen Preis, soweit dort ein Code angenommen wird.
+- **Was ein Code bewirkt:** den vor dem Kauf angezeigten Rabatt, derzeit **20 %**. Bei einem Premium-Abonnement gilt er für einen Einführungszeitraum: das erste Jahr des Jahresabonnements oder die ersten 3 Monate des Monatsabonnements. Eine mit dem Angebot angezeigte kostenlose Testphase bleibt kostenlos. Bei Kursen und Geschenkcodes senkt er den einmaligen Preis, soweit dort ein Code angenommen wird.
 - **Nach dem Einführungszeitraum:** Das Abonnement verlängert sich automatisch zum Standardpreis Ihres Tarifs, sofern Sie nicht vorher kündigen (Ziffer 7.4). Es ändert sich nur der Preis; Ihre Premium-Funktionen bleiben gleich.
 - **Prüfung des Codes:** Wir prüfen einen Code, bevor wir einen rabattierten Preis anzeigen. Ist ein Code falsch eingegeben, zurückgezogen oder unbekannt, gilt der Standardpreis, der Ihnen vor der Zahlung angezeigt wird.
 - **Bedingungen:** Ein Code muss vor dem Kauf eingegeben werden, kann einem bereits erfolgten Kauf oder laufenden Abonnement nicht hinzugefügt und nicht mit einem anderen Code kombiniert werden. Codes haben keinen Barwert.

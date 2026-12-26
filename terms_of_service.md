@@ -332,7 +332,7 @@ You can buy a course as a gift: for yourself plus one friend, or as one or more 
 
 Some BeatLoop partners, such as dance teachers, studios and influencers, share a personal code that lowers the price of a purchase.
 
-- **What a code gives you:** the discount shown before you buy, currently **20%**. On a Premium subscription it applies to an introductory period: the first year of the yearly plan, or the first payments of the monthly plan as shown before you buy. A free trial shown with the offer stays free. On courses and gift codes, it lowers the one-time price where a code is accepted.
+- **What a code gives you:** the discount shown before you buy, currently **20%**. On a Premium subscription it applies to an introductory period: the first year of the yearly plan, or the first 3 months of the monthly plan. A free trial shown with the offer stays free. On courses and gift codes, it lowers the one-time price where a code is accepted.
 - **After the introductory period:** the subscription renews automatically at the standard price of your plan, unless you cancel before then (Section 7.4). Only the price changes; your Premium features stay the same.
 - **Checking the code:** we check a code before we show a discounted price. If a code is mistyped, withdrawn or unknown, you pay the standard price, which is shown to you before you pay.
 - **Conditions:** a code must be entered before the purchase, cannot be added to a purchase or subscription that has already started, and cannot be combined with another code. Codes have no cash value.
