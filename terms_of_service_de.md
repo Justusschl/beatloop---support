@@ -1,7 +1,7 @@
 # Nutzungsbedingungen (Allgemeine Geschäftsbedingungen - AGB)
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 12. Dezember 2026
+**Zuletzt aktualisiert:** 26. Dezember 2026
 
 ## 1. Diensteanbieter und Geltungsbereich
 
@@ -44,8 +44,6 @@ BeatLoop ermöglicht es Nutzern, auf Musik aus den folgenden Quellen zuzugreifen
 **YouTube:** Über YouTube API Services aufgerufene Musik. BeatLoop lädt KEINE YouTube-Audio- oder Videoinhalte herunter, speichert oder zwischenspeichert sie. Die gesamte Wiedergabe erfolgt über die YouTube-API. Durch die Nutzung der YouTube-Funktionen von BeatLoop erklären Sie sich damit einverstanden, an die [YouTube-Nutzungsbedingungen](https://www.youtube.com/t/terms) gebunden zu sein. Zusätzlich gilt die [Google-Datenschutzerklärung](https://policies.google.com/privacy).
 
 **Apple Music:** Über die Apple MusicKit API gestreamte Musik. BeatLoop lädt KEINE Apple Music-Audioinhalte herunter, speichert oder zwischenspeichert sie. Nutzer müssen über ein aktives Apple Music-Abonnement verfügen. Die Nutzung unterliegt den [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
-
-**Google Drive:** BeatLoop ermöglicht es Nutzern, Audiodateien aus ihrem Google Drive über den Google Picker zu importieren. BeatLoop fordert nur schreibgeschützten Zugriff auf vom Nutzer ausgewählte Dateien an. BeatLoop ändert, löscht oder speichert keine Google Drive-Dateien auf seinen Servern. Importiertes Audio wird lokal auf Ihrem Gerät verarbeitet und gespeichert. Nutzer können den Zugriff jederzeit über [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions) widerrufen.
 
 ### 2.3 Verantwortung für Inhalte
 **WICHTIG**: BeatLoop stellt keine urheberrechtlich geschützte Musik, Audiotracks oder andere Medieninhalte bereit, verbreitet, hostet, zwischenspeichert oder stellt sie zur Verfügung. Lokale Dateien werden von Nutzern bereitgestellt, und auf Streaming-Inhalte wird über APIs von Drittanbietern unter den eigenen Konten und Abonnements des Nutzers zugegriffen.
@@ -330,6 +328,17 @@ Sie können einen Kurs als Geschenk kaufen: für sich selbst plus eine Freundin 
 - **Erstattung und Widerruf:** Wird ein Geschenkkauf erstattet oder widerrufen, werden alle Geschenkcodes aus diesem Kauf ungültig. Auch bereits eingelöste Codes werden aufgehoben, und die beschenkte Person verliert den Zugang zum Kurs. Bitte bedenken Sie das, bevor Sie eine Erstattung verlangen oder widerrufen; wenn Sie dies bei uns tun, weisen wir Sie noch einmal darauf hin.
 - Bei Missbrauch, etwa dem Versuch, Codes zu erraten, können Codes oder Konten gesperrt werden.
 
+### 7.9 Rabattcodes
+
+Einige BeatLoop-Partner, zum Beispiel Tanzlehrkräfte, Studios und Influencer, geben einen persönlichen Code weiter, der den Preis eines Kaufs senkt.
+
+- **Was ein Code bewirkt:** den vor dem Kauf angezeigten Rabatt, derzeit **20 %**. Bei einem Premium-Abonnement gilt er für einen Einführungszeitraum: das erste Jahr des Jahresabonnements oder die ersten 3 Monate des Monatsabonnements. Eine mit dem Angebot angezeigte kostenlose Testphase bleibt kostenlos. Bei Kursen und Geschenkcodes senkt er den einmaligen Preis, soweit dort ein Code angenommen wird.
+- **Nach dem Einführungszeitraum:** Das Abonnement verlängert sich automatisch zum Standardpreis Ihres Tarifs, sofern Sie nicht vorher kündigen (Ziffer 7.4). Es ändert sich nur der Preis; Ihre Premium-Funktionen bleiben gleich.
+- **Prüfung des Codes:** Wir prüfen einen Code, bevor wir einen rabattierten Preis anzeigen. Ist ein Code falsch eingegeben, zurückgezogen oder unbekannt, gilt der Standardpreis, der Ihnen vor der Zahlung angezeigt wird.
+- **Bedingungen:** Ein Code muss vor dem Kauf eingegeben werden, kann einem bereits erfolgten Kauf oder laufenden Abonnement nicht hinzugefügt und nicht mit einem anderen Code kombiniert werden. Codes haben keinen Barwert.
+- **App Store und Google Play:** Apple und Google gewähren den Rabatt über ihre eigenen Angebote; zusätzlich gelten deren Bedingungen, zum Beispiel dazu, wer ein Angebot nutzen kann. Der Preis wird Ihnen dort vor dem Kauf angezeigt.
+- Ihr Kündigungsrecht (Ziffer 7.4) und Ihr Widerrufsrecht (Ziffer 7.6) gelten wie bei einem Kauf zum Standardpreis.
+
 ## 8. Rechte am geistigen Eigentum
 
 ### 8.1 Geistiges Eigentum von BeatLoop
@@ -487,4 +496,4 @@ Wichterichstraße 4
 **Durch die Erstellung eines Kontos oder die Nutzung von BeatLoop bestätigen Sie, dass Sie diese Nutzungsbedingungen und unsere Datenschutzerklärung gelesen und verstanden haben und sich damit einverstanden erklären, an sie gebunden zu sein.**
 
 
-**Diese Bedingungen wurden zuletzt am 12. Dezember 2026 aktualisiert und treten unmittelbar nach Annahme in Kraft.**
+**Diese Bedingungen wurden zuletzt am 26. Dezember 2026 aktualisiert und treten unmittelbar nach Annahme in Kraft.**

@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **Datum des Inkrafttretens:** 15. Februar 2026
-**Zuletzt aktualisiert:** 17. Dezember 2026
+**Zuletzt aktualisiert:** 26. Dezember 2026
 
 ## 1. Informationen zum Verantwortlichen
 
@@ -186,23 +186,11 @@ Nutzer können Audiodateien aus dem lokalen Speicher ihres Geräts importieren.
 - Lokale Dateien werden vollständig auf dem Gerät verarbeitet und niemals auf unsere Server hochgeladen.
 - BeatLoop überwacht, scannt oder validiert den Inhalt oder Urheberrechtsstatus lokaler Dateien nicht.
 
-### 5.4 Google Drive
-
-BeatLoop ermöglicht es Nutzern, Audiodateien aus ihrem Google Drive zu importieren.
-
-- **Zugriffsart:** Schreibgeschützter Zugriff auf Dateien, die der Nutzer ausdrücklich über den Google Picker auswählt
-- **Erhobene Daten:** Dateimetadaten (Name, Typ, Größe) und Audiodateiinhalt für die Wiedergabe
-- **Datenspeicherung:** Importiertes Audio wird ausschließlich lokal auf dem Gerät des Nutzers verarbeitet und gespeichert. BeatLoop lädt KEINE Google Drive-Dateien auf seine Server hoch, zwischenspeichert oder speichert sie nicht
-- **Datenweitergabe:** Google Drive-Dateidaten werden nicht an Dritte weitergegeben
-- **Widerruf:** Nutzer können den Zugriff von BeatLoop jederzeit über [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions) widerrufen
-- **Einhaltung der Google API Services User Data Policy:** Die Nutzung der von Google APIs erhaltenen Informationen durch BeatLoop entspricht der [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), einschließlich der Limited-Use-Anforderungen.
-- **Google-Nutzungsbedingungen:** [https://developers.google.com/terms](https://developers.google.com/terms)
-
-### 5.5 Speicherung von Metadaten
+### 5.4 Speicherung von Metadaten
 
 Metadaten von Streaming-Musik (Songtitel, Künstler, Tempo-Markierungen, Loop-Punkte) können zu Zwecken der Sitzungsverwaltung lokal auf Ihrem Gerät gespeichert werden. Die tatsächlichen Audioinhalte von Streaming-Diensten werden von BeatLoop NICHT gespeichert.
 
-### 5.6 Übertragung auf externe Bildschirme (Chromecast und AirPlay)
+### 5.5 Übertragung auf externe Bildschirme (Chromecast und AirPlay)
 
 Wenn Sie ein aufgenommenes Video an ein Chromecast- oder AirPlay-Gerät übertragen, startet BeatLoop einen **temporären HTTP-Server in Ihrem lokalen WLAN** und stellt die ausgewählte Videodatei für das Empfangsgerät bereit. Dazu liest die App die lokale Netzwerkadresse Ihres Geräts aus und nutzt Bonjour und Bluetooth, um Empfangsgeräte in der Nähe zu finden.
 
@@ -210,7 +198,7 @@ Wenn Sie ein aufgenommenes Video an ein Chromecast- oder AirPlay-Gerät übertra
 - Er erfordert keine Authentifizierung. Andere Personen im selben WLAN könnten die bereitgestellte Datei während einer laufenden Übertragung grundsätzlich abrufen. **Vermeiden Sie die Übertragung in nicht vertrauenswürdigen öffentlichen Netzwerken.**
 - Es werden keine Übertragungsdaten an unsere Server gesendet.
 
-### 5.7 Sichtbarkeit von Dateien auf dem Gerät (iOS)
+### 5.6 Sichtbarkeit von Dateien auf dem Gerät (iOS)
 
 Unter iOS ist der Dokumentenordner von BeatLoop über die Dateien-App sowie über Finder/iTunes per USB zugänglich, damit Sie Ihre eigenen Aufnahmen abrufen können. Wer physischen Zugang zu Ihrem entsperrten Computer hat, während Ihr Gerät angeschlossen ist, kann daher auf diese Dateien zugreifen. Dies ist eine Funktion auf Geräteebene; eine Übermittlung an uns findet nicht statt.
 
@@ -272,6 +260,8 @@ Transaktions-E-Mails (Passwortzurücksetzung, Kontobestätigung, Kaufbelege und 
 **Kostenloser Mini-Kurs.** Zusammen mit dem Newsletter bieten wir unseren kostenlosen „Advanced Cuban Salsa Mini Course" an. Der Newsletter ist **keine** Bedingung: Sie können den Kurs auch ohne Anmeldung freischalten und behalten ihn, wenn Sie sich später abmelden.
 
 **Absender, Sprache und Antworten.** Die Bestätigungs-E-Mail sowie unsere Newsletter und Marketing-E-Mails werden über Resend (siehe Abschnitt 10.1) von unserer eigenen Absenderadresse unter news.on-beat.de versendet, getrennt von den E-Mails zu Ihrem Konto. Sie sind in Ihrer Sprache (Deutsch, Englisch oder Spanisch); wenn wir Ihre Sprache nicht kennen, auf Englisch (die Bestätigungs-E-Mail enthält dann zusätzlich eine deutsche Fassung). Antworten gehen an support@on-beat.de. Wir speichern, welche E-Mail-Kampagne wir Ihnen gesendet haben, damit Sie dieselbe nie zweimal erhalten.
+
+**Gruppen nach Tarif und Kurs.** Nicht jeder Newsletter geht an alle Abonnenten. Damit Sie Inhalte erhalten, die zu Ihnen passen, können wir die Empfänger eines Newsletters nach Ihrem **Tarif** (kostenlos, kostenlose Testphase, Monatsabo, Jahresabo oder Premium über einen Geschenk- oder Aktionscode) und nach **Kurs** auswählen: ob Sie einen Kurs besitzen, ob Sie in einer seiner Lektionen Übungsfortschritt gespeichert haben oder ob Sie ihn noch nicht gekauft haben. Dies ermitteln wir aus Ihren Kontodaten (Ihrem Abonnementstatus, wie ihn Apple, Google oder RevenueCat melden, Ihren Kurskäufen und eingelösten Geschenken sowie Ihrem Übungsfortschritt) zum Zeitpunkt des Versands. Wir führen dafür kein separates Marketingprofil und nutzen nicht die in Abschnitt 14 beschriebene Produktanalyse. Wenn Sie sich abmelden, werden Sie für keine Gruppe mehr ausgewählt.
 
 **Abmelden.** Sie können sich jederzeit so einfach abmelden, wie Sie sich angemeldet haben: über den Link am Ende jedes Newsletters (ein Klick), in der App unter **Konto → Newsletter** oder per E-Mail an privacy@on-beat.de. Danach erhalten Sie keine Newsletter oder Marketing-E-Mails mehr. Den Nachweis Ihrer früheren Einwilligung und den Zeitpunkt der Abmeldung bewahren wir als Beleg auf (Art. 7 Abs. 1 DSGVO).
 
@@ -421,10 +411,9 @@ Die folgenden Dienste können Ihre Daten außerhalb der EU verarbeiten:
 - Zweck: Zahlungsabwicklung (iOS) und Apple Music-Integration
 - Schutzmaßnahmen: Apples Datenschutzverpflichtungen und Datenverarbeitungsvereinbarungen
 
-**Google (Play Billing, YouTube API & Google Drive):**
+**Google (Play Billing & YouTube API):**
 - Datenstandort: Vereinigte Staaten und EU
-- Zweck: Zahlungsabwicklung (Android), YouTube-Integration und vom Nutzer ausgewählter Audiodatei-Import über Google Drive
-- Daten (Drive): Dateimetadaten und Audioinhalte (schreibgeschützt, nur lokale Verarbeitung)
+- Zweck: Zahlungsabwicklung (Android) und YouTube-Integration
 - Schutzmaßnahmen: Standardvertragsklauseln und Googles Datenverarbeitungsbedingungen
 
 **Google — Firebase Cloud Messaging (Zustellung von Push-Benachrichtigungen):**
@@ -695,6 +684,7 @@ Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren, um Ände
 ### 16.3 Änderungsverlauf
 Wir führen aus Gründen der Transparenz und Compliance eine Aufzeichnung wesentlicher Richtlinienänderungen.
 
+- **26. Dezember 2026:** Abschnitt 6.6 erklärt jetzt, dass wir Newsletter-Empfänger nach Tarif und Kurs auswählen können. Der Google-Drive-Import (bisher Abschnitt 5.4) wurde entfernt, da die App ihn nicht anbietet; die Abschnitte 5.5–5.7 sind jetzt 5.4–5.6, und Google ist nur noch für Play Billing und die YouTube API aufgeführt (Abschnitt 10.1).
 - **12. Dezember 2026:** Abschnitt 5.1 (YouTube) erklärt jetzt, welche YouTube-Daten auf Ihrem Gerät gespeichert werden, dass sie mindestens alle 30 Tage aktualisiert und gelöscht werden, wenn ein Video nicht mehr verfügbar ist, dass der Session-Name Ihr eigener Text ist, und dass wir YouTube-Suchen zählen, ohne den Suchtext zu erfassen.
 - **8. Dezember 2026:** Push-Benachrichtigungen können jetzt an ausgewählte Gruppen von Nutzern gesendet werden; dafür speichern wir das Registrierungs-Token von Geräten mit Einwilligung (Abschnitte 6.1, 6.3–6.5, 13.5). Ergänzt wurden Kursbewertungen und Quiz-Ergebnisse zu Lektionen (Abschnitt 4.1), Daten zur Videowiedergabe in der anonymen Zählung (Abschnitt 14.2), die auf dem Gerät gespeicherte Videoqualität (Abschnitt 14.1) und Cloudflare als Anbieter für die Auslieferung der Videos (Abschnitt 10.1).
 
@@ -731,6 +721,6 @@ Diese Datenschutzerklärung wird in englischer, deutscher und spanischer Sprache
 
 ---
 
-**Diese Datenschutzerklärung wurde zuletzt am 12. Dezember 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
+**Diese Datenschutzerklärung wurde zuletzt am 26. Dezember 2026 aktualisiert und tritt unmittelbar nach Veröffentlichung in Kraft.**
 
 Für die aktuellste Version unserer Datenschutzerklärung überprüfen Sie bitte regelmäßig dieses Dokument oder kontaktieren Sie uns unter privacy@on-beat.de.
